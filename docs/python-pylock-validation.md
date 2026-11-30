@@ -116,6 +116,12 @@ app wheel 메타데이터에 의존성이 있어도 pip 출력 pylock에는 간�
 이 샘플은 실제 pip writer 검증이며 모든 도구의 pylock 변형이나 실제 PyPI 전체 closure의
 정답 평가를 대신하지 않습니다.
 
+첫 Ubuntu CI에서는 Git이 pip 원본 샘플의 CRLF를 LF로 정규화해 provenance hash 검증이
+실패했습니다(693 PASS / 1 FAIL). `.gitattributes`에서 해당 byte-pinned 입력의 원본 바이트를
+보존하도록 호환성을 수정했습니다. 기존 provenance hash와 검증 assertion은 유지하며,
+테스트를 삭제·건너뛰거나 기대값을 완화하지 않습니다. 이 수정은 파서·버전·취약점 정책을
+바꾸지 않습니다. 최종 성공 여부는 호환성 수정 이후 커밋의 CI 결과를 기준으로 확인합니다.
+
 ## 전체 회귀 결과
 
 ```text
@@ -150,6 +156,7 @@ CycloneDX schema·참조 무결성도 통과했습니다. 원래 `target/classes
 - `ci/fixtures/pylock-gold/{pylock.toml,expected.json}`
 - `ci/fixtures/pylock-generated/{create_sample.py,pylock.toml,provenance.json,wheels/*.whl}`
 - `README.md`, `ci/README.md`, 본 문서 및 `docs/pylock-validation/gold-results.json`
+- `.gitattributes`: 실제 pip 생성 fixture의 byte-pinned provenance를 checkout 간 보존
 
 기존 사용자 변경 파일 7개와 미추적 작업물 2,918개는 보존 대상이며 기능 커밋에서 제외합니다.
 이전 검증 보고서는 역사적 결과로 보존하며 본 문서가 PEP 751 지원 현황을 추가합니다.
