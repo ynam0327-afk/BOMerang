@@ -222,10 +222,11 @@ def test_sbom(tmp_path):
     json.dumps(bom)
 
 
-def test_pylock_recognized_unsupported(tmp_path):
+def test_pylock_missing_required_fields_diagnostic(tmp_path):
     write(tmp_path, 'pylock.toml', 'lock-version="1.0"\n')
     result = graph(tmp_path)
     assert 'PEP 751' in result['declaration_errors'][0]['message']
+    assert 'created-by' in result['declaration_errors'][0]['message']
 
 
 def test_adjacent_projects_not_cross_linked(tmp_path):

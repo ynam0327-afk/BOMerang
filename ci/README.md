@@ -19,12 +19,13 @@ Maven 전이 의존성 테스트는 127.0.0.1의 fixture HTTP 서버만 사용�
 
 | 프로세스 | PYTHONPATH | 예상 통과 |
 |---|---|---:|
+| pylock | python-parser + python-security-integration | 67 |
 | lock-review | python-parser + python-security-integration | 25 |
 | lock-support | python-parser + python-security-integration | 61 |
 | main | python-parser + python-security-integration | 420 |
 | security-review | src/main/java/com/bomerang | 95 |
 | legacy-parser | python-security-integration/python-parser | 26 |
-| 합계 | 별도 프로세스, importlib 수집 | 627 |
+| 합계 | 별도 프로세스, importlib 수집 | 694 |
 
 각 프로세스에 `--import-mode=importlib -p no:cacheprovider -q`를 적용합니다.
 PYTEST_ADDOPTS를 제거하고 PYTHONDONTWRITEBYTECODE=1을 적용합니다.
@@ -54,7 +55,7 @@ PYTEST_ADDOPTS를 제거하고 PYTHONDONTWRITEBYTECODE=1을 적용합니다.
 - priority-default.json / dashboard-default.json과 priority-depth20-experiment.json을 분리합니다.
 - 과거 순위 역전 7쌍/3쌍은 원본 미확보로 미검증입니다. 이 실행은 과거 실험 재현이 아닙니다.
 
-JUnit 5개, 실행 로그, summary.json, flask.json, 정책별 JSON,
+JUnit 6개, 실행 로그, summary.json, flask.json, 정책별 JSON,
 새 SBOM, schema-*.json 및 artifact-checks.json이 출력됩니다.
 Actions는 실패한 경우에도 해당 디렉터리를 artifact로 업로드합니다.
 
@@ -90,3 +91,9 @@ GitHub Actions 실행 성공 여부는 실제 원격 run에서 별도로 확인�
 작업 브랜치 push만으로 자동 실행되지는 않습니다. main에 병합하지 않고 해당 브랜치를
 검증하려면 Actions의 **Run workflow**에서 작업 브랜치를 선택합니다.
 이 문서 갱신은 기존 workflow 트리거 및 분석 정책을 변경하지 않습니다.
+
+PEP 751은 `test_python_pylock.py`의 67개 사례로 추가 검증합니다.
+`python -B ci/evaluate_pylock_gold.py --output test-results/pylock-gold.json`으로
+별도의 수동 정답 지표를 재생성합니다. `ci/fixtures/pylock-generated/pylock.toml`은
+pip 26.2.1이 로컬 fixture wheel 두 개로 실제 생성한 결과입니다. CI는 캡처된 파일을
+분석하고 입력 hash를 확인하며 pip lock이나 설치·빌드를 실행하지 않습니다.

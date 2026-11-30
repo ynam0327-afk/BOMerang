@@ -1,0 +1,497 @@
+{
+  "construction": "Hand-authored expected answers before executing the parser on these fixtures. No BOMerang or other tool output is used as gold. Source URLs and zero hashes are synthetic evidence, not downloadable/verified artifacts. @? denotes an intentionally unresolved version.",
+  "cases": [
+    {
+      "id": "default-linux311",
+      "packages": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "identities": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "edges": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "marker_correct": 9,
+      "marker_total": 9,
+      "unknown_correct": 0,
+      "unknown_total": 0,
+      "predicates": {
+        "core-app@1.0": true,
+        "leaf@1.0": true,
+        "branch@1.0": true,
+        "branch@2.0": false,
+        "win-leaf@5.0": false,
+        "web-leaf@3.0": false,
+        "speed-leaf@6.0": false,
+        "dev-tool@4.0": false,
+        "workspace-helper@?": false
+      },
+      "version_correct": 3,
+      "version_total": 3,
+      "unresolved_correct": 0,
+      "unresolved_total": 0,
+      "validation_status": "structure_verified",
+      "conflicts": [],
+      "errors": []
+    },
+    {
+      "id": "default-win312",
+      "packages": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "identities": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "edges": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "marker_correct": 9,
+      "marker_total": 9,
+      "unknown_correct": 0,
+      "unknown_total": 0,
+      "predicates": {
+        "core-app@1.0": true,
+        "leaf@1.0": true,
+        "branch@1.0": false,
+        "branch@2.0": true,
+        "win-leaf@5.0": true,
+        "web-leaf@3.0": false,
+        "speed-leaf@6.0": false,
+        "dev-tool@4.0": false,
+        "workspace-helper@?": false
+      },
+      "version_correct": 4,
+      "version_total": 4,
+      "unresolved_correct": 0,
+      "unresolved_total": 0,
+      "validation_status": "structure_verified",
+      "conflicts": [],
+      "errors": []
+    },
+    {
+      "id": "web-speed-linux312",
+      "packages": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "identities": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "edges": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "marker_correct": 9,
+      "marker_total": 9,
+      "unknown_correct": 0,
+      "unknown_total": 0,
+      "predicates": {
+        "core-app@1.0": true,
+        "leaf@1.0": true,
+        "branch@1.0": false,
+        "branch@2.0": true,
+        "win-leaf@5.0": false,
+        "web-leaf@3.0": true,
+        "speed-leaf@6.0": false,
+        "dev-tool@4.0": false,
+        "workspace-helper@?": false
+      },
+      "version_correct": 4,
+      "version_total": 4,
+      "unresolved_correct": 0,
+      "unresolved_total": 0,
+      "validation_status": "structure_verified",
+      "conflicts": [],
+      "errors": []
+    },
+    {
+      "id": "speed-linux312",
+      "packages": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "identities": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "edges": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "marker_correct": 9,
+      "marker_total": 9,
+      "unknown_correct": 0,
+      "unknown_total": 0,
+      "predicates": {
+        "core-app@1.0": true,
+        "leaf@1.0": true,
+        "branch@1.0": false,
+        "branch@2.0": true,
+        "win-leaf@5.0": false,
+        "web-leaf@3.0": false,
+        "speed-leaf@6.0": true,
+        "dev-tool@4.0": false,
+        "workspace-helper@?": false
+      },
+      "version_correct": 4,
+      "version_total": 4,
+      "unresolved_correct": 0,
+      "unresolved_total": 0,
+      "validation_status": "structure_verified",
+      "conflicts": [],
+      "errors": []
+    },
+    {
+      "id": "dev-only-linux312",
+      "packages": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "identities": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "edges": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "marker_correct": 9,
+      "marker_total": 9,
+      "unknown_correct": 0,
+      "unknown_total": 0,
+      "predicates": {
+        "core-app@1.0": false,
+        "leaf@1.0": true,
+        "branch@1.0": false,
+        "branch@2.0": false,
+        "win-leaf@5.0": false,
+        "web-leaf@3.0": false,
+        "speed-leaf@6.0": false,
+        "dev-tool@4.0": true,
+        "workspace-helper@?": true
+      },
+      "version_correct": 2,
+      "version_total": 2,
+      "unresolved_correct": 1,
+      "unresolved_total": 1,
+      "validation_status": "structure_verified",
+      "conflicts": [],
+      "errors": []
+    },
+    {
+      "id": "explicit-no-groups",
+      "packages": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "identities": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "edges": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "marker_correct": 9,
+      "marker_total": 9,
+      "unknown_correct": 0,
+      "unknown_total": 0,
+      "predicates": {
+        "core-app@1.0": false,
+        "leaf@1.0": false,
+        "branch@1.0": false,
+        "branch@2.0": false,
+        "win-leaf@5.0": false,
+        "web-leaf@3.0": false,
+        "speed-leaf@6.0": false,
+        "dev-tool@4.0": false,
+        "workspace-helper@?": false
+      },
+      "version_correct": 0,
+      "version_total": 0,
+      "unresolved_correct": 0,
+      "unresolved_total": 0,
+      "validation_status": "structure_verified",
+      "conflicts": [],
+      "errors": []
+    },
+    {
+      "id": "unknown-os",
+      "packages": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "identities": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "edges": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "marker_correct": 5,
+      "marker_total": 5,
+      "unknown_correct": 4,
+      "unknown_total": 4,
+      "predicates": {
+        "core-app@1.0": null,
+        "leaf@1.0": null,
+        "branch@1.0": false,
+        "branch@2.0": null,
+        "win-leaf@5.0": null,
+        "web-leaf@3.0": false,
+        "speed-leaf@6.0": false,
+        "dev-tool@4.0": false,
+        "workspace-helper@?": false
+      },
+      "version_correct": 0,
+      "version_total": 0,
+      "unresolved_correct": 0,
+      "unresolved_total": 0,
+      "validation_status": "structure_verified",
+      "conflicts": [],
+      "errors": []
+    },
+    {
+      "id": "unsupported-os",
+      "packages": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "identities": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "edges": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": [],
+        "unexpected": []
+      },
+      "marker_correct": 9,
+      "marker_total": 9,
+      "unknown_correct": 0,
+      "unknown_total": 0,
+      "predicates": {
+        "core-app@1.0": false,
+        "leaf@1.0": false,
+        "branch@1.0": false,
+        "branch@2.0": false,
+        "win-leaf@5.0": false,
+        "web-leaf@3.0": false,
+        "speed-leaf@6.0": false,
+        "dev-tool@4.0": false,
+        "workspace-helper@?": false
+      },
+      "version_correct": 0,
+      "version_total": 0,
+      "unresolved_correct": 0,
+      "unresolved_total": 0,
+      "validation_status": "structure_verified",
+      "conflicts": [],
+      "errors": []
+    }
+  ],
+  "aggregate": {
+    "version_correct": 17,
+    "version_total": 17,
+    "marker_correct": 68,
+    "marker_total": 68,
+    "unknown_correct": 4,
+    "unknown_total": 4,
+    "unresolved_correct": 1,
+    "unresolved_total": 1,
+    "packages": {
+      "tp": 18,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "identities": {
+      "tp": 18,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "edges": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "version_accuracy": 1.0,
+    "marker_accuracy": 1.0,
+    "unknown_accuracy": 1.0,
+    "unresolved_accuracy": 1.0
+  },
+  "packaging_version": "26.3",
+  "source_sha256": {
+    "python-parser/lock_parser.py": "292adbb4fdb1deceb38ce550b87f8f93a51289b272b9feb2e388a1c8d54bd0ed",
+    "python-parser/pylock_parser.py": "3d58ce5760818f20df0a500a3214edbd258c88c7e162b99c4821806ef418428b"
+  },
+  "definitions": {
+    "version": "Only explicitly known package versions are scored; missing packages are failures. Unknown version correctness is a separate metric.",
+    "marker": "Known package predicates include the lock environments/requires-python; unknown target variables are scored separately.",
+    "edges": "Only explicit audit references between active records; no inferred closure. Empty/empty scores 1 by convention."
+  },
+  "fixture_sha256": {
+    "expected.json": "3080e027291068711f4090ff944562d04a16aeca1f68c72adb007499a690b5e2",
+    "pylock.toml": "3c587a44b2ae36c5fba65c009f6114ba96794cba52c109c87b7479c842d34c6c"
+  }
+}

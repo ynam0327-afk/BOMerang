@@ -22,7 +22,7 @@ def _resolution_reason(row):
     return 'missing_version_specifier'
 
 
-def parse_python_file(path,client=None,*,metadata=None,project_files=None,environment=None,extras=(),groups=()):
+def parse_python_file(path,client=None,*,metadata=None,project_files=None,environment=None,extras=(),groups=None):
     from python_parser import PythonParser
     from pypi_client import PyPIClient
     class RecordingClient:

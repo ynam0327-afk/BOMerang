@@ -15,7 +15,7 @@ if Path(_python_parser.__file__).resolve() != ROOT/'python-parser'/'python_parse
 from python_security_adapter import parse_python_file,merge_packages,merge_declarations
 
 
-def analyze(project_dir:Path,java_classes:Path,pypi_client=None,resolve_maven=False,exclude_dirs=None,*,python_environment=None,python_extras=(),python_groups=())->dict:
+def analyze(project_dir:Path,java_classes:Path,pypi_client=None,resolve_maven=False,exclude_dirs=None,*,python_environment=None,python_extras=(),python_groups=None)->dict:
     project_dir=Path(project_dir).resolve();java_classes=Path(java_classes).resolve()
     if not project_dir.is_dir():raise ValueError(f'Not a directory: {project_dir}')
     excluded={'.git','target','.venv','venv','__pycache__','.pytest_cache','out',*(exclude_dirs or [])}
@@ -25,12 +25,12 @@ def analyze(project_dir:Path,java_classes:Path,pypi_client=None,resolve_maven=Fa
     selected_files = [path for path in sorted(project_dir.rglob('*'))
                       if path.is_file() and not any(p in excluded for p in path.relative_to(project_dir).parts)]
     python_files = [path for path in selected_files if path.name in {'requirements.txt', 'pyproject.toml'}]
-    from lock_parser import LOCK_NAMES
+    from lock_parser import is_lock_file
     # Consume each locked project once; neighbouring nested projects remain independent.
-    for directory in sorted({p.parent for p in selected_files if p.name in LOCK_NAMES}):
+    for directory in sorted({p.parent for p in selected_files if is_lock_file(p.name)}):
         inputs = [p for p in selected_files if p.parent == directory and
-                  p.name in {*LOCK_NAMES, 'pyproject.toml', 'requirements.txt', 'Pipfile'}]
-        locks = [p for p in inputs if p.name in LOCK_NAMES]
+                  (is_lock_file(p.name) or p.name in {'pyproject.toml', 'requirements.txt', 'Pipfile'})]
+        locks = [p for p in inputs if is_lock_file(p.name)]
         # uv explicitly lists editable/virtual workspace members. Associate
         # only files already discovered inside the input directory.
         uv_file = directory / 'uv.lock'
@@ -44,7 +44,7 @@ def analyze(project_dir:Path,java_classes:Path,pypi_client=None,resolve_maven=Fa
                     if isinstance(local, str):
                         member = (directory / local / 'pyproject.toml').resolve()
                         if member in selected_files and member not in inputs and not any(
-                                (member.parent / name).is_file() for name in LOCK_NAMES):
+                                p.is_file() and is_lock_file(p.name) for p in member.parent.iterdir()):
                             inputs.append(member)
             except (ValueError, TypeError, AttributeError):
                 pass  # The lock parser records the format diagnostic.
@@ -132,7 +132,7 @@ def main():
     p.add_argument('--exclude-dir',action='append',default=[],help='Exclude a directory name at any depth')
     p.add_argument('--python-marker-environment', type=Path, help='JSON target marker environment for lock analysis')
     p.add_argument('--python-extra', action='append', default=[])
-    p.add_argument('--python-group', action='append', default=[])
+    p.add_argument('--python-group', action='append', default=None)
     p.add_argument('--security-output',type=Path,help='Write graph, OSV, normalization, matching and priority results here')
     p.add_argument('--nvd',action='store_true',help='Enrich OSV CVE IDs with NVD metadata; requires --security-output')
     p.add_argument('--cyclonedx',action='store_true',help='Generate CycloneDX SBOM; requires --security-output')

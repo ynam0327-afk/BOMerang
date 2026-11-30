@@ -28,6 +28,7 @@ MAIN = [
     "test_gradle_inline.py", "test_gradle_missing_version.py", "test_gradle_managed.py", "test_maven_managed_scope.py",
 ]
 SUITES = [
+    ("pylock", ["test_python_pylock.py"], ["python-parser", "python-security-integration"], 67),
     ("lock-review", ["test_lock_review.py"], ["python-parser", "python-security-integration"], 25),
     ("lock-support", ["test_python_locks.py", "test_httpx_dependency_regressions.py", "test_normalized_priority_sbom.py"],
      ["python-parser", "python-security-integration"], 61),

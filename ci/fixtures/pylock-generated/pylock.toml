@@ -1,0 +1,24 @@
+lock-version = "1.0"
+created-by = "pip"
+
+[[packages]]
+name = "pylock-fixture-app"
+version = "1.0"
+
+[[packages.wheels]]
+name = "pylock_fixture_app-1.0-py3-none-any.whl"
+url = "http://127.0.0.1:51621/pylock_fixture_app-1.0-py3-none-any.whl"
+
+[packages.wheels.hashes]
+sha256 = "ef2c599e8645a245a14beb67854a5249977de4f2e28a97a08c96b5a0c7c1f45d"
+
+[[packages]]
+name = "pylock-fixture-leaf"
+version = "2.0"
+
+[[packages.wheels]]
+name = "pylock_fixture_leaf-2.0-py3-none-any.whl"
+url = "http://127.0.0.1:51621/pylock_fixture_leaf-2.0-py3-none-any.whl"
+
+[packages.wheels.hashes]
+sha256 = "c6ed1c063455239a330ac49cda86ade166cd8e7b15a02797d3f19012dfd86d3e"

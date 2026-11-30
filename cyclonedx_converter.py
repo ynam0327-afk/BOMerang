@@ -82,7 +82,7 @@ def _component(node: dict[str, Any]) -> dict[str, Any]:
                 "declarations", "requirement_contexts", "source_files", "declared_versions",
                 "extras", "markers", "metadata_errors",
                 "graph_resolution_status", "dependency_conflicts", "lock_source",
-                "lock_validation_status", "active_in_graph", "activation_status", "edge_evidence", "dependency_kind"):
+                "lock_validation_status", "active_in_graph", "activation_status", "edge_evidence", "dependency_kind", "lock_record"):
         prop = _property(key, node.get(key))
         if prop is not None and (node.get(key) != "" or isinstance(node.get(key), (list, dict))):
             properties.append(prop)
