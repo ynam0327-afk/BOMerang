@@ -1,0 +1,616 @@
+{
+  "measurement_date": "2026-11-30",
+  "after_review": {
+    "gold_construction": "Hand-authored before fixes. No BOMerang output or Syft output is used to construct expected sets. Only third-party active packages are scored; original lock inventory includes local roots. Edges explicitly listed in lock files only; Pipfile lock has no edges. Marker judgments below test package-level lock predicates independently of root reachability.",
+    "fixture_sha256": {
+      "expected.json": "0d9228c587b41edc6b028c20783f47514f5fe4aec9613b274d66e0c3d64c6186",
+      "pipfile\\Pipfile": "bdb45bbdf95098a9b4d26b004aa09d05d5d374306507253d8f246c4d46e9bf76",
+      "pipfile\\Pipfile.lock": "f2bddc9d15f96a06698a2bfe60d82b8429201f8be267c99258c1675acb6c93dc",
+      "poetry\\poetry.lock": "e7e3c109cd3750663e3f3d442bbd5e95cac4290d08d955f880af8a3990ef92a8",
+      "poetry\\pyproject.toml": "ee4338768d02e638ac9458520bb860a5acf411e25a165cd3acb183fbe902e29a",
+      "uv\\pyproject.toml": "1777f6c47713abb9434c9fa43f9a5d216539d5984b281c4af6ff22556ccb790d",
+      "uv\\uv.lock": "59a70106de7d99bb0882f8d7ca86dad8e077a89854dc169d4632eec5f8877a1c"
+    },
+    "parser_source_sha256": "9a429436b521e3819df8b4f9776fe68e109bb0b440c187b9ed34cfca04545afd",
+    "metric_definitions": {
+      "packages": "Micro name-set Precision/Recall/F1 over active third-party packages in each environment.",
+      "identities": "Micro name+version-set Precision/Recall/F1.",
+      "version_match": "Correct name+version pairs / expected pairs; missing packages count as incorrect.",
+      "edges": "Directed name@version pairs; micro P/R/F1 and exact-set case accuracy. Empty expected+actual edges score 1 by convention; not evidence of Pipfile transitive edge recovery.",
+      "marker": "Package-level predicate (including python-versions), independent of category/reachability; unknown counts as incorrect for known gold."
+    },
+    "aggregates": {
+      "uv": {
+        "packages": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "identities": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "edges": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "version_match": {
+          "correct": 9,
+          "total": 9,
+          "accuracy": 1.0
+        },
+        "marker": {
+          "correct": 6,
+          "total": 6,
+          "accuracy": 1.0
+        },
+        "edge_exact_set_accuracy": 1.0
+      },
+      "poetry": {
+        "packages": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "identities": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "edges": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "version_match": {
+          "correct": 7,
+          "total": 7,
+          "accuracy": 1.0
+        },
+        "marker": {
+          "correct": 6,
+          "total": 6,
+          "accuracy": 1.0
+        },
+        "edge_exact_set_accuracy": 1.0
+      },
+      "pipfile": {
+        "packages": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "identities": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "edges": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "version_match": {
+          "correct": 7,
+          "total": 7,
+          "accuracy": 1.0
+        },
+        "marker": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        },
+        "edge_exact_set_accuracy": 1.0
+      }
+    },
+    "cases": [
+      {
+        "id": "uv-linux311",
+        "format": "uv",
+        "packages": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "identities": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "version_match": {
+          "correct": 3,
+          "total": 3,
+          "rate": 1.0
+        },
+        "edges": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "edge_exact_set": true,
+        "marker": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0,
+          "judgments": {
+            "branch@1.0": {
+              "expected": true,
+              "actual": true
+            },
+            "branch@2.0": {
+              "expected": false,
+              "actual": false
+            },
+            "win-leaf@5.0": {
+              "expected": false,
+              "actual": false
+            }
+          }
+        },
+        "validation_status": "compatible",
+        "conflicts": [],
+        "errors": []
+      },
+      {
+        "id": "uv-win312-web-dev",
+        "format": "uv",
+        "packages": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "identities": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "version_match": {
+          "correct": 6,
+          "total": 6,
+          "rate": 1.0
+        },
+        "edges": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "edge_exact_set": true,
+        "marker": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0,
+          "judgments": {
+            "branch@1.0": {
+              "expected": false,
+              "actual": false
+            },
+            "branch@2.0": {
+              "expected": true,
+              "actual": true
+            },
+            "win-leaf@5.0": {
+              "expected": true,
+              "actual": true
+            }
+          }
+        },
+        "validation_status": "compatible",
+        "conflicts": [],
+        "errors": []
+      },
+      {
+        "id": "poetry-linux312",
+        "format": "poetry",
+        "packages": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "identities": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "version_match": {
+          "correct": 3,
+          "total": 3,
+          "rate": 1.0
+        },
+        "edges": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "edge_exact_set": true,
+        "marker": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0,
+          "judgments": {
+            "linux-leaf@2.0": {
+              "expected": true,
+              "actual": true
+            },
+            "win-leaf@3.0": {
+              "expected": false,
+              "actual": false
+            },
+            "tool@4.0": {
+              "expected": true,
+              "actual": true
+            }
+          }
+        },
+        "validation_status": "compatible",
+        "conflicts": [],
+        "errors": []
+      },
+      {
+        "id": "poetry-win312-dev",
+        "format": "poetry",
+        "packages": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "identities": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "version_match": {
+          "correct": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "edges": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "edge_exact_set": true,
+        "marker": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0,
+          "judgments": {
+            "linux-leaf@2.0": {
+              "expected": false,
+              "actual": false
+            },
+            "win-leaf@3.0": {
+              "expected": true,
+              "actual": true
+            },
+            "tool@4.0": {
+              "expected": true,
+              "actual": true
+            }
+          }
+        },
+        "validation_status": "compatible",
+        "conflicts": [],
+        "errors": []
+      },
+      {
+        "id": "pipfile-linux312",
+        "format": "pipfile",
+        "packages": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "identities": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "version_match": {
+          "correct": 3,
+          "total": 3,
+          "rate": 1.0
+        },
+        "edges": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "edge_exact_set": true,
+        "marker": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0,
+          "judgments": {
+            "linux-leaf@3.0": {
+              "expected": true,
+              "actual": true
+            },
+            "win-leaf@5.0": {
+              "expected": false,
+              "actual": false
+            }
+          }
+        },
+        "validation_status": "compatible",
+        "conflicts": [],
+        "errors": []
+      },
+      {
+        "id": "pipfile-win312-dev",
+        "format": "pipfile",
+        "packages": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "identities": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "version_match": {
+          "correct": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "edges": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missing": [],
+          "unexpected": []
+        },
+        "edge_exact_set": true,
+        "marker": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0,
+          "judgments": {
+            "linux-leaf@3.0": {
+              "expected": false,
+              "actual": false
+            },
+            "win-leaf@5.0": {
+              "expected": true,
+              "actual": true
+            }
+          }
+        },
+        "validation_status": "compatible",
+        "conflicts": [],
+        "errors": []
+      }
+    ]
+  },
+  "before_review_aggregates": {
+    "uv": {
+      "packages": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "identities": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "edges": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "version_match": {
+        "correct": 9,
+        "total": 9,
+        "accuracy": 1.0
+      },
+      "marker": {
+        "correct": 6,
+        "total": 6,
+        "accuracy": 1.0
+      },
+      "edge_exact_set_accuracy": 1.0
+    },
+    "poetry": {
+      "packages": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "identities": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "edges": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "version_match": {
+        "correct": 0,
+        "total": 7,
+        "accuracy": 0.0
+      },
+      "marker": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6666666666666666
+      },
+      "edge_exact_set_accuracy": 0.0
+    },
+    "pipfile": {
+      "packages": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "identities": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "edges": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "version_match": {
+        "correct": 0,
+        "total": 7,
+        "accuracy": 0.0
+      },
+      "marker": {
+        "correct": 4,
+        "total": 4,
+        "accuracy": 1.0
+      },
+      "edge_exact_set_accuracy": 1.0
+    }
+  },
+  "baseline_note": "Before-review parser has passive environment_applicable output instrumentation only; expectations were authored manually."
+}

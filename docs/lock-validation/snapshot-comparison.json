@@ -1,0 +1,4020 @@
+{
+  "base_commit": "df0ab8c3ce0af21291eb7bfd4050eff953cb5c34",
+  "source_sha256": {
+    "python-parser/lock_parser.py": "9a429436b521e3819df8b4f9776fe68e109bb0b440c187b9ed34cfca04545afd",
+    "python-parser/python_parser.py": "3befa741c2645c5cc7d25d7bccc822e2c58ff6086f17b41eb6f6299f7a5c697d",
+    "python-security-integration/python_security_adapter.py": "f4a275fa03db0114de093d1db67d3c20d831738374fa4047e3a2b89e5d4828e5",
+    "integrated_parser.py": "8b0a36ed9fdaf43add60f16ad8a4b07da961442c6056b69cfdebc5dddab1beaf",
+    "cyclonedx_converter.py": "436411e1fd9b637b1810f482b16005ad560b3634b192c7e2eec43c02a5a4c94d"
+  },
+  "policy": "Offline BOMerang comparison uses the same limited frozen historical registry version candidates and empty transitive registry metadata on both sides. Syft freshly scans the same source bytes. No complete-source independent accuracy gold. Selected graph and complete lock inventory are distinct.",
+  "projects": {
+    "flask": {
+      "input_sha256": {
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\.devcontainer\\devcontainer.json": "b8fdd479fae20d10e0563d343d4a8e3fa728a88288ef8b24e9e9c761f1e00dc6",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\.devcontainer\\on-create-command.sh": "b863a4cb17ddda2276b26ca97949e480a04fdd89000d8b3a292a95907cd0dafa",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\.editorconfig": "f45c88dc00e3e9f273cc30b2f139ee880ef27a6a404ca4d2fd7f0e96f9ec0f9c",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\.github\\ISSUE_TEMPLATE\\bug-report.md": "d4828e11051d02342734b905c78ae9dfc2f611f7a373d9fd3c4cdf8895849388",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\.github\\ISSUE_TEMPLATE\\config.yml": "93fe05b934a1bc6f1537b211af1695401926b01e239b152449ed623f2258fe51",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\.github\\ISSUE_TEMPLATE\\feature-request.md": "09f7166294a022f7926f32a0c3a785706b3e777f53586dd2cfdf07ee172410b6",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\.github\\pull_request_template.md": "f92d7fa6366d19dfed8f7b49e753c506c39bb17e23f0908da9dea408f0f07800",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\.github\\workflows\\lock.yaml": "1539cb23c54fc10e2b49a3a69c9df9d30ecd768351e9f24193e2d32213f78618",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\.github\\workflows\\pre-commit.yaml": "43312d3b066890017f7ceecf46098c0bf841b1a9b8bf028231736a7afe46d7bb",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\.github\\workflows\\publish.yaml": "1591dce0b0b353deed5908511daa41424356866c2b5cf869e6a42311d32f294e",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\.github\\workflows\\tests.yaml": "eec391131b087010c365426c22579848fbca054a1bd18908034777cffb2dd085",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\.gitignore": "a23e3badc7c5092fd3529fbe465c342a97a309ad2a2f74b5f795732d5b8169d8",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\.pre-commit-config.yaml": "e7e7ef2341f53466b193fac0ce7f51bc7ed76b72375cd4348c795f4c00ef32eb",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\.readthedocs.yaml": "86214302cbc2ec1e25b78876a17947b130c43e08185cae6c67f0c9eb1d9eb9c4",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\CHANGES.rst": "792e2506b6fd603fba8fcbacbfa61153249cd16eee3a22edfc27911709ee4b42",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\_static\\debugger.png": "2979c9c95ae0fe68a6f5c0055833744daa735f56d3495ee5a41c139ad8567c56",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\_static\\flask-icon.svg": "15a96b930d2669772c903e80a0270fcc859148816b53e18d203cb743d4c586f6",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\_static\\flask-logo.svg": "8c6575b215bf0588eab1b41202ba626381bd2626da283547e17cf4c1c176251e",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\_static\\flask-name.svg": "d04bb08aa90285c8702555a7b3c352bb59defb1f5e736598ea7ad9df4bc06024",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\_static\\pycharm-run-config.png": "eba3aab19b6969a1268e93b91e19a856430aabe14f90c3ff1228043d88682704",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\api.rst": "08650a7a23f8b2f0ca46f52f66c79ae578fe105b33a6ee541c20bc6aa70e52c9",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\appcontext.rst": "6ed25a4ff0d4de95f09173e675117daa1012b3fc8776a94799ff5e60ef5725a7",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\async-await.rst": "d8ccc9c865191b6465eb45e421af4a4c89372fcf9f7251ba5b0b99f54fe55a5e",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\blueprints.rst": "0efbff2912d81e24df4e1d9400657a153cbbfe93c9d3035a6e51ae6ba2d34734",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\changes.rst": "94c7e3657f8795af8f66d20fb6208f83df46bce9cab9b82d2c16ad961a87f7e0",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\cli.rst": "e8e5e9b220a5159e9c9c8b413de499aa5a51cd0ca487681e2352bbdf6f9b0cda",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\conf.py": "a9732cff1ca5ee0420bc5f656df105c32cea32389033742c8f46dffab3b435cd",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\config.rst": "096ba095a405c0cc9e6c65f2e0374812a42160703d43445d53879ee8411d02e6",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\contributing.rst": "cdc14281501dd108702e0c779c2ea2a7f2635e66a19738bc4ff93d5149fd9da6",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\debugging.rst": "09bf141a35b5dd6ee45531bb77d9af7bfb94b46c8c8c11f36c26317de07e7b0c",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\deploying\\apache-httpd.rst": "676271e9f5f3b317eb282a8b3888d502813e58e8247791d7a56210e6194d4728",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\deploying\\asgi.rst": "794272b10a80d1ff9e700b19c365ae969c94043d0aff2c0555c8fb78c9e837fe",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\deploying\\eventlet.rst": "21f5d3c174c8a99672f97830b6dc5b9c84aada11873598d11f4f98de822ea9c2",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\deploying\\gevent.rst": "e542fb5acda27dda113082a4caaaf3bc6b029c3e6f7671611a35905a9740c077",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\deploying\\gunicorn.rst": "653799579fa07e492b14c8549f9be00b82be817d0b22a65b1f6fd3b74a8ec484",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\deploying\\index.rst": "2608f551ae1583260af8248c963db3e78cc71d736c17beb57239aa4e6920d63c",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\deploying\\mod_wsgi.rst": "852707fa7eac584cc0715d1bd5dca3d531b4a2688a2c30241db7b7aff27a652d",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\deploying\\nginx.rst": "baae442b157057d9f331ef8c2de16065cf3de2e5d6f9b0448e8f74912612e666",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\deploying\\proxy_fix.rst": "d7da21c812c72a8a8b3d8c74240df3593f626c3b285f64488d4dc81365a4b855",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\deploying\\uwsgi.rst": "82668e3aa6927b0a88bd5b6e5da06ea6852877e5cd7fe4c02520eb33f61494d0",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\deploying\\waitress.rst": "7b8969c54e098fba0166cff4b0942f8d1b97764f7a9a55c6b56415137bb9bdbe",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\design.rst": "f30b92ea13bf767cb087559763489431635015bb6dd13937174f76b9121685e0",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\errorhandling.rst": "c70de929b0db0e71713336d6bc112519934488543c245afc8c387a340f48d32a",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\extensiondev.rst": "f430c2d64bd2e6e6bc3a45ba165ec6ea66f7f29e17d3cda82eff77d3679a99cf",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\extensions.rst": "ccf9b1eb72261ba34b9dd76a483ee3979091916bab0d3b79f7fe4667f418d42d",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\index.rst": "65e5eb6737b10c569c6caa6ada73737bc36e6bf0017da5fbc625d1415db5ebda",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\installation.rst": "e64eca82360fb0fcae6d818918fd80ee679e09bea3c5c21901e69ca6f0306265",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\license.rst": "1e07e9c25f2618a040560b70e63f42259eab24e558d0f3532e6163d751cb4eea",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\lifecycle.rst": "e056e80bc5cbe46cf616c335b08fc0fd6aad513f3fb1f8fe2d02807dfe0c504c",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\logging.rst": "97296444d10794b4a8329f7ce662f46d7d2f221a870b1419ffb065bbf2c2cddc",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\make.bat": "28aa5a45fae5d43d8a0e7e3d656e42a592b30d05a0838521bef6216d450b93b9",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\Makefile": "8b6587b859607f200f116e2cb043fc358e1c3a26c326b563bf348453cfc68307",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\appdispatch.rst": "4667bfc0b00ef6cc5a45f6e5ec2f55a585dbe611bea9a4041928b5d6ad7f7935",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\appfactories.rst": "af73c96a28f1343bafb20832691088ab5600b67e4af51d79a23dfaabddfa293a",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\caching.rst": "69f3d64582f923c04eb89dfd4112bef1173d0a5352b94832c891cb36633bafe1",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\celery.rst": "d38d301a9a97ffba6fbc3d10269c0c07afb9e9974fdc04115abfafb3a3dbd9de",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\deferredcallbacks.rst": "b9d44479bb2af5827b5ee0a953ab3138db11dda8d1cd7ada68963b55b5031adf",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\favicon.rst": "e05bec2581b68fb72e992de5fbde3203bfc75e4a71611eb1fab8eb1cdda5f69b",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\fileuploads.rst": "1db4e08f5a4435abb41946314bb35d5d0b3e86723db02961ba5bd8f9f9f9a556",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\flashing.rst": "5802f174e23a0392bee1e52bdc90ea6c6d658cc74a6f6401e174661aa2a7c01f",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\index.rst": "e41c5117727b09d67aac1f6917e810484c82ae467f2c9c77bc19e300ed948c9d",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\javascript.rst": "c6939c32456acd057ebbf036de40d2d75cba7904d39f18a772270795a7fa41be",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\jquery.rst": "3bf6ce863472c428f9c3ce23f542b3e8b95ddc7bce64d6a60bd8ca2b93293656",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\lazyloading.rst": "cddcdbf43a1c32ff59d890672cf568770e837f53ff8879f62a5796f3e34c5087",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\methodoverrides.rst": "d5a7d8b280a4e61016ee4be39e8c15e5b209076720e9235b357e48473fa07a56",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\mongoengine.rst": "b6498afc2e8264b89baae93b49d308bfa868d1ea61019ea14fa07f744c7244a7",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\packages.rst": "230814a0edf6512b81e94442924fbadc7299d4b3a09d9ae70e95bfbd6f352f8c",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\requestchecksum.rst": "de35760b81ceb3a402fba66ff4d899aa1efcfdf4f240ce3a075ea3b123aa4a3e",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\singlepageapplications.rst": "363abbdf6ee25f665e6e4ed86da02ba3d79b730f623be082647789123fd2d208",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\sqlalchemy.rst": "5bfb2f4d3899caee383b8f39b06689dc3d124808ad99b539a2fc73601508613c",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\sqlite3.rst": "6ee6fcaa12dcf1ce11b3883d1e4d1a0f1a413958679649da5ac0ce9d3b06b533",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\streaming.rst": "8c647dcfaee32f938d8d58fcc23e67a9c1fdb9b56c07ac714c49018696ae799b",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\subclassing.rst": "5f7e400c7970951eb104df5a2d9613c8986a3b05c16bf622d7d1a6ddc69d720b",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\templateinheritance.rst": "f41b40dea855682d9435edf0ff3a27b5f4267492325b8ba447c419e649373e70",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\urlprocessors.rst": "816aa72b588023fbed0f46986cd413132040b8d0a144596781cd3c2fd2a865e5",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\viewdecorators.rst": "2e461ba65df1ba86c01b49f20b5c118d75544796ba637c8bebe8c4789c761144",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\patterns\\wtforms.rst": "a76dc636a5c9adbc57f587c6060645aa01ac5ac89c4ff793a5ad340f2fe5cbb0",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\quickstart.rst": "7edf2b08a926b08149ba13d9d8124431244568b9de06791aeefff44d39491071",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\reqcontext.rst": "af99d77d335c3dc83603634ff14405e277d562df4e0f28f1f18073b40c9e533a",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\server.rst": "597030d2b5189314f3998d74de85c369f6f0bf4b5bcd2923f5d0c925f66951e9",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\shell.rst": "10a86c0b756ee35d77620867255ecc658e05525aba9b987be153dccc607a4dab",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\signals.rst": "b5c0e6bb0ec158aa9cf2bcbca49ed0090c5c0942bb4da7a7578af27d01262f84",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\templating.rst": "6b4812ce69bebba715fe7e0b3da4ecb7c2ea2e41bbe622d54ed192c5bc5a730d",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\testing.rst": "b7b2c4780508802da18543ec8d1f9fe8a155d26144995ed38b13d39d568c0818",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\tutorial\\blog.rst": "e38d7c41b6cfc3a20ade1f8318ba2a48e6e658ea0be93f5ff4523868e7e83ee4",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\tutorial\\database.rst": "1bf708854ef39ef20e7854f484c134855a6ff2f2d120d954db9f7e17def54e7f",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\tutorial\\deploy.rst": "20293623ad985fe72e06523a8f851bb253beccb84c0362708284ec484ca7be97",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\tutorial\\factory.rst": "47d67dbd5278da36613b7c045a35fc5744563d222d9c4b871c0c07901a844f45",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\tutorial\\flaskr_edit.png": "5bce7fb2fd68beeb77204b908573e282ad3654a738635803cef2634460bbdbf4",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\tutorial\\flaskr_index.png": "5bf89de3839acc5b7426ffcc29c3630d367033afa9c47c1f1647bd0d83b92051",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\tutorial\\flaskr_login.png": "1963095522d1eab0c6dc563d9376eb6ff997879c9895bb41709fe9a309aeb91b",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\tutorial\\index.rst": "c97b064670686bbb002a720174cbf5feaaa5c615fa317c1cbb901bb214eb81ac",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\tutorial\\install.rst": "452b569b3673147eb0af5d1e187a5bfa083d6a90fcb25163611c9a90f437d9f1",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\tutorial\\layout.rst": "6b1c0b4e5c08d296703c26dd642dbed4097e0745b44d6d175e2a5debd0eed3fd",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\tutorial\\next.rst": "035d30c638eb8e2596738efd8033d370bc6642e357d43b24c104b9cba4761ad5",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\tutorial\\static.rst": "233079012d511e3640b35abfe69014e2cab668027e3ade0e31deb03350f6157b",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\tutorial\\templates.rst": "3d06b3eeb8bc02a6e30ed95fd579dc4e0fcf59986ecac7f3181648f5611a5f7f",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\tutorial\\tests.rst": "2fd6e84543d49346d504d87e17e99e0969b5848e9932f6f2118445cfdb08a374",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\tutorial\\views.rst": "7f1856b2432fb9ae865063d1b441fb1f41cabc09f09296ca755ee9152ed2d9af",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\views.rst": "225deb1feed5e285a23c151c1ffd9ae7be3106b436f94d2f3f179c2b438b01d6",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\docs\\web-security.rst": "75044a9c1f605be3b1914094c019fd4e89316e56fa60f7fcd11929d9b5da3acc",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\celery\\make_celery.py": "ff32ebf85ef8791fc07177ffe2dad6020fad34a4a57831d37a8bd8531f6e6707",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\celery\\pyproject.toml": "00d27458e466294e03bd3be48bfb8c436be5f9bd49cee885e2fb2d88f2b684b5",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\celery\\README.md": "c31bd98ee22d28e11f183815dfe5727342260d0582a3a5e89ab552c5611d34c8",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\celery\\requirements.txt": "96eaefbbd532b79f687e17d0418807257cddf6f9c1d15aad0b11683ebf23a382",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\celery\\src\\task_app\\__init__.py": "172de995eb076d7ea1911f20bf4c2fcb72dbc3d7eee3e5796c4cdfa2dfd486ab",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\celery\\src\\task_app\\tasks.py": "d2c365c8ed2f5abf0b5b109361ebe58941559b7d67e57f96d6a6b7bd69970364",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\celery\\src\\task_app\\templates\\index.html": "2ca135b39b9e685a164001abd6d8acb985fec1e126c2a6f36fffbd59b2117f10",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\celery\\src\\task_app\\views.py": "cb9f3c9ebbb359bae6d49f55fd717700062691d2be60f1700e2abf7060082704",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\javascript\\.gitignore": "33e8459e8e10c3260d9b06a2d3a256306cbc154708601d734bff17c42109b319",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\javascript\\js_example\\__init__.py": "ea2307cfd406f1b66de1537bc11eecc7d9ff2bf098b65befbe52e99a52ca2b09",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\javascript\\js_example\\templates\\base.html": "08d0064958cae81c9b2b30e50ba233195d211316b7e44988fad6ebfa4b42decd",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\javascript\\js_example\\templates\\fetch.html": "47c946da9cad2e382ffb69dd9cbde239dce4223e1128cc4b2292d396d3b0a4ca",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\javascript\\js_example\\templates\\jquery.html": "4fa2ef87d2f563ff3bfe54429eac4bdbb674aeebe1377efe38b3cba9d96f1643",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\javascript\\js_example\\templates\\xhr.html": "e0f2cbefc4be46244d9fc787a47c16dcecaabf26b91409ada20c5669861fa763",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\javascript\\js_example\\views.py": "221cbb10e105b7463f25e0f296da6efc4db0346f49c6127f07168f283b3e70ca",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\javascript\\LICENSE.txt": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\javascript\\pyproject.toml": "2efeb4bc2175dd05aa6452dd11ed761cbeb278bb3ce1de6aca2ed0caf29ce12a",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\javascript\\README.rst": "a420f6bb103403a97f5568e92082263827618b639ae62aaefdb5076f9377bff0",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\javascript\\tests\\conftest.py": "aff1ac8ea5b7c6e4d7adf67a0eae5c13cbb9adf38e1a2434e6cc7e6824c56b11",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\javascript\\tests\\test_js_example.py": "52a0ce22402bb671b391cd278c2ab0865d2d5f9d6daf8d4387ef23337f0a026f",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\.gitignore": "33e8459e8e10c3260d9b06a2d3a256306cbc154708601d734bff17c42109b319",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\flaskr\\__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\flaskr\\auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\flaskr\\blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\flaskr\\db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\flaskr\\schema.sql": "c23021b8a5229cedd3191825850e963f393790a794d31ac2f83846a0c5d559f7",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\flaskr\\static\\style.css": "b7724c7981be21b5a13484c8f7eb9df306f06a88406db3dc7619b80aa040e372",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\flaskr\\templates\\auth\\login.html": "f0d4ee341a19c8f9d51a66c5da624e687e58de7e3fb2ca41c6f5b8d07e20a6c1",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\flaskr\\templates\\auth\\register.html": "53da308c1d62f057613ec8e445eb70e89404288f503156102d1e3e39ec5b2153",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\flaskr\\templates\\base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\flaskr\\templates\\blog\\create.html": "f41e3166cfd09d41a88def1896fb93631e707b0d9968b14ccb00953263e20025",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\flaskr\\templates\\blog\\index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\flaskr\\templates\\blog\\update.html": "0e16cd0d933914628e890411dcddd7527fb96b5a7c9113390d93b3e79b44b5ad",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\LICENSE.txt": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\pyproject.toml": "8ea666f85481f44bc7a5cef54e39ab939f92f5f2cb576f9a6b959866a3fac0aa",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\README.rst": "e6c7aa25f5a857ce3b30c0b2a2d0d7a25bbf0f1c96d700e1bad2868c7ea231f5",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\tests\\conftest.py": "2778b7c035d917bb0909ec6ee2f9d61ccba030ff8ae635ff65a52c133ec5afca",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\tests\\data.sql": "244a542220a64bdbf9bd3340f8280551b95e6d3248ead974fdd0a07a7dd06a0c",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\tests\\test_auth.py": "cbbe178c9980d8499561d8eae72f01b8abeead2fa10c9d5f71427da4af38a938",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\tests\\test_blog.py": "a4c01c486e86aed522c3ade398bf4016f6ef59bbada2c7c5f69eb55ce297877c",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\tests\\test_db.py": "324baea21b981575b4e6d92b6517f21ec2ad86a6138010863a9fcfb4f984e649",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\examples\\tutorial\\tests\\test_factory.py": "1906cfed379afe315b6ad7db3c71c951ac87c53b57b28b04b5b6c84df2a79e01",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\LICENSE.txt": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\pyproject.toml": "e14476b8d0cadf862b25eee62f63793db0cf941a96cb8b8a9eaee6ce2a70c4f6",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\README.md": "1f2de14735b1ee9d3a342fa7c5d5e87b95727276c0a56c8a9d77221f37880602",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\__init__.py": "987bc937d4b0b65d510ed8c2a82218c889e22bf499fe5fe1a94ca73b382927da",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\app.py": "5c6aa0151b0b8018732280761d27eda0c4c83378630e21faadd57b73783720a7",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\blueprints.py": "a79404da5635f0622d6ddaff44a46967c0e8d7b8343ef4062206644940e15f69",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\cli.py": "3df87bdbe07196fa07d101c20ce7351ef5c6ecaab95deb5fdf3ccdcf690d4879",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\config.py": "3e2a85d033da9ba1d6d051f8087d61a574c17b7d0d4b38cf10ec2bcf56fa92dd",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\ctx.py": "b0f2b36a1aad831692eced32f44fcdcd424d503c930fa3381a40eb56ed9f5376",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\debughelpers.py": "3c6203852b56fde7d18e969adf31c8a68fa1b52b49391e35229dce2563d8070a",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\globals.py": "5dd419992b4198f22cf2df77b63c7aa4eec19b78286c068e3569057141da19ab",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\helpers.py": "ac96607bbfc9dbcf09d5442fe7e90d7f8a046b0df7d8f3fc3535b44112016d71",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\json\\__init__.py": "84b351f3df296aaa1e7dd78086b69ae70c89cbe6e6441da4d9d578120572d99f",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\json\\provider.py": "e62984cd8e478d5d87a1456b41b24ba970b330da595df0f46355ea74b5765c10",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\json\\tag.py": "0e168dc2e20e85db7647be28382f58e19f19a6bc4562245be5d50fe5bcb220dc",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\logging.py": "f2c33758c4ee6e2d5c05bd9cfe53e45a937427c74c02aae029160b2e2d5d0952",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\sansio\\app.py": "e446f1c0739c86072966a4326a503dbf20c1a299273af0e0e815705c5c850f6b",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\sansio\\blueprints.py": "4ea7beec4919fad6d67219bc883a027c3f38f1fd3fde72efe8d3637883ef1f03",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\sansio\\README.md": "fb45f5b440a78a59b3d5ca20c7e621370e5dee0b8aec62ababf0c45763b3954d",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\sansio\\scaffold.py": "c120125d8745456266a9c2f45eaf93ecdf8f0d55128851af8cef643d9839f1b9",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\sessions.py": "76ebd81a608687f1f772032ecb6a1e4a3ac2b02bcbca517808128e5e9374426b",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\signals.py": "57b94c530c3b0aa809d93854067d4f89ab59b506a73b2b7b399a6ed86648fb7e",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\templating.py": "207b1db05f9e0493c2244d0024b0a2d558619f2b4e19dcc70a7df24e1cfcedce",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\testing.py": "cf30bb5f184158e3fd1faf7b215ff8486ecb8372f36f93d68b210ff77fca4171",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\typing.py": "2fe2f9b768ca812d1a3a65618a843fca5a9c8225459c0eb2c4ef912cd86af865",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\views.py": "c73271ea826a18495386d12085937b65018cc394c3172b91c5491e73046e0280",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\src\\flask\\wrappers.py": "8d492fe2655e93622ae21c3177846faab20c6faf41bf43c49438162e6779391a",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\conftest.py": "ea0734fd65cf1fd22670f2d525bbdf9936bc2a2c6bd67a9b40a3a2edcc87d8d3",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\static\\config.json": "28d7be9c2566e893e5e2da9eec54951032b55485fefc36ab4d53fa97b271c981",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\static\\config.toml": "1551d036dd594e88079db2179d045df595760af46dd6c80c11ef828fa2f7a02a",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\static\\index.html": "7f6f02fe6b981005a81f27dab9bc6d8be4cb074c0c8c5647208ddef5346c9ac2",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\templates\\_macro.html": "5c0daa9f0a49a4eddab928d994a5ce0f3794e057278a6d7689ee6531778bf26b",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\templates\\context_template.html": "857bc7cdd820b2aa8ed9e5d195be848460d34f33c842271a324d8489bcda8034",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\templates\\escaping_template.html": "3913ccdd020e22efe55aff4cd74d5b3c766df9b9b2f018aedbaeb7680a0ee748",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\templates\\mail.txt": "f1ff63d4fc54a3f75e19bae926e0ddae28b5eaa13ec6d57d454ea660f544ffae",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\templates\\nested\\nested.txt": "efa3e5343b700d55a364c3c746506a497f798d8e767bf45664224a65f4569005",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\templates\\non_escaping_template.txt": "a1bf0b2dc534994c5cd3e2eddee3d81b7c9be229dfc35c57284507576c0fe214",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\templates\\simple_template.html": "7746a4931590d544240e22f8e5bf2752f084d0aa4be7bf43862a1896fef5ddb1",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\templates\\template_filter.html": "1e499ffeb7db1bdb46ad1a26ca8b37bd0d87f2e7ebc1ef81d912fed8b7c525a0",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\templates\\template_test.html": "8376605103743da3a2cf6f3dfc0c4d78fdc809f476f688336d09777c2bf12bff",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_appctx.py": "4e40c0ab6c7b7bd04b9e286a329ffba7c32082969961176aa8c30a0eb78a7fb0",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\.env": "3739562018bb8d8aeddbb540fb4c53e61af5385fb4d3b613e784057c3129ccc0",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\.flaskenv": "8933d1515cd054314d9f79b2295ac7833604768cb91e2762607a5560609ea6ac",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\blueprintapp\\__init__.py": "87622ebc37bcfe87d81be1437e4b97a4c2a8341eb3df38461dd37a0b89db07d3",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\blueprintapp\\apps\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\blueprintapp\\apps\\admin\\__init__.py": "5e849dc6984b0b3944ea687e40d96da9d5a9f42e32aa5b4035dedef4558ad83d",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\blueprintapp\\apps\\admin\\static\\css\\test.css": "1750c6f80056de8eb2003f4d73a23357d89879f65e387867e7dd34f4b3096e86",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\blueprintapp\\apps\\admin\\static\\test.txt": "95c3e2ba78ba2d1febc399b1ca3466cfc88c7227e249236a3c5948ae62cace36",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\blueprintapp\\apps\\admin\\templates\\admin\\index.html": "d8e592e9062ac5a6ab9d901690bbda9b43f6412a1d44d900e8cd397843952f0e",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\blueprintapp\\apps\\frontend\\__init__.py": "1630cefb5d073808e8b4164e4d910f69aee57a93eaee53debb575e7e7aabb83f",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\blueprintapp\\apps\\frontend\\templates\\frontend\\index.html": "85c0bb0ce45263118d2b90c0202571d41785565cda6a7c5c2213834309bdaf08",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\cliapp\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\cliapp\\app.py": "b0c37142ff064f6d7f3ca21b8acec34a0657cf1a7c354178d5e3acc0879c7467",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\cliapp\\factory.py": "3a93cd69f200848e8ffef6b2abdaa5803fb5044981ab64297f8c7d6541820570",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\cliapp\\importerrorapp.py": "5ad812b09337f9699cd2b6aeebfd7d6f14045451de846b0503d746a34ce8a8c4",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\cliapp\\inner1\\__init__.py": "d3885f0114c83025a754fb3a8582634946541c9aeb72fe4f90af27554a6d4c83",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\cliapp\\inner1\\inner2\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\cliapp\\inner1\\inner2\\flask.py": "570567aafaf185348cffa097d904b964c44fe1a92c5ec82488b97e3d93dbab38",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\cliapp\\message.txt": "f41c9f8b6285b72bbd8f18a781c679d49741835c0ac49b5cd953768002e191de",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\cliapp\\multiapp.py": "0580225ea4edb705c2e412c5ac6bd27d659cc239f0243467a33eaa9ee74675fc",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\helloworld\\hello.py": "42722083156af9f3eb82e3a88403f4191b9dfcb5f9e1c3432e79f02827b0ccf1",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\helloworld\\wsgi.py": "c1d5a162364e71546a8a8b76eb7fba0381582b8546ad14189f6431e647b7a547",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\subdomaintestmodule\\__init__.py": "31e4dbd8ce53affded865990aea6a44db0bc46a0f44ee3fd6c14106f84a65cad",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_apps\\subdomaintestmodule\\static\\hello.txt": "e4fbc4e56428293f5d5e439367adef7c6f45d22032b324e64935f4740e2e8902",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_async.py": "0a6a50bfd651581478abe8cda5c94aba6d70df35567a220aabc7ba08202d471c",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_basic.py": "14f1b45df7cebd1c556c0b67e06a581b9ab316fe1d2415e724d287077484b65f",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_blueprints.py": "63592f00e0151b8f4362fdae5fa231c42ca638cb4d2b94fabe216e39f3874142",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_cli.py": "bc9b456bcd5c8698f4a809ca9c5a595b8be47ac5f8f057442d6c78498b70e3f8",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_config.py": "09df8aec5f88df421fa5b47bd66ee4e3aef23384c7c36a1be191d24723caadd0",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_converters.py": "4f529ca6ee85a88c487a488807ff30cb8e4672307b9017f348174a67a5984347",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_helpers.py": "2fabfd1624e41150f0913431c5e37b71e69b26021e31920086acd6e773f6594a",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_instance_config.py": "26466b388aabecbce19f2122bf0631e964bb79fdab84eae4716fe488d71b3857",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_json.py": "f6c73c61a602ee3b8b87bfa90284fbc96e567b77c3a6d86c0e3919c5f12b64c6",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_json_tag.py": "019a2cd9b43245667b178e023dbd3541086f561677c32f06fa2eb85fd81aff65",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_logging.py": "311ea43751a836c3d585a40f08fa54a60d783a232aa50c5ea1225b689e9ac683",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_regression.py": "2749a17454a9aa8a610a2213d739046488af06fe742da1c06802d00ab28a3bf8",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_reqctx.py": "8c19e1468ed3360efccef5e5ea886377cfe5baf8bb259b34dc84ee993974a764",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_request.py": "4e9b4bb6fa9ec22285bf8c5004bec5a32d25b60ab1717acd38f98ed8f6ec63c4",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_session_interface.py": "d3990141744f27683503ffc17f46042b9fe0b10119c77e414ea47795079b7dba",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_signals.py": "eaa27de84a44ad1f1b0baa883ec7b76793ee0973362646a7f93ebb7d5e3b2abe",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_subclassing.py": "0d325f8099e38403287a0cd8f1e184884beb5c345ac894300f2aa469a04cbd10",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_templating.py": "d20c5f1f67fdc81ed0f9fdaf450b699fa9cb787e2eb1b40637b4c758a1e20e19",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_testing.py": "ebfc988c866b0be05c1b8447b6456600ac94523a4058616f0fcd422bfef4ef7e",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_user_error_handler.py": "f05213bb275e08d354bf9750eb3a37aeb8fc713a8beee7edcdd3078d11af9d60",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\test_views.py": "166328b1cef85fcd8f4336ac1c1a27e40444c9d26c54b46a1321fbfc11a4fca9",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\type_check\\typing_app_decorators.py": "1236df0a3447c828b1401cc56a31f1b988d6a4aa4944e63bf678c5470e373859",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\type_check\\typing_error_handler.py": "6ca69ec7b4813dfac97080cfb49b9c2d41acab44351e86620e337e1f25674604",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\tests\\type_check\\typing_route.py": "4554c7c77994fdd2ba2a8c50756c418aba619707f3e951551f26e8e9fd37c72a",
+        "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\uv.lock": "447932c8140e451a45e55b6516429a6f6f2ca846b12edbb11a470fcc86c6a0ec"
+      },
+      "before_lock_support": {
+        "unique_names": 21,
+        "identities": 24,
+        "pairs": [
+          [
+            "amqp",
+            "5.1.1"
+          ],
+          [
+            "async-timeout",
+            "4.0.2"
+          ],
+          [
+            "billiard",
+            "3.6.4.0"
+          ],
+          [
+            "blinker",
+            null
+          ],
+          [
+            "blinker",
+            "1.6.2"
+          ],
+          [
+            "celery",
+            "5.2.7"
+          ],
+          [
+            "click",
+            "8.1.3"
+          ],
+          [
+            "click-didyoumean",
+            "0.3.0"
+          ],
+          [
+            "click-plugins",
+            "1.1.1"
+          ],
+          [
+            "click-repl",
+            "0.2.0"
+          ],
+          [
+            "flask",
+            "2.3.2"
+          ],
+          [
+            "itsdangerous",
+            null
+          ],
+          [
+            "itsdangerous",
+            "2.1.2"
+          ],
+          [
+            "jinja2",
+            "3.1.2"
+          ],
+          [
+            "kombu",
+            "5.2.4"
+          ],
+          [
+            "markupsafe",
+            "2.1.2"
+          ],
+          [
+            "prompt-toolkit",
+            "3.0.38"
+          ],
+          [
+            "pytz",
+            "2023.3"
+          ],
+          [
+            "redis",
+            "4.5.4"
+          ],
+          [
+            "six",
+            "1.16.0"
+          ],
+          [
+            "vine",
+            "5.0.0"
+          ],
+          [
+            "wcwidth",
+            "0.2.6"
+          ],
+          [
+            "werkzeug",
+            null
+          ],
+          [
+            "werkzeug",
+            "2.3.3"
+          ]
+        ],
+        "seconds": 0.1214282999999341,
+        "registry_calls": 28
+      },
+      "after_selected_graph": {
+        "unique_names": 22,
+        "identities": 28,
+        "pairs": [
+          [
+            "amqp",
+            "5.1.1"
+          ],
+          [
+            "async-timeout",
+            "4.0.2"
+          ],
+          [
+            "billiard",
+            "3.6.4.0"
+          ],
+          [
+            "blinker",
+            "1.6.2"
+          ],
+          [
+            "blinker",
+            "1.9.0"
+          ],
+          [
+            "celery",
+            "5.2.7"
+          ],
+          [
+            "click",
+            "8.1.3"
+          ],
+          [
+            "click",
+            "8.2.1"
+          ],
+          [
+            "click-didyoumean",
+            "0.3.0"
+          ],
+          [
+            "click-plugins",
+            "1.1.1"
+          ],
+          [
+            "click-repl",
+            "0.2.0"
+          ],
+          [
+            "colorama",
+            "0.4.6"
+          ],
+          [
+            "flask",
+            "2.3.2"
+          ],
+          [
+            "itsdangerous",
+            "2.1.2"
+          ],
+          [
+            "itsdangerous",
+            "2.2.0"
+          ],
+          [
+            "jinja2",
+            "3.1.2"
+          ],
+          [
+            "jinja2",
+            "3.1.6"
+          ],
+          [
+            "kombu",
+            "5.2.4"
+          ],
+          [
+            "markupsafe",
+            "2.1.2"
+          ],
+          [
+            "markupsafe",
+            "3.0.2"
+          ],
+          [
+            "prompt-toolkit",
+            "3.0.38"
+          ],
+          [
+            "pytz",
+            "2023.3"
+          ],
+          [
+            "redis",
+            "4.5.4"
+          ],
+          [
+            "six",
+            "1.16.0"
+          ],
+          [
+            "vine",
+            "5.0.0"
+          ],
+          [
+            "wcwidth",
+            "0.2.6"
+          ],
+          [
+            "werkzeug",
+            "2.3.3"
+          ],
+          [
+            "werkzeug",
+            "3.1.3"
+          ]
+        ],
+        "seconds": 0.11395349999929749,
+        "registry_calls": 25,
+        "edges": 3
+      },
+      "after_all_observed_evidence": {
+        "unique_names": 94,
+        "identities": 105,
+        "pairs": [
+          [
+            "alabaster",
+            "0.7.16"
+          ],
+          [
+            "alabaster",
+            "1.0.0"
+          ],
+          [
+            "amqp",
+            "5.1.1"
+          ],
+          [
+            "anyio",
+            "4.10.0"
+          ],
+          [
+            "asgiref",
+            "3.9.1"
+          ],
+          [
+            "async-timeout",
+            "4.0.2"
+          ],
+          [
+            "babel",
+            "2.17.0"
+          ],
+          [
+            "billiard",
+            "3.6.4.0"
+          ],
+          [
+            "blinker",
+            "1.6.2"
+          ],
+          [
+            "blinker",
+            "1.9.0"
+          ],
+          [
+            "cachetools",
+            "6.1.0"
+          ],
+          [
+            "celery",
+            "5.2.7"
+          ],
+          [
+            "certifi",
+            "2025.8.3"
+          ],
+          [
+            "cffi",
+            "1.17.1"
+          ],
+          [
+            "cfgv",
+            "3.4.0"
+          ],
+          [
+            "chardet",
+            "5.2.0"
+          ],
+          [
+            "charset-normalizer",
+            "3.4.3"
+          ],
+          [
+            "click",
+            "8.1.3"
+          ],
+          [
+            "click",
+            "8.1.8"
+          ],
+          [
+            "click",
+            "8.2.1"
+          ],
+          [
+            "click-didyoumean",
+            "0.3.0"
+          ],
+          [
+            "click-plugins",
+            "1.1.1"
+          ],
+          [
+            "click-repl",
+            "0.2.0"
+          ],
+          [
+            "colorama",
+            "0.4.6"
+          ],
+          [
+            "cryptography",
+            "45.0.6"
+          ],
+          [
+            "distlib",
+            "0.4.0"
+          ],
+          [
+            "docutils",
+            "0.21.2"
+          ],
+          [
+            "exceptiongroup",
+            "1.3.0"
+          ],
+          [
+            "filelock",
+            "3.19.1"
+          ],
+          [
+            "flask",
+            "2.3.2"
+          ],
+          [
+            "flask",
+            "3.1.2"
+          ],
+          [
+            "gha-update",
+            "0.2.0"
+          ],
+          [
+            "greenlet",
+            "3.2.4"
+          ],
+          [
+            "h11",
+            "0.16.0"
+          ],
+          [
+            "httpcore",
+            "1.0.9"
+          ],
+          [
+            "httpx",
+            "0.28.1"
+          ],
+          [
+            "identify",
+            "2.6.13"
+          ],
+          [
+            "idna",
+            "3.10"
+          ],
+          [
+            "imagesize",
+            "1.4.1"
+          ],
+          [
+            "importlib-metadata",
+            "8.7.0"
+          ],
+          [
+            "iniconfig",
+            "2.1.0"
+          ],
+          [
+            "itsdangerous",
+            "2.1.2"
+          ],
+          [
+            "itsdangerous",
+            "2.2.0"
+          ],
+          [
+            "jinja2",
+            "3.1.2"
+          ],
+          [
+            "jinja2",
+            "3.1.6"
+          ],
+          [
+            "kombu",
+            "5.2.4"
+          ],
+          [
+            "markupsafe",
+            "2.1.2"
+          ],
+          [
+            "markupsafe",
+            "3.0.2"
+          ],
+          [
+            "mypy",
+            "1.17.1"
+          ],
+          [
+            "mypy-extensions",
+            "1.1.0"
+          ],
+          [
+            "nodeenv",
+            "1.9.1"
+          ],
+          [
+            "packaging",
+            "25.0"
+          ],
+          [
+            "pallets-sphinx-themes",
+            "2.3.0"
+          ],
+          [
+            "pathspec",
+            "0.12.1"
+          ],
+          [
+            "platformdirs",
+            "4.3.8"
+          ],
+          [
+            "pluggy",
+            "1.6.0"
+          ],
+          [
+            "pre-commit",
+            "4.3.0"
+          ],
+          [
+            "pre-commit-uv",
+            "4.1.4"
+          ],
+          [
+            "prompt-toolkit",
+            "3.0.38"
+          ],
+          [
+            "pycparser",
+            "2.22"
+          ],
+          [
+            "pygments",
+            "2.19.2"
+          ],
+          [
+            "pyproject-api",
+            "1.9.1"
+          ],
+          [
+            "pyright",
+            "1.1.403"
+          ],
+          [
+            "pytest",
+            "8.4.1"
+          ],
+          [
+            "python-dotenv",
+            "1.1.1"
+          ],
+          [
+            "pytz",
+            "2023.3"
+          ],
+          [
+            "pyyaml",
+            "6.0.2"
+          ],
+          [
+            "redis",
+            "4.5.4"
+          ],
+          [
+            "requests",
+            "2.32.5"
+          ],
+          [
+            "roman-numerals-py",
+            "3.1.0"
+          ],
+          [
+            "ruff",
+            "0.12.9"
+          ],
+          [
+            "six",
+            "1.16.0"
+          ],
+          [
+            "sniffio",
+            "1.3.1"
+          ],
+          [
+            "snowballstemmer",
+            "3.0.1"
+          ],
+          [
+            "sphinx",
+            "7.4.7"
+          ],
+          [
+            "sphinx",
+            "8.1.3"
+          ],
+          [
+            "sphinx",
+            "8.2.3"
+          ],
+          [
+            "sphinx-autobuild",
+            "2024.10.3"
+          ],
+          [
+            "sphinx-notfound-page",
+            "1.1.0"
+          ],
+          [
+            "sphinx-tabs",
+            "3.4.7"
+          ],
+          [
+            "sphinxcontrib-applehelp",
+            "2.0.0"
+          ],
+          [
+            "sphinxcontrib-devhelp",
+            "2.0.0"
+          ],
+          [
+            "sphinxcontrib-htmlhelp",
+            "2.1.0"
+          ],
+          [
+            "sphinxcontrib-jsmath",
+            "1.0.1"
+          ],
+          [
+            "sphinxcontrib-log-cabinet",
+            "1.0.1"
+          ],
+          [
+            "sphinxcontrib-qthelp",
+            "2.0.0"
+          ],
+          [
+            "sphinxcontrib-serializinghtml",
+            "2.0.0"
+          ],
+          [
+            "starlette",
+            "0.47.2"
+          ],
+          [
+            "tomli",
+            "2.2.1"
+          ],
+          [
+            "tox",
+            "4.28.4"
+          ],
+          [
+            "tox-uv",
+            "1.28.0"
+          ],
+          [
+            "types-contextvars",
+            "2.4.7.3"
+          ],
+          [
+            "types-dataclasses",
+            "0.6.6"
+          ],
+          [
+            "typing-extensions",
+            "4.14.1"
+          ],
+          [
+            "urllib3",
+            "2.5.0"
+          ],
+          [
+            "uv",
+            "0.8.12"
+          ],
+          [
+            "uvicorn",
+            "0.35.0"
+          ],
+          [
+            "vine",
+            "5.0.0"
+          ],
+          [
+            "virtualenv",
+            "20.34.0"
+          ],
+          [
+            "watchfiles",
+            "1.1.0"
+          ],
+          [
+            "wcwidth",
+            "0.2.6"
+          ],
+          [
+            "websockets",
+            "15.0.1"
+          ],
+          [
+            "werkzeug",
+            "2.3.3"
+          ],
+          [
+            "werkzeug",
+            "3.1.3"
+          ],
+          [
+            "zipp",
+            "3.23.0"
+          ]
+        ]
+      },
+      "syft": {
+        "unique_names": 94,
+        "identities": 105,
+        "pairs": [
+          [
+            "alabaster",
+            "0.7.16"
+          ],
+          [
+            "alabaster",
+            "1.0.0"
+          ],
+          [
+            "amqp",
+            "5.1.1"
+          ],
+          [
+            "anyio",
+            "4.10.0"
+          ],
+          [
+            "asgiref",
+            "3.9.1"
+          ],
+          [
+            "async-timeout",
+            "4.0.2"
+          ],
+          [
+            "babel",
+            "2.17.0"
+          ],
+          [
+            "billiard",
+            "3.6.4.0"
+          ],
+          [
+            "blinker",
+            "1.6.2"
+          ],
+          [
+            "blinker",
+            "1.9.0"
+          ],
+          [
+            "cachetools",
+            "6.1.0"
+          ],
+          [
+            "celery",
+            "5.2.7"
+          ],
+          [
+            "certifi",
+            "2025.8.3"
+          ],
+          [
+            "cffi",
+            "1.17.1"
+          ],
+          [
+            "cfgv",
+            "3.4.0"
+          ],
+          [
+            "chardet",
+            "5.2.0"
+          ],
+          [
+            "charset-normalizer",
+            "3.4.3"
+          ],
+          [
+            "click",
+            "8.1.3"
+          ],
+          [
+            "click",
+            "8.1.8"
+          ],
+          [
+            "click",
+            "8.2.1"
+          ],
+          [
+            "click-didyoumean",
+            "0.3.0"
+          ],
+          [
+            "click-plugins",
+            "1.1.1"
+          ],
+          [
+            "click-repl",
+            "0.2.0"
+          ],
+          [
+            "colorama",
+            "0.4.6"
+          ],
+          [
+            "cryptography",
+            "45.0.6"
+          ],
+          [
+            "distlib",
+            "0.4.0"
+          ],
+          [
+            "docutils",
+            "0.21.2"
+          ],
+          [
+            "exceptiongroup",
+            "1.3.0"
+          ],
+          [
+            "filelock",
+            "3.19.1"
+          ],
+          [
+            "flask",
+            "2.3.2"
+          ],
+          [
+            "flask",
+            "3.1.2"
+          ],
+          [
+            "gha-update",
+            "0.2.0"
+          ],
+          [
+            "greenlet",
+            "3.2.4"
+          ],
+          [
+            "h11",
+            "0.16.0"
+          ],
+          [
+            "httpcore",
+            "1.0.9"
+          ],
+          [
+            "httpx",
+            "0.28.1"
+          ],
+          [
+            "identify",
+            "2.6.13"
+          ],
+          [
+            "idna",
+            "3.10"
+          ],
+          [
+            "imagesize",
+            "1.4.1"
+          ],
+          [
+            "importlib-metadata",
+            "8.7.0"
+          ],
+          [
+            "iniconfig",
+            "2.1.0"
+          ],
+          [
+            "itsdangerous",
+            "2.1.2"
+          ],
+          [
+            "itsdangerous",
+            "2.2.0"
+          ],
+          [
+            "jinja2",
+            "3.1.2"
+          ],
+          [
+            "jinja2",
+            "3.1.6"
+          ],
+          [
+            "kombu",
+            "5.2.4"
+          ],
+          [
+            "markupsafe",
+            "2.1.2"
+          ],
+          [
+            "markupsafe",
+            "3.0.2"
+          ],
+          [
+            "mypy",
+            "1.17.1"
+          ],
+          [
+            "mypy-extensions",
+            "1.1.0"
+          ],
+          [
+            "nodeenv",
+            "1.9.1"
+          ],
+          [
+            "packaging",
+            "25.0"
+          ],
+          [
+            "pallets-sphinx-themes",
+            "2.3.0"
+          ],
+          [
+            "pathspec",
+            "0.12.1"
+          ],
+          [
+            "platformdirs",
+            "4.3.8"
+          ],
+          [
+            "pluggy",
+            "1.6.0"
+          ],
+          [
+            "pre-commit",
+            "4.3.0"
+          ],
+          [
+            "pre-commit-uv",
+            "4.1.4"
+          ],
+          [
+            "prompt-toolkit",
+            "3.0.38"
+          ],
+          [
+            "pycparser",
+            "2.22"
+          ],
+          [
+            "pygments",
+            "2.19.2"
+          ],
+          [
+            "pyproject-api",
+            "1.9.1"
+          ],
+          [
+            "pyright",
+            "1.1.403"
+          ],
+          [
+            "pytest",
+            "8.4.1"
+          ],
+          [
+            "python-dotenv",
+            "1.1.1"
+          ],
+          [
+            "pytz",
+            "2023.3"
+          ],
+          [
+            "pyyaml",
+            "6.0.2"
+          ],
+          [
+            "redis",
+            "4.5.4"
+          ],
+          [
+            "requests",
+            "2.32.5"
+          ],
+          [
+            "roman-numerals-py",
+            "3.1.0"
+          ],
+          [
+            "ruff",
+            "0.12.9"
+          ],
+          [
+            "six",
+            "1.16.0"
+          ],
+          [
+            "sniffio",
+            "1.3.1"
+          ],
+          [
+            "snowballstemmer",
+            "3.0.1"
+          ],
+          [
+            "sphinx",
+            "7.4.7"
+          ],
+          [
+            "sphinx",
+            "8.1.3"
+          ],
+          [
+            "sphinx",
+            "8.2.3"
+          ],
+          [
+            "sphinx-autobuild",
+            "2024.10.3"
+          ],
+          [
+            "sphinx-notfound-page",
+            "1.1.0"
+          ],
+          [
+            "sphinx-tabs",
+            "3.4.7"
+          ],
+          [
+            "sphinxcontrib-applehelp",
+            "2.0.0"
+          ],
+          [
+            "sphinxcontrib-devhelp",
+            "2.0.0"
+          ],
+          [
+            "sphinxcontrib-htmlhelp",
+            "2.1.0"
+          ],
+          [
+            "sphinxcontrib-jsmath",
+            "1.0.1"
+          ],
+          [
+            "sphinxcontrib-log-cabinet",
+            "1.0.1"
+          ],
+          [
+            "sphinxcontrib-qthelp",
+            "2.0.0"
+          ],
+          [
+            "sphinxcontrib-serializinghtml",
+            "2.0.0"
+          ],
+          [
+            "starlette",
+            "0.47.2"
+          ],
+          [
+            "tomli",
+            "2.2.1"
+          ],
+          [
+            "tox",
+            "4.28.4"
+          ],
+          [
+            "tox-uv",
+            "1.28.0"
+          ],
+          [
+            "types-contextvars",
+            "2.4.7.3"
+          ],
+          [
+            "types-dataclasses",
+            "0.6.6"
+          ],
+          [
+            "typing-extensions",
+            "4.14.1"
+          ],
+          [
+            "urllib3",
+            "2.5.0"
+          ],
+          [
+            "uv",
+            "0.8.12"
+          ],
+          [
+            "uvicorn",
+            "0.35.0"
+          ],
+          [
+            "vine",
+            "5.0.0"
+          ],
+          [
+            "virtualenv",
+            "20.34.0"
+          ],
+          [
+            "watchfiles",
+            "1.1.0"
+          ],
+          [
+            "wcwidth",
+            "0.2.6"
+          ],
+          [
+            "websockets",
+            "15.0.1"
+          ],
+          [
+            "werkzeug",
+            "2.3.3"
+          ],
+          [
+            "werkzeug",
+            "3.1.3"
+          ],
+          [
+            "zipp",
+            "3.23.0"
+          ]
+        ]
+      },
+      "syft_execution": {
+        "command": [
+          "syft",
+          "scan",
+          "dir:<same-source-snapshot>",
+          "-o",
+          "syft-json=<output>"
+        ],
+        "exit_code": 0,
+        "seconds": 0.9824910000006639,
+        "version": "1.55.0",
+        "artifact_records": 105
+      },
+      "before_vs_syft": {
+        "common_identities": 21,
+        "left_only": {
+          "unique_names": 3,
+          "identities": 3,
+          "pairs": [
+            [
+              "blinker",
+              null
+            ],
+            [
+              "itsdangerous",
+              null
+            ],
+            [
+              "werkzeug",
+              null
+            ]
+          ]
+        },
+        "right_only": {
+          "unique_names": 80,
+          "identities": 84,
+          "pairs": [
+            [
+              "alabaster",
+              "0.7.16"
+            ],
+            [
+              "alabaster",
+              "1.0.0"
+            ],
+            [
+              "anyio",
+              "4.10.0"
+            ],
+            [
+              "asgiref",
+              "3.9.1"
+            ],
+            [
+              "babel",
+              "2.17.0"
+            ],
+            [
+              "blinker",
+              "1.9.0"
+            ],
+            [
+              "cachetools",
+              "6.1.0"
+            ],
+            [
+              "certifi",
+              "2025.8.3"
+            ],
+            [
+              "cffi",
+              "1.17.1"
+            ],
+            [
+              "cfgv",
+              "3.4.0"
+            ],
+            [
+              "chardet",
+              "5.2.0"
+            ],
+            [
+              "charset-normalizer",
+              "3.4.3"
+            ],
+            [
+              "click",
+              "8.1.8"
+            ],
+            [
+              "click",
+              "8.2.1"
+            ],
+            [
+              "colorama",
+              "0.4.6"
+            ],
+            [
+              "cryptography",
+              "45.0.6"
+            ],
+            [
+              "distlib",
+              "0.4.0"
+            ],
+            [
+              "docutils",
+              "0.21.2"
+            ],
+            [
+              "exceptiongroup",
+              "1.3.0"
+            ],
+            [
+              "filelock",
+              "3.19.1"
+            ],
+            [
+              "flask",
+              "3.1.2"
+            ],
+            [
+              "gha-update",
+              "0.2.0"
+            ],
+            [
+              "greenlet",
+              "3.2.4"
+            ],
+            [
+              "h11",
+              "0.16.0"
+            ],
+            [
+              "httpcore",
+              "1.0.9"
+            ],
+            [
+              "httpx",
+              "0.28.1"
+            ],
+            [
+              "identify",
+              "2.6.13"
+            ],
+            [
+              "idna",
+              "3.10"
+            ],
+            [
+              "imagesize",
+              "1.4.1"
+            ],
+            [
+              "importlib-metadata",
+              "8.7.0"
+            ],
+            [
+              "iniconfig",
+              "2.1.0"
+            ],
+            [
+              "itsdangerous",
+              "2.2.0"
+            ],
+            [
+              "jinja2",
+              "3.1.6"
+            ],
+            [
+              "markupsafe",
+              "3.0.2"
+            ],
+            [
+              "mypy",
+              "1.17.1"
+            ],
+            [
+              "mypy-extensions",
+              "1.1.0"
+            ],
+            [
+              "nodeenv",
+              "1.9.1"
+            ],
+            [
+              "packaging",
+              "25.0"
+            ],
+            [
+              "pallets-sphinx-themes",
+              "2.3.0"
+            ],
+            [
+              "pathspec",
+              "0.12.1"
+            ],
+            [
+              "platformdirs",
+              "4.3.8"
+            ],
+            [
+              "pluggy",
+              "1.6.0"
+            ],
+            [
+              "pre-commit",
+              "4.3.0"
+            ],
+            [
+              "pre-commit-uv",
+              "4.1.4"
+            ],
+            [
+              "pycparser",
+              "2.22"
+            ],
+            [
+              "pygments",
+              "2.19.2"
+            ],
+            [
+              "pyproject-api",
+              "1.9.1"
+            ],
+            [
+              "pyright",
+              "1.1.403"
+            ],
+            [
+              "pytest",
+              "8.4.1"
+            ],
+            [
+              "python-dotenv",
+              "1.1.1"
+            ],
+            [
+              "pyyaml",
+              "6.0.2"
+            ],
+            [
+              "requests",
+              "2.32.5"
+            ],
+            [
+              "roman-numerals-py",
+              "3.1.0"
+            ],
+            [
+              "ruff",
+              "0.12.9"
+            ],
+            [
+              "sniffio",
+              "1.3.1"
+            ],
+            [
+              "snowballstemmer",
+              "3.0.1"
+            ],
+            [
+              "sphinx",
+              "7.4.7"
+            ],
+            [
+              "sphinx",
+              "8.1.3"
+            ],
+            [
+              "sphinx",
+              "8.2.3"
+            ],
+            [
+              "sphinx-autobuild",
+              "2024.10.3"
+            ],
+            [
+              "sphinx-notfound-page",
+              "1.1.0"
+            ],
+            [
+              "sphinx-tabs",
+              "3.4.7"
+            ],
+            [
+              "sphinxcontrib-applehelp",
+              "2.0.0"
+            ],
+            [
+              "sphinxcontrib-devhelp",
+              "2.0.0"
+            ],
+            [
+              "sphinxcontrib-htmlhelp",
+              "2.1.0"
+            ],
+            [
+              "sphinxcontrib-jsmath",
+              "1.0.1"
+            ],
+            [
+              "sphinxcontrib-log-cabinet",
+              "1.0.1"
+            ],
+            [
+              "sphinxcontrib-qthelp",
+              "2.0.0"
+            ],
+            [
+              "sphinxcontrib-serializinghtml",
+              "2.0.0"
+            ],
+            [
+              "starlette",
+              "0.47.2"
+            ],
+            [
+              "tomli",
+              "2.2.1"
+            ],
+            [
+              "tox",
+              "4.28.4"
+            ],
+            [
+              "tox-uv",
+              "1.28.0"
+            ],
+            [
+              "types-contextvars",
+              "2.4.7.3"
+            ],
+            [
+              "types-dataclasses",
+              "0.6.6"
+            ],
+            [
+              "typing-extensions",
+              "4.14.1"
+            ],
+            [
+              "urllib3",
+              "2.5.0"
+            ],
+            [
+              "uv",
+              "0.8.12"
+            ],
+            [
+              "uvicorn",
+              "0.35.0"
+            ],
+            [
+              "virtualenv",
+              "20.34.0"
+            ],
+            [
+              "watchfiles",
+              "1.1.0"
+            ],
+            [
+              "websockets",
+              "15.0.1"
+            ],
+            [
+              "werkzeug",
+              "3.1.3"
+            ],
+            [
+              "zipp",
+              "3.23.0"
+            ]
+          ]
+        },
+        "names_equal": false,
+        "identities_equal": false
+      },
+      "after_selected_vs_syft": {
+        "common_identities": 28,
+        "left_only": {
+          "unique_names": 0,
+          "identities": 0,
+          "pairs": []
+        },
+        "right_only": {
+          "unique_names": 74,
+          "identities": 77,
+          "pairs": [
+            [
+              "alabaster",
+              "0.7.16"
+            ],
+            [
+              "alabaster",
+              "1.0.0"
+            ],
+            [
+              "anyio",
+              "4.10.0"
+            ],
+            [
+              "asgiref",
+              "3.9.1"
+            ],
+            [
+              "babel",
+              "2.17.0"
+            ],
+            [
+              "cachetools",
+              "6.1.0"
+            ],
+            [
+              "certifi",
+              "2025.8.3"
+            ],
+            [
+              "cffi",
+              "1.17.1"
+            ],
+            [
+              "cfgv",
+              "3.4.0"
+            ],
+            [
+              "chardet",
+              "5.2.0"
+            ],
+            [
+              "charset-normalizer",
+              "3.4.3"
+            ],
+            [
+              "click",
+              "8.1.8"
+            ],
+            [
+              "cryptography",
+              "45.0.6"
+            ],
+            [
+              "distlib",
+              "0.4.0"
+            ],
+            [
+              "docutils",
+              "0.21.2"
+            ],
+            [
+              "exceptiongroup",
+              "1.3.0"
+            ],
+            [
+              "filelock",
+              "3.19.1"
+            ],
+            [
+              "flask",
+              "3.1.2"
+            ],
+            [
+              "gha-update",
+              "0.2.0"
+            ],
+            [
+              "greenlet",
+              "3.2.4"
+            ],
+            [
+              "h11",
+              "0.16.0"
+            ],
+            [
+              "httpcore",
+              "1.0.9"
+            ],
+            [
+              "httpx",
+              "0.28.1"
+            ],
+            [
+              "identify",
+              "2.6.13"
+            ],
+            [
+              "idna",
+              "3.10"
+            ],
+            [
+              "imagesize",
+              "1.4.1"
+            ],
+            [
+              "importlib-metadata",
+              "8.7.0"
+            ],
+            [
+              "iniconfig",
+              "2.1.0"
+            ],
+            [
+              "mypy",
+              "1.17.1"
+            ],
+            [
+              "mypy-extensions",
+              "1.1.0"
+            ],
+            [
+              "nodeenv",
+              "1.9.1"
+            ],
+            [
+              "packaging",
+              "25.0"
+            ],
+            [
+              "pallets-sphinx-themes",
+              "2.3.0"
+            ],
+            [
+              "pathspec",
+              "0.12.1"
+            ],
+            [
+              "platformdirs",
+              "4.3.8"
+            ],
+            [
+              "pluggy",
+              "1.6.0"
+            ],
+            [
+              "pre-commit",
+              "4.3.0"
+            ],
+            [
+              "pre-commit-uv",
+              "4.1.4"
+            ],
+            [
+              "pycparser",
+              "2.22"
+            ],
+            [
+              "pygments",
+              "2.19.2"
+            ],
+            [
+              "pyproject-api",
+              "1.9.1"
+            ],
+            [
+              "pyright",
+              "1.1.403"
+            ],
+            [
+              "pytest",
+              "8.4.1"
+            ],
+            [
+              "python-dotenv",
+              "1.1.1"
+            ],
+            [
+              "pyyaml",
+              "6.0.2"
+            ],
+            [
+              "requests",
+              "2.32.5"
+            ],
+            [
+              "roman-numerals-py",
+              "3.1.0"
+            ],
+            [
+              "ruff",
+              "0.12.9"
+            ],
+            [
+              "sniffio",
+              "1.3.1"
+            ],
+            [
+              "snowballstemmer",
+              "3.0.1"
+            ],
+            [
+              "sphinx",
+              "7.4.7"
+            ],
+            [
+              "sphinx",
+              "8.1.3"
+            ],
+            [
+              "sphinx",
+              "8.2.3"
+            ],
+            [
+              "sphinx-autobuild",
+              "2024.10.3"
+            ],
+            [
+              "sphinx-notfound-page",
+              "1.1.0"
+            ],
+            [
+              "sphinx-tabs",
+              "3.4.7"
+            ],
+            [
+              "sphinxcontrib-applehelp",
+              "2.0.0"
+            ],
+            [
+              "sphinxcontrib-devhelp",
+              "2.0.0"
+            ],
+            [
+              "sphinxcontrib-htmlhelp",
+              "2.1.0"
+            ],
+            [
+              "sphinxcontrib-jsmath",
+              "1.0.1"
+            ],
+            [
+              "sphinxcontrib-log-cabinet",
+              "1.0.1"
+            ],
+            [
+              "sphinxcontrib-qthelp",
+              "2.0.0"
+            ],
+            [
+              "sphinxcontrib-serializinghtml",
+              "2.0.0"
+            ],
+            [
+              "starlette",
+              "0.47.2"
+            ],
+            [
+              "tomli",
+              "2.2.1"
+            ],
+            [
+              "tox",
+              "4.28.4"
+            ],
+            [
+              "tox-uv",
+              "1.28.0"
+            ],
+            [
+              "types-contextvars",
+              "2.4.7.3"
+            ],
+            [
+              "types-dataclasses",
+              "0.6.6"
+            ],
+            [
+              "typing-extensions",
+              "4.14.1"
+            ],
+            [
+              "urllib3",
+              "2.5.0"
+            ],
+            [
+              "uv",
+              "0.8.12"
+            ],
+            [
+              "uvicorn",
+              "0.35.0"
+            ],
+            [
+              "virtualenv",
+              "20.34.0"
+            ],
+            [
+              "watchfiles",
+              "1.1.0"
+            ],
+            [
+              "websockets",
+              "15.0.1"
+            ],
+            [
+              "zipp",
+              "3.23.0"
+            ]
+          ]
+        },
+        "names_equal": false,
+        "identities_equal": false
+      },
+      "after_all_evidence_vs_syft": {
+        "common_identities": 105,
+        "left_only": {
+          "unique_names": 0,
+          "identities": 0,
+          "pairs": []
+        },
+        "right_only": {
+          "unique_names": 0,
+          "identities": 0,
+          "pairs": []
+        },
+        "names_equal": true,
+        "identities_equal": true
+      },
+      "syft_reproduces_historical_pairs": true,
+      "lock_only": [
+        {
+          "source_file": "flask-2c1b30d0503cfb064f1cb252e6614a06915a362a\\uv.lock",
+          "input_sha256": "447932c8140e451a45e55b6516429a6f6f2ca846b12edbb11a470fcc86c6a0ec",
+          "copied_input_identical": true,
+          "before_lock_support": {
+            "supported": false,
+            "reason": "Baseline parser.supports excludes lock files; not interpreted as an empty correct inventory."
+          },
+          "after_inventory": {
+            "unique_names": 80,
+            "identities": 84,
+            "pairs": [
+              [
+                "alabaster",
+                "0.7.16"
+              ],
+              [
+                "alabaster",
+                "1.0.0"
+              ],
+              [
+                "anyio",
+                "4.10.0"
+              ],
+              [
+                "asgiref",
+                "3.9.1"
+              ],
+              [
+                "babel",
+                "2.17.0"
+              ],
+              [
+                "blinker",
+                "1.9.0"
+              ],
+              [
+                "cachetools",
+                "6.1.0"
+              ],
+              [
+                "certifi",
+                "2025.8.3"
+              ],
+              [
+                "cffi",
+                "1.17.1"
+              ],
+              [
+                "cfgv",
+                "3.4.0"
+              ],
+              [
+                "chardet",
+                "5.2.0"
+              ],
+              [
+                "charset-normalizer",
+                "3.4.3"
+              ],
+              [
+                "click",
+                "8.1.8"
+              ],
+              [
+                "click",
+                "8.2.1"
+              ],
+              [
+                "colorama",
+                "0.4.6"
+              ],
+              [
+                "cryptography",
+                "45.0.6"
+              ],
+              [
+                "distlib",
+                "0.4.0"
+              ],
+              [
+                "docutils",
+                "0.21.2"
+              ],
+              [
+                "exceptiongroup",
+                "1.3.0"
+              ],
+              [
+                "filelock",
+                "3.19.1"
+              ],
+              [
+                "flask",
+                "3.1.2"
+              ],
+              [
+                "gha-update",
+                "0.2.0"
+              ],
+              [
+                "greenlet",
+                "3.2.4"
+              ],
+              [
+                "h11",
+                "0.16.0"
+              ],
+              [
+                "httpcore",
+                "1.0.9"
+              ],
+              [
+                "httpx",
+                "0.28.1"
+              ],
+              [
+                "identify",
+                "2.6.13"
+              ],
+              [
+                "idna",
+                "3.10"
+              ],
+              [
+                "imagesize",
+                "1.4.1"
+              ],
+              [
+                "importlib-metadata",
+                "8.7.0"
+              ],
+              [
+                "iniconfig",
+                "2.1.0"
+              ],
+              [
+                "itsdangerous",
+                "2.2.0"
+              ],
+              [
+                "jinja2",
+                "3.1.6"
+              ],
+              [
+                "markupsafe",
+                "3.0.2"
+              ],
+              [
+                "mypy",
+                "1.17.1"
+              ],
+              [
+                "mypy-extensions",
+                "1.1.0"
+              ],
+              [
+                "nodeenv",
+                "1.9.1"
+              ],
+              [
+                "packaging",
+                "25.0"
+              ],
+              [
+                "pallets-sphinx-themes",
+                "2.3.0"
+              ],
+              [
+                "pathspec",
+                "0.12.1"
+              ],
+              [
+                "platformdirs",
+                "4.3.8"
+              ],
+              [
+                "pluggy",
+                "1.6.0"
+              ],
+              [
+                "pre-commit",
+                "4.3.0"
+              ],
+              [
+                "pre-commit-uv",
+                "4.1.4"
+              ],
+              [
+                "pycparser",
+                "2.22"
+              ],
+              [
+                "pygments",
+                "2.19.2"
+              ],
+              [
+                "pyproject-api",
+                "1.9.1"
+              ],
+              [
+                "pyright",
+                "1.1.403"
+              ],
+              [
+                "pytest",
+                "8.4.1"
+              ],
+              [
+                "python-dotenv",
+                "1.1.1"
+              ],
+              [
+                "pyyaml",
+                "6.0.2"
+              ],
+              [
+                "requests",
+                "2.32.5"
+              ],
+              [
+                "roman-numerals-py",
+                "3.1.0"
+              ],
+              [
+                "ruff",
+                "0.12.9"
+              ],
+              [
+                "sniffio",
+                "1.3.1"
+              ],
+              [
+                "snowballstemmer",
+                "3.0.1"
+              ],
+              [
+                "sphinx",
+                "7.4.7"
+              ],
+              [
+                "sphinx",
+                "8.1.3"
+              ],
+              [
+                "sphinx",
+                "8.2.3"
+              ],
+              [
+                "sphinx-autobuild",
+                "2024.10.3"
+              ],
+              [
+                "sphinx-notfound-page",
+                "1.1.0"
+              ],
+              [
+                "sphinx-tabs",
+                "3.4.7"
+              ],
+              [
+                "sphinxcontrib-applehelp",
+                "2.0.0"
+              ],
+              [
+                "sphinxcontrib-devhelp",
+                "2.0.0"
+              ],
+              [
+                "sphinxcontrib-htmlhelp",
+                "2.1.0"
+              ],
+              [
+                "sphinxcontrib-jsmath",
+                "1.0.1"
+              ],
+              [
+                "sphinxcontrib-log-cabinet",
+                "1.0.1"
+              ],
+              [
+                "sphinxcontrib-qthelp",
+                "2.0.0"
+              ],
+              [
+                "sphinxcontrib-serializinghtml",
+                "2.0.0"
+              ],
+              [
+                "starlette",
+                "0.47.2"
+              ],
+              [
+                "tomli",
+                "2.2.1"
+              ],
+              [
+                "tox",
+                "4.28.4"
+              ],
+              [
+                "tox-uv",
+                "1.28.0"
+              ],
+              [
+                "types-contextvars",
+                "2.4.7.3"
+              ],
+              [
+                "types-dataclasses",
+                "0.6.6"
+              ],
+              [
+                "typing-extensions",
+                "4.14.1"
+              ],
+              [
+                "urllib3",
+                "2.5.0"
+              ],
+              [
+                "uv",
+                "0.8.12"
+              ],
+              [
+                "uvicorn",
+                "0.35.0"
+              ],
+              [
+                "virtualenv",
+                "20.34.0"
+              ],
+              [
+                "watchfiles",
+                "1.1.0"
+              ],
+              [
+                "websockets",
+                "15.0.1"
+              ],
+              [
+                "werkzeug",
+                "3.1.3"
+              ],
+              [
+                "zipp",
+                "3.23.0"
+              ]
+            ]
+          },
+          "after_selected": {
+            "unique_names": 7,
+            "identities": 7,
+            "pairs": [
+              [
+                "blinker",
+                "1.9.0"
+              ],
+              [
+                "click",
+                "8.2.1"
+              ],
+              [
+                "colorama",
+                "0.4.6"
+              ],
+              [
+                "itsdangerous",
+                "2.2.0"
+              ],
+              [
+                "jinja2",
+                "3.1.6"
+              ],
+              [
+                "markupsafe",
+                "3.0.2"
+              ],
+              [
+                "werkzeug",
+                "3.1.3"
+              ]
+            ]
+          },
+          "seconds": 0.02675490000001446,
+          "syft": {
+            "unique_names": 80,
+            "identities": 84,
+            "pairs": [
+              [
+                "alabaster",
+                "0.7.16"
+              ],
+              [
+                "alabaster",
+                "1.0.0"
+              ],
+              [
+                "anyio",
+                "4.10.0"
+              ],
+              [
+                "asgiref",
+                "3.9.1"
+              ],
+              [
+                "babel",
+                "2.17.0"
+              ],
+              [
+                "blinker",
+                "1.9.0"
+              ],
+              [
+                "cachetools",
+                "6.1.0"
+              ],
+              [
+                "certifi",
+                "2025.8.3"
+              ],
+              [
+                "cffi",
+                "1.17.1"
+              ],
+              [
+                "cfgv",
+                "3.4.0"
+              ],
+              [
+                "chardet",
+                "5.2.0"
+              ],
+              [
+                "charset-normalizer",
+                "3.4.3"
+              ],
+              [
+                "click",
+                "8.1.8"
+              ],
+              [
+                "click",
+                "8.2.1"
+              ],
+              [
+                "colorama",
+                "0.4.6"
+              ],
+              [
+                "cryptography",
+                "45.0.6"
+              ],
+              [
+                "distlib",
+                "0.4.0"
+              ],
+              [
+                "docutils",
+                "0.21.2"
+              ],
+              [
+                "exceptiongroup",
+                "1.3.0"
+              ],
+              [
+                "filelock",
+                "3.19.1"
+              ],
+              [
+                "flask",
+                "3.1.2"
+              ],
+              [
+                "gha-update",
+                "0.2.0"
+              ],
+              [
+                "greenlet",
+                "3.2.4"
+              ],
+              [
+                "h11",
+                "0.16.0"
+              ],
+              [
+                "httpcore",
+                "1.0.9"
+              ],
+              [
+                "httpx",
+                "0.28.1"
+              ],
+              [
+                "identify",
+                "2.6.13"
+              ],
+              [
+                "idna",
+                "3.10"
+              ],
+              [
+                "imagesize",
+                "1.4.1"
+              ],
+              [
+                "importlib-metadata",
+                "8.7.0"
+              ],
+              [
+                "iniconfig",
+                "2.1.0"
+              ],
+              [
+                "itsdangerous",
+                "2.2.0"
+              ],
+              [
+                "jinja2",
+                "3.1.6"
+              ],
+              [
+                "markupsafe",
+                "3.0.2"
+              ],
+              [
+                "mypy",
+                "1.17.1"
+              ],
+              [
+                "mypy-extensions",
+                "1.1.0"
+              ],
+              [
+                "nodeenv",
+                "1.9.1"
+              ],
+              [
+                "packaging",
+                "25.0"
+              ],
+              [
+                "pallets-sphinx-themes",
+                "2.3.0"
+              ],
+              [
+                "pathspec",
+                "0.12.1"
+              ],
+              [
+                "platformdirs",
+                "4.3.8"
+              ],
+              [
+                "pluggy",
+                "1.6.0"
+              ],
+              [
+                "pre-commit",
+                "4.3.0"
+              ],
+              [
+                "pre-commit-uv",
+                "4.1.4"
+              ],
+              [
+                "pycparser",
+                "2.22"
+              ],
+              [
+                "pygments",
+                "2.19.2"
+              ],
+              [
+                "pyproject-api",
+                "1.9.1"
+              ],
+              [
+                "pyright",
+                "1.1.403"
+              ],
+              [
+                "pytest",
+                "8.4.1"
+              ],
+              [
+                "python-dotenv",
+                "1.1.1"
+              ],
+              [
+                "pyyaml",
+                "6.0.2"
+              ],
+              [
+                "requests",
+                "2.32.5"
+              ],
+              [
+                "roman-numerals-py",
+                "3.1.0"
+              ],
+              [
+                "ruff",
+                "0.12.9"
+              ],
+              [
+                "sniffio",
+                "1.3.1"
+              ],
+              [
+                "snowballstemmer",
+                "3.0.1"
+              ],
+              [
+                "sphinx",
+                "7.4.7"
+              ],
+              [
+                "sphinx",
+                "8.1.3"
+              ],
+              [
+                "sphinx",
+                "8.2.3"
+              ],
+              [
+                "sphinx-autobuild",
+                "2024.10.3"
+              ],
+              [
+                "sphinx-notfound-page",
+                "1.1.0"
+              ],
+              [
+                "sphinx-tabs",
+                "3.4.7"
+              ],
+              [
+                "sphinxcontrib-applehelp",
+                "2.0.0"
+              ],
+              [
+                "sphinxcontrib-devhelp",
+                "2.0.0"
+              ],
+              [
+                "sphinxcontrib-htmlhelp",
+                "2.1.0"
+              ],
+              [
+                "sphinxcontrib-jsmath",
+                "1.0.1"
+              ],
+              [
+                "sphinxcontrib-log-cabinet",
+                "1.0.1"
+              ],
+              [
+                "sphinxcontrib-qthelp",
+                "2.0.0"
+              ],
+              [
+                "sphinxcontrib-serializinghtml",
+                "2.0.0"
+              ],
+              [
+                "starlette",
+                "0.47.2"
+              ],
+              [
+                "tomli",
+                "2.2.1"
+              ],
+              [
+                "tox",
+                "4.28.4"
+              ],
+              [
+                "tox-uv",
+                "1.28.0"
+              ],
+              [
+                "types-contextvars",
+                "2.4.7.3"
+              ],
+              [
+                "types-dataclasses",
+                "0.6.6"
+              ],
+              [
+                "typing-extensions",
+                "4.14.1"
+              ],
+              [
+                "urllib3",
+                "2.5.0"
+              ],
+              [
+                "uv",
+                "0.8.12"
+              ],
+              [
+                "uvicorn",
+                "0.35.0"
+              ],
+              [
+                "virtualenv",
+                "20.34.0"
+              ],
+              [
+                "watchfiles",
+                "1.1.0"
+              ],
+              [
+                "websockets",
+                "15.0.1"
+              ],
+              [
+                "werkzeug",
+                "3.1.3"
+              ],
+              [
+                "zipp",
+                "3.23.0"
+              ]
+            ]
+          },
+          "syft_execution": {
+            "command": [
+              "syft",
+              "scan",
+              "dir:<same-source-snapshot>",
+              "-o",
+              "syft-json=<output>"
+            ],
+            "exit_code": 0,
+            "seconds": 0.9199030999998286,
+            "version": "1.55.0",
+            "artifact_records": 84
+          },
+          "inventory_vs_syft": {
+            "common_identities": 84,
+            "left_only": {
+              "unique_names": 0,
+              "identities": 0,
+              "pairs": []
+            },
+            "right_only": {
+              "unique_names": 0,
+              "identities": 0,
+              "pairs": []
+            },
+            "names_equal": true,
+            "identities_equal": true
+          },
+          "syft_attributable_in_full_source": {
+            "unique_names": 80,
+            "identities": 84,
+            "pairs": [
+              [
+                "alabaster",
+                "0.7.16"
+              ],
+              [
+                "alabaster",
+                "1.0.0"
+              ],
+              [
+                "anyio",
+                "4.10.0"
+              ],
+              [
+                "asgiref",
+                "3.9.1"
+              ],
+              [
+                "babel",
+                "2.17.0"
+              ],
+              [
+                "blinker",
+                "1.9.0"
+              ],
+              [
+                "cachetools",
+                "6.1.0"
+              ],
+              [
+                "certifi",
+                "2025.8.3"
+              ],
+              [
+                "cffi",
+                "1.17.1"
+              ],
+              [
+                "cfgv",
+                "3.4.0"
+              ],
+              [
+                "chardet",
+                "5.2.0"
+              ],
+              [
+                "charset-normalizer",
+                "3.4.3"
+              ],
+              [
+                "click",
+                "8.1.8"
+              ],
+              [
+                "click",
+                "8.2.1"
+              ],
+              [
+                "colorama",
+                "0.4.6"
+              ],
+              [
+                "cryptography",
+                "45.0.6"
+              ],
+              [
+                "distlib",
+                "0.4.0"
+              ],
+              [
+                "docutils",
+                "0.21.2"
+              ],
+              [
+                "exceptiongroup",
+                "1.3.0"
+              ],
+              [
+                "filelock",
+                "3.19.1"
+              ],
+              [
+                "flask",
+                "3.1.2"
+              ],
+              [
+                "gha-update",
+                "0.2.0"
+              ],
+              [
+                "greenlet",
+                "3.2.4"
+              ],
+              [
+                "h11",
+                "0.16.0"
+              ],
+              [
+                "httpcore",
+                "1.0.9"
+              ],
+              [
+                "httpx",
+                "0.28.1"
+              ],
+              [
+                "identify",
+                "2.6.13"
+              ],
+              [
+                "idna",
+                "3.10"
+              ],
+              [
+                "imagesize",
+                "1.4.1"
+              ],
+              [
+                "importlib-metadata",
+                "8.7.0"
+              ],
+              [
+                "iniconfig",
+                "2.1.0"
+              ],
+              [
+                "itsdangerous",
+                "2.2.0"
+              ],
+              [
+                "jinja2",
+                "3.1.6"
+              ],
+              [
+                "markupsafe",
+                "3.0.2"
+              ],
+              [
+                "mypy",
+                "1.17.1"
+              ],
+              [
+                "mypy-extensions",
+                "1.1.0"
+              ],
+              [
+                "nodeenv",
+                "1.9.1"
+              ],
+              [
+                "packaging",
+                "25.0"
+              ],
+              [
+                "pallets-sphinx-themes",
+                "2.3.0"
+              ],
+              [
+                "pathspec",
+                "0.12.1"
+              ],
+              [
+                "platformdirs",
+                "4.3.8"
+              ],
+              [
+                "pluggy",
+                "1.6.0"
+              ],
+              [
+                "pre-commit",
+                "4.3.0"
+              ],
+              [
+                "pre-commit-uv",
+                "4.1.4"
+              ],
+              [
+                "pycparser",
+                "2.22"
+              ],
+              [
+                "pygments",
+                "2.19.2"
+              ],
+              [
+                "pyproject-api",
+                "1.9.1"
+              ],
+              [
+                "pyright",
+                "1.1.403"
+              ],
+              [
+                "pytest",
+                "8.4.1"
+              ],
+              [
+                "python-dotenv",
+                "1.1.1"
+              ],
+              [
+                "pyyaml",
+                "6.0.2"
+              ],
+              [
+                "requests",
+                "2.32.5"
+              ],
+              [
+                "roman-numerals-py",
+                "3.1.0"
+              ],
+              [
+                "ruff",
+                "0.12.9"
+              ],
+              [
+                "sniffio",
+                "1.3.1"
+              ],
+              [
+                "snowballstemmer",
+                "3.0.1"
+              ],
+              [
+                "sphinx",
+                "7.4.7"
+              ],
+              [
+                "sphinx",
+                "8.1.3"
+              ],
+              [
+                "sphinx",
+                "8.2.3"
+              ],
+              [
+                "sphinx-autobuild",
+                "2024.10.3"
+              ],
+              [
+                "sphinx-notfound-page",
+                "1.1.0"
+              ],
+              [
+                "sphinx-tabs",
+                "3.4.7"
+              ],
+              [
+                "sphinxcontrib-applehelp",
+                "2.0.0"
+              ],
+              [
+                "sphinxcontrib-devhelp",
+                "2.0.0"
+              ],
+              [
+                "sphinxcontrib-htmlhelp",
+                "2.1.0"
+              ],
+              [
+                "sphinxcontrib-jsmath",
+                "1.0.1"
+              ],
+              [
+                "sphinxcontrib-log-cabinet",
+                "1.0.1"
+              ],
+              [
+                "sphinxcontrib-qthelp",
+                "2.0.0"
+              ],
+              [
+                "sphinxcontrib-serializinghtml",
+                "2.0.0"
+              ],
+              [
+                "starlette",
+                "0.47.2"
+              ],
+              [
+                "tomli",
+                "2.2.1"
+              ],
+              [
+                "tox",
+                "4.28.4"
+              ],
+              [
+                "tox-uv",
+                "1.28.0"
+              ],
+              [
+                "types-contextvars",
+                "2.4.7.3"
+              ],
+              [
+                "types-dataclasses",
+                "0.6.6"
+              ],
+              [
+                "typing-extensions",
+                "4.14.1"
+              ],
+              [
+                "urllib3",
+                "2.5.0"
+              ],
+              [
+                "uv",
+                "0.8.12"
+              ],
+              [
+                "uvicorn",
+                "0.35.0"
+              ],
+              [
+                "virtualenv",
+                "20.34.0"
+              ],
+              [
+                "watchfiles",
+                "1.1.0"
+              ],
+              [
+                "websockets",
+                "15.0.1"
+              ],
+              [
+                "werkzeug",
+                "3.1.3"
+              ],
+              [
+                "zipp",
+                "3.23.0"
+              ]
+            ]
+          },
+          "inventory_vs_attributable": {
+            "common_identities": 84,
+            "left_only": {
+              "unique_names": 0,
+              "identities": 0,
+              "pairs": []
+            },
+            "right_only": {
+              "unique_names": 0,
+              "identities": 0,
+              "pairs": []
+            },
+            "names_equal": true,
+            "identities_equal": true
+          },
+          "raw_lock_inventory_equal": true,
+          "root_records": [
+            {
+              "name": "flask",
+              "version": "3.1.2",
+              "source": {
+                "editable": "."
+              }
+            }
+          ],
+          "environment": {
+            "implementation_name": "cpython",
+            "os_name": "nt",
+            "platform_machine": "AMD64",
+            "platform_system": "Windows",
+            "python_full_version": "3.14.3",
+            "platform_python_implementation": "CPython",
+            "python_version": "3.14",
+            "sys_platform": "win32"
+          }
+        }
+      ],
+      "input_unchanged": true
+    },
+    "httpx": {
+      "input_sha256": {
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\.github\\CONTRIBUTING.md": "2383659585501eb2d12cb255e3269cbc47ae956284f57eaa1a253331adbb5943",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\.github\\dependabot.yml": "63752620e7f558c43ec1d1a0cbe875d65a70f158f9f1d190be941d864bed1294",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\.github\\FUNDING.yml": "26cce4300830b022ccc37a7cb2e98c57c666519cfb557806060c3ae978a457cb",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\.github\\ISSUE_TEMPLATE\\1-issue.md": "e85e71b7a10977930883def2bed8fa3e1ec0370d0ea260f65e766c5481ca0e18",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\.github\\ISSUE_TEMPLATE\\config.yml": "af37c6395b1a453aeafce35e7ea04ef0899110a510917af43a23c233c40e5dc1",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\.github\\PULL_REQUEST_TEMPLATE.md": "2b1bc3bf503f8f2b01b0dd6ab320b773ab938ff54b32eef404d35ce33960cf49",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\.github\\workflows\\publish.yml": "9e5b75be0d18b01710a0aaa5cf9c9c74b2e5a9b6769642c95ad847f1d898dcc9",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\.github\\workflows\\test-suite.yml": "cd9c151f50a2a75ab2ef11863a5039b2c3e6fe63e12cab926269d6205a590565",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\.gitignore": "02b7b8e82dedb9c3400c7f1ed7ac1185f9ef990d216be254bc31841236bd52c8",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\CHANGELOG.md": "2cd04b965b20eff7a4d3b30cc020c63b125da9f731874513bad2e59ca9743258",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\advanced\\authentication.md": "490c0393f5af1bdcf70ed5dc6e296d75f4a4035d1916f2262102de61c623dc04",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\advanced\\clients.md": "80d0496f33dc995d40ebb573301b0de360fbe90dffd4a0641a078701e5abaac0",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\advanced\\event-hooks.md": "96d292f95b3412c54f7f862fd38a569b0efb2bd51a6cacdd5b391072262b9558",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\advanced\\extensions.md": "b0fb02059b00203114478faa48a808fd16a8b004e6c50cab672a7d63ee6c496f",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\advanced\\proxies.md": "38f3be3b3babe015f9b9878c8ed207144e860a572b5c1dbf8eb7924d4a738960",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\advanced\\resource-limits.md": "48463dfbcc09e28b174cf07695a937119da537436dc534421b64dcca7a024559",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\advanced\\ssl.md": "96dc8e954c5965bcf2ee68f436a143bcc8dab3cd647aa1631c1190593d241831",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\advanced\\text-encodings.md": "6810e718430df5676d2102cbc35ea3388f2c0fb442f8162bf9548c9596f741cc",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\advanced\\timeouts.md": "48959a587ecc6430f9051ab1b1c76fcebc3f3e95ec01199281aab813a2dcfaa1",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\advanced\\transports.md": "55648dd15c551f151f538aa79c8d2934bb581528d85bcc0fe3d810ac4a5ca382",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\api.md": "125c23b40867cea7c40da59d129515e0964b4ea80e2994293e850f12fb067a6e",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\async.md": "dd32e675ef994bb136e5414e5a2636db6e75418ce557ee6f731fddb924e47e4e",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\CNAME": "960f28e73b7f3bf21063c67018e52ee715e882257ef072d5806da64247f375b5",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\code_of_conduct.md": "711021e871cb55ba15ae4fc040e404e5edece35f649fcbe517126382e7e4f30f",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\compatibility.md": "e30d0a254fc89e5a891739607e289432b48930ac68be285810dd4e540f304776",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\contributing.md": "88182650dd83fc38ac39de2fa8cadbee937ff72afdbdd7d4721f4e84aef2f520",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\css\\custom.css": "24d4384c6238aab0ed4bcc247264d24f58cdbe866f3971e3c5104b4040e1b747",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\environment_variables.md": "d0cdf4d740dc3ed8b21c4ee45735551e05d4e57d0fda05a2f18c4684197a27eb",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\exceptions.md": "5e59ac5575373f359c45b8685cfb5813ba8d3a834052c7c0427789b32722324f",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\http2.md": "51010101b5aff566dcdfdf94cb5e0ef644caf5411b84749753a9da79d28caaf7",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\img\\butterfly.png": "bdc2d136bc3f2133edac4c3147bca37ae580abe5a2d3cf1349fd894bb3608da3",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\img\\gh-actions-fail-check.png": "ec54c4aece2f743f1ea63867875fcf467312b0024bc206d29bb27d22789a5625",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\img\\gh-actions-fail-test.png": "58abeb2ca967c6e4672a58b4cb40d4e870e2568c45da84fcfe20ff17fa55c2d9",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\img\\gh-actions-fail.png": "8f5a9d778179f2abbfbd92dacbb99be199d24ed584d3492eafd51c8a5183f2e7",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\img\\httpx-help.png": "643e0beea8687537f2b10e9b20eed944fc90e883edc85182687898dfc2d1bafa",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\img\\httpx-request.png": "5cf7c206c40ae257634c7c89a32332cb7ab845801020c675758c5047fb643018",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\img\\logo.jpg": "b67c89007238fac2b1383632c8e2e4068ad43d1f2986382d59dc5b3655f2f2ba",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\img\\rich-progress.gif": "1aaaaeafda7580ad3dab1eae17cee1c579976d50a829c139b8970d9c8b13e503",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\img\\speakeasy.png": "6aee2f4ce8c5260063d0090eb32225893ece1ad68ab591339f9ceed840a649bd",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\img\\tqdm-progress.gif": "f9a918d464ab3f88478b9474adbefd54e53df3b88f1c139580f02c362b40fcd6",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\index.md": "07edc3ef5d9d5c5e404b25abe5762f83c6c25a68cf7e556e5c52f4c86387c36b",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\logging.md": "cf128dd9d45561d57807fb34c00c2fff63071dbbfcb3990df00c7061bea88195",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\overrides\\partials\\nav.html": "92565621017a63c85f35f07b9f24f5cd787b14fc7549efb7218b63183a182aac",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\quickstart.md": "9f8351551dd18be0ed7e40dea2f1c231523a2e8833a0bb5c471630178ec2aea8",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\third_party_packages.md": "211bc5d5c82adc4b38b882ac58b7387a828a3c65e1b348d5a245d3de48a0fd4e",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\docs\\troubleshooting.md": "3a9f68c58a03575ac88ce94da22d2f7c93d2e88df54e7f9be1061ca6fafd3c96",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\__init__.py": "0ac6997bac998f4ac783adf6d8058a587193315afdb718047c3e4fdff46bcfad",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\__version__.py": "2e853261e3974e2786cee3ffeb850bd30c5db718eebbf41b3af13b34e83e22a5",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_api.py": "aff660b388c8a5c3c92ea2b975b6d26b2aa8fe254c2856b164277ea0e1f12c4b",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_auth.py": "62bdd0c1a5122b5eeb198c7eee3f85762705233cf863d14557ed45e3eed15d7e",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_client.py": "c43f941baefe58c91e96d00039e1868fe719d91453026d7db1647194563bff8d",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_config.py": "a4fa7653ec2271f70ab05f8a6111352d876dddee84446788a1767c1a3a372d67",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_content.py": "2c61b3ac94d1dcebcde0c6f519554d2d7917247fbaa0a97002db4ef69e70ff28",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_decoders.py": "a74757f08d0d1077b1b37506a784ac66eb62321b17aeb5a5ebe1a7a956f488a3",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_exceptions.py": "6f15bb7f1ce054c01d3536f04f4567ab4e202435b5fe023f1858903ee3328cbd",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_main.py": "0a0f4631a6e24d3fecc1a0df5202118ad4b0c4b44c4b05033a6ecb7521aa940e",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_models.py": "e3ffc6bb2bf580bc6e6428708a6f247d036220e709f5a72b785392babbd97e6b",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_multipart.py": "28e1c465997aa28860f663da2b2caedf8e6aab5ac92e0df94d41b7600cd70776",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_status_codes.py": "0d89fedae7c180c797cb9b3cc77fd307bc2302e00031ec136a43eb9b9ad712c7",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_transports\\__init__.py": "19b52805200ea7bcfe97ef63e5884c851dc3308727e8554b863d3bd8edcd9e7a",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_transports\\asgi.py": "1d17e20d830fb78c101f6805807660e1cfa2dec6e5a3a6cbe464ea7044fec73f",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_transports\\base.py": "9194bf54c6d58987c5e7bd29a205022756ee973fb26df2f9d4faacf7292d79b5",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_transports\\default.py": "03379a454c95c0271c4f2c8d25ec437f49f57457f3cf2769748420bf0ecf2e79",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_transports\\mock.py": "3d3a34779ebb4484d7c46ae48ba90deffebbc300317f088c0dcb972626428c4a",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_transports\\wsgi.py": "35c3d7dd76a9fc4c0215958efce692c9036e227098c7540c35b3bc1807a2ea36",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_types.py": "272878d4642aec039ebfc20e58a0c083bcc26ef1c07ee7e65b983f3e24ed12b6",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_urlparse.py": "640987e3b38d7e4c6bae3f8f3d88467a21e36fa0232824be00d58837838bfca6",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_urls.py": "757f7d551d4348e1e9828f40abb3f360ee0529dc6a2a3c32369f20adff1d1cdd",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\_utils.py": "fd355ea802afc4990a1ddcfb74579be2cd0b66a41781e1645d281f88704aff5a",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\httpx\\py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\LICENSE.md": "4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\mkdocs.yml": "1cd33dc7226fc8e871250c6889cb884b75075dab3e48faf6dd228f04570ada7b",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\pyproject.toml": "df6ead82c82909bacc1f54fa0de8edc52dab17742d548d41c284506e3c05706f",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\README.md": "0025293013043e0c49d494dbbde876a6ac558fa70a74f93a86ed10e7ecba0ea3",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\requirements.txt": "c6921c49b838f5ac3d3335ab000164fdd789c9364423b5241029be7d7a510b39",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\scripts\\build": "326176b7f56f819bc861f12928afc92c9aaebbb421d4790f6eedec82b0de46f5",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\scripts\\check": "7db193be9becd9ca9fa834526a2a2b4e7fcca42159500a181fa91dc7f354b19f",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\scripts\\clean": "d5d4b66f142f8b317bd55b51678741c1bb1d770c0e6d21dda8420ca9f906c845",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\scripts\\coverage": "e7f0b5c4d07c31be8b7c5ce2975d9e2fb268235f7cb0b94285e459ee0cee64e3",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\scripts\\docs": "fdd4b6d46bfb54a3c55a5cdf9177e3295874fb377b2bcfb885d5ee614118cbfa",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\scripts\\install": "2d829da77ec47ea912c609a9659100e14e47056f0fb5b787cc0da8a3817d8c95",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\scripts\\lint": "988e67024c27b87e7a81eaeb6b0605bee913708e7f6eac168862aac6b4aa0bba",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\scripts\\publish": "015074a8af3ef76702e6a82b11900a4723c3489900f9e6b477fc34754a85af73",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\scripts\\sync-version": "0f61f82fe2641b348a50fd6682ee858eea599fe2af9b89fd37fc51aa5e007684",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\scripts\\test": "db38e04c0d7d5a5f8207f99f01374844d1e8b1026a7dd3f068f555d183b6a374",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\client\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\client\\test_async_client.py": "b38b824378aed908f83f26fe0c5164e57a02f60bf1bd48fc63f2096efeda32ad",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\client\\test_auth.py": "5517f792de019f81f2a640ac25a5b202849c2317886ffb420eeb6f876ac1dc2b",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\client\\test_client.py": "4fe79797ee121e38ecb4f27d2c41c136a34a42c36a7dd39e78a349727218d2f4",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\client\\test_cookies.py": "db0464f69731c1898be8db2a3f7f35f1147976b850c5bb7b4d3c2362a06f6e07",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\client\\test_event_hooks.py": "be901e406da4f31853dd746e61f051a32b04782b3cedda18f8a3447dbc60cf50",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\client\\test_headers.py": "cc601fd343ccec82a402deb3ef7fe0dea8185a555f5cb3b64234e99ecbf60e88",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\client\\test_properties.py": "e4fabca356b7f591b7774fd9b0a5e2b1805bed901cb613e2e111cfd34d1f6acc",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\client\\test_proxies.py": "b08d5d510a985f2393fe858ccd111ec75e1d23c32d9e684fca859fe1fa78d567",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\client\\test_queryparams.py": "4fb9b2413f7e31eae17e6179f4b4d0ba47da86b3415ed6af38de6712ad819a53",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\client\\test_redirects.py": "6f33382abd2ecff7d92e0842a2540863d00e28c658fe7813e7d76f70aa5d99dd",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\common.py": "c33f28f702c777bcf99ae7f139f00b6d847764bdf0c74339de89299a4c1f4763",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\concurrency.py": "1bd859a9bfd3219b0e3bd95c870e32dadb882a14315c846b5bde86c0c365976a",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\conftest.py": "9001cddd7b9166bfc2584b09fc3b838d7e004b012d094042584717640d42bc60",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\fixtures\\.netrc": "1b33979fc963ed21919a9f93ee47f84f55859bd6497e6fc165a554c3c8675ad5",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\fixtures\\.netrc-nopassword": "e73377357029bafe334acfcca8d6c0f1c58e123779815f8e84cd06ac71a8a5ce",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\models\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\models\\test_cookies.py": "06577fbe9e8210350db6bbc283177858986cfd4592b3d2bba53436dd4a84112e",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\models\\test_headers.py": "fcff57a1a7e2dffe061737a4cf3759a40a6af150d5819e176b8f00f9fed0424a",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\models\\test_queryparams.py": "d9e25e70996674484714fcac794a6a26db11b74a494b98990807754114d1be1a",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\models\\test_requests.py": "49c74eecd195d3eea0417333504656e29ceec27186b387862835e00c9e2a1953",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\models\\test_responses.py": "b0c0f9ad34d0baf92d34ef447e4b6a8d00f78f316fa132258acb099e6c66dff1",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\models\\test_url.py": "dfa729dd5e906af8de38b67a14ef00bde2c2013f3700364ab4d075136a9bd859",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\models\\test_whatwg.py": "f07bf75d0d1cc18244c99597c6f4d8475db84fc21a0175f0a591fa2db128d5d5",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\models\\whatwg.json": "78445dabaf1e28b3962881843c6c33f76f8c5e8f4f712e0b247711b0c039ef31",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\test_api.py": "785f0650f616312f22a1573fbe383647c68b2282deaa18ad64da650331e1e90f",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\test_asgi.py": "13531aa6bc84456b484270f52ad6d4422e5ecc15c22839eea8c8d5ad1dffa69c",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\test_auth.py": "bdad596b09f02461a2814e70c02abdb98dc77e475f3b01bdbe8ec7a98c780b3c",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\test_config.py": "c1da4019686c6a62fb69f196ea09e00e529ffb207adae457c91f91819b9951fc",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\test_content.py": "4be3d8e76aabb319b51665ab0a8a38bfac07a6144f1676bc639922e0eeb218ce",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\test_decoders.py": "9f2f3cfad8a7baf4e1bb3aaf4187e278f98fc552af5b38eaad1f7fb35cfe0db4",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\test_exceptions.py": "83ead84456c35d43a081a8c3fadf106399502bac9bfdb8c3959999b08155a98e",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\test_exported_members.py": "7a26c6e71acc8e65422863f976143c24f303519b48cd3f7fbb2c18f08f6db17c",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\test_main.py": "a71a3235ff85c68dbe2d2259d1884bebf8a9ae0b2976b13a36f1585b62b51f21",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\test_multipart.py": "31039137aa3bed048ec704b70df8c98086ebe94b74aa565e17dfcc6debe2281c",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\test_status_codes.py": "da56401921f707cd2d73e1d62167fbd16e0b01ff418673b85fc199ee859b83fc",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\test_timeouts.py": "5d31587a56a902b22a26b36f27f3410cac6b855c92376dc465eb86f9dc8b5eae",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\test_utils.py": "dbcf6830777b2ade0cce820cdfac2c881ea9e07303891845c830548df4c63521",
+        "httpx-26d48e0634e6ee9cdc0533996db289ce4b430177\\tests\\test_wsgi.py": "2a5cf77658e31729e409e3fbcce2ee9ace601483e9c295d4fb62c0167096afba"
+      },
+      "before_lock_support": {
+        "unique_names": 19,
+        "identities": 19,
+        "pairs": [
+          [
+            "anyio",
+            null
+          ],
+          [
+            "build",
+            "1.2.2.post1"
+          ],
+          [
+            "certifi",
+            null
+          ],
+          [
+            "chardet",
+            "5.2.0"
+          ],
+          [
+            "coverage",
+            "7.6.1"
+          ],
+          [
+            "cryptography",
+            "44.0.0"
+          ],
+          [
+            "httpcore",
+            null
+          ],
+          [
+            "idna",
+            null
+          ],
+          [
+            "mkautodoc",
+            "0.2.0"
+          ],
+          [
+            "mkdocs",
+            "1.6.1"
+          ],
+          [
+            "mkdocs-material",
+            "9.5.47"
+          ],
+          [
+            "mypy",
+            "1.13.0"
+          ],
+          [
+            "pytest",
+            "8.3.4"
+          ],
+          [
+            "ruff",
+            "0.8.1"
+          ],
+          [
+            "trio",
+            "0.27.0"
+          ],
+          [
+            "trio-typing",
+            "0.10.0"
+          ],
+          [
+            "trustme",
+            "1.2.0"
+          ],
+          [
+            "twine",
+            "6.0.1"
+          ],
+          [
+            "uvicorn",
+            "0.32.1"
+          ]
+        ],
+        "seconds": 0.0343274000006204,
+        "registry_calls": 16
+      },
+      "after_selected_graph": {
+        "unique_names": 19,
+        "identities": 19,
+        "pairs": [
+          [
+            "anyio",
+            null
+          ],
+          [
+            "build",
+            "1.2.2.post1"
+          ],
+          [
+            "certifi",
+            null
+          ],
+          [
+            "chardet",
+            "5.2.0"
+          ],
+          [
+            "coverage",
+            "7.6.1"
+          ],
+          [
+            "cryptography",
+            "44.0.0"
+          ],
+          [
+            "httpcore",
+            null
+          ],
+          [
+            "idna",
+            null
+          ],
+          [
+            "mkautodoc",
+            "0.2.0"
+          ],
+          [
+            "mkdocs",
+            "1.6.1"
+          ],
+          [
+            "mkdocs-material",
+            "9.5.47"
+          ],
+          [
+            "mypy",
+            "1.13.0"
+          ],
+          [
+            "pytest",
+            "8.3.4"
+          ],
+          [
+            "ruff",
+            "0.8.1"
+          ],
+          [
+            "trio",
+            "0.27.0"
+          ],
+          [
+            "trio-typing",
+            "0.10.0"
+          ],
+          [
+            "trustme",
+            "1.2.0"
+          ],
+          [
+            "twine",
+            "6.0.1"
+          ],
+          [
+            "uvicorn",
+            "0.32.1"
+          ]
+        ],
+        "seconds": 0.03462180000042281,
+        "registry_calls": 16,
+        "edges": 0
+      },
+      "after_all_observed_evidence": {
+        "unique_names": 19,
+        "identities": 19,
+        "pairs": [
+          [
+            "anyio",
+            null
+          ],
+          [
+            "build",
+            "1.2.2.post1"
+          ],
+          [
+            "certifi",
+            null
+          ],
+          [
+            "chardet",
+            "5.2.0"
+          ],
+          [
+            "coverage",
+            "7.6.1"
+          ],
+          [
+            "cryptography",
+            "44.0.0"
+          ],
+          [
+            "httpcore",
+            null
+          ],
+          [
+            "idna",
+            null
+          ],
+          [
+            "mkautodoc",
+            "0.2.0"
+          ],
+          [
+            "mkdocs",
+            "1.6.1"
+          ],
+          [
+            "mkdocs-material",
+            "9.5.47"
+          ],
+          [
+            "mypy",
+            "1.13.0"
+          ],
+          [
+            "pytest",
+            "8.3.4"
+          ],
+          [
+            "ruff",
+            "0.8.1"
+          ],
+          [
+            "trio",
+            "0.27.0"
+          ],
+          [
+            "trio-typing",
+            "0.10.0"
+          ],
+          [
+            "trustme",
+            "1.2.0"
+          ],
+          [
+            "twine",
+            "6.0.1"
+          ],
+          [
+            "uvicorn",
+            "0.32.1"
+          ]
+        ]
+      },
+      "syft": {
+        "unique_names": 15,
+        "identities": 16,
+        "pairs": [
+          [
+            "build",
+            "1.2.2.post1"
+          ],
+          [
+            "chardet",
+            "5.2.0"
+          ],
+          [
+            "coverage",
+            "7.6.1"
+          ],
+          [
+            "cryptography",
+            "44.0.0"
+          ],
+          [
+            "mkautodoc",
+            "0.2.0"
+          ],
+          [
+            "mkdocs",
+            "1.6.1"
+          ],
+          [
+            "mkdocs-material",
+            "9.5.47"
+          ],
+          [
+            "mypy",
+            "1.13.0"
+          ],
+          [
+            "pytest",
+            "8.3.4"
+          ],
+          [
+            "ruff",
+            "0.8.1"
+          ],
+          [
+            "trio",
+            "0.27.0"
+          ],
+          [
+            "trio-typing",
+            "0.10.0"
+          ],
+          [
+            "trustme",
+            "1.1.0"
+          ],
+          [
+            "trustme",
+            "1.2.0"
+          ],
+          [
+            "twine",
+            "6.0.1"
+          ],
+          [
+            "uvicorn",
+            "0.32.1"
+          ]
+        ]
+      },
+      "syft_execution": {
+        "command": [
+          "syft",
+          "scan",
+          "dir:<same-source-snapshot>",
+          "-o",
+          "syft-json=<output>"
+        ],
+        "exit_code": 0,
+        "seconds": 0.933523900000182,
+        "version": "1.55.0",
+        "artifact_records": 16
+      },
+      "before_vs_syft": {
+        "common_identities": 15,
+        "left_only": {
+          "unique_names": 4,
+          "identities": 4,
+          "pairs": [
+            [
+              "anyio",
+              null
+            ],
+            [
+              "certifi",
+              null
+            ],
+            [
+              "httpcore",
+              null
+            ],
+            [
+              "idna",
+              null
+            ]
+          ]
+        },
+        "right_only": {
+          "unique_names": 1,
+          "identities": 1,
+          "pairs": [
+            [
+              "trustme",
+              "1.1.0"
+            ]
+          ]
+        },
+        "names_equal": false,
+        "identities_equal": false
+      },
+      "after_selected_vs_syft": {
+        "common_identities": 15,
+        "left_only": {
+          "unique_names": 4,
+          "identities": 4,
+          "pairs": [
+            [
+              "anyio",
+              null
+            ],
+            [
+              "certifi",
+              null
+            ],
+            [
+              "httpcore",
+              null
+            ],
+            [
+              "idna",
+              null
+            ]
+          ]
+        },
+        "right_only": {
+          "unique_names": 1,
+          "identities": 1,
+          "pairs": [
+            [
+              "trustme",
+              "1.1.0"
+            ]
+          ]
+        },
+        "names_equal": false,
+        "identities_equal": false
+      },
+      "after_all_evidence_vs_syft": {
+        "common_identities": 15,
+        "left_only": {
+          "unique_names": 4,
+          "identities": 4,
+          "pairs": [
+            [
+              "anyio",
+              null
+            ],
+            [
+              "certifi",
+              null
+            ],
+            [
+              "httpcore",
+              null
+            ],
+            [
+              "idna",
+              null
+            ]
+          ]
+        },
+        "right_only": {
+          "unique_names": 1,
+          "identities": 1,
+          "pairs": [
+            [
+              "trustme",
+              "1.1.0"
+            ]
+          ]
+        },
+        "names_equal": false,
+        "identities_equal": false
+      },
+      "syft_reproduces_historical_pairs": true,
+      "lock_only": [],
+      "input_unchanged": true
+    },
+    "requests": {
+      "input_sha256": {
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.coveragerc": "8ac66b93028230c815ef67e0b38e74c65cc965a87ca3a49c16a8b8d7f641186d",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.git-blame-ignore-revs": "cb1e75b75e5842448557aa313bb77bb5ab2e4dc80a2a5cd5a2804a1afbf97aea",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.github\\CODE_OF_CONDUCT.md": "0216c86755ca264f605593cc82deadc13c3e84b97a60bf461fcda7b4b8b23242",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.github\\CONTRIBUTING.md": "6ce203a20b7bc3c87eccdb9be5888bded1bcb7743a598b3cf91b7be65f41f4e0",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.github\\dependabot.yml": "a078b8ce767c5341ef0eae3556c9c976a30fb1bf76ac64c9578869fd6ac83536",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.github\\FUNDING.yml": "203cc6fc6930c94572f841b0924808acc9ad4f1c0cbb1574875221e4a22fc815",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.github\\ISSUE_TEMPLATE\\Bug_report.md": "4887dbec17c9e2fd703c0c8ae3e20882f9be53f7fe4a36d61c130838576afe35",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.github\\ISSUE_TEMPLATE\\Custom.md": "3f1a2a5591714c25485a4ce6679cec328962f4fd223ce02e2ddeaf43c86f1496",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.github\\ISSUE_TEMPLATE\\Feature_request.md": "97d416c863d8090ae33909cbf90693aca37a23108d5d8e30003b28eaa7b64e40",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.github\\ISSUE_TEMPLATE.md": "24ac47c35e70fb3c7dfb2b768ac3ae49f6ea997b96beca4fe489f279429509ca",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.github\\SECURITY.md": "d829bca715473cd6460083460346f8f4dd223fc282908fa5f001f8bc0f594892",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.github\\workflows\\close-issues.yml": "a78f5d43c521f4cecdfb759cbebdb83142d1b2001bdc6ca05fba83a81dc92137",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.github\\workflows\\codeql-analysis.yml": "f6132a3eb038c7af9c374fe122e0574f1b6b249d7dc17a72df8f210c4b161346",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.github\\workflows\\lint.yml": "3cd8b1863d8c131241f16abb68a358ddd86609dd893c40ecd2dfd35b78203972",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.github\\workflows\\lock-issues.yml": "a14707b1ba897e4f3c8498c07d3a4e25d553e1c0edadf9e2fb3cb81b1e8dbdc7",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.github\\workflows\\run-tests.yml": "32ce66aec219d87fcd9f79a5fb0708b16b41eecf9627278475b6cb4878c1e9cd",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.gitignore": "0d87c78c285d5f3a9f83c7b9a09c42aa566c771a7e35d0da1ed0dabcd5831b6c",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.pre-commit-config.yaml": "73802ffd0ef1b78ca604b72c188c61f08805a1de7d18da753cbb7791bde8edfa",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\.readthedocs.yaml": "9a6fe18b0b5e1162bda0b7628214c94aa82ab725e4eac91af4b7c536622d296d",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\AUTHORS.rst": "67b09ec1002aef944fec0a4c6ab76d5662e0f596f289e1c7b280c24cbb749678",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\.nojekyll": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\_static\\custom.css": "ec1d99bc2726a46b938e2342cde4c4aa39b3fcab99ce5957ab6893b22010b618",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\_static\\requests-sidebar.png": "da8951134a14d06287616abe84749d04960d5c2a4e8493dab018f87d8eae8d12",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\_templates\\hacks.html": "14590290d56e931e1db77681dfe0c08554df988d60e0a4b94d336b7ba0fdfb33",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\_templates\\sidebarintro.html": "8f12aea53eca6a91f008b9fee139918cbda40effd502ec1d671f0d9545faf3e1",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\_templates\\sidebarlogo.html": "8f72024c8eeb01d573eff11ed2e1dacd5985510331a084f9e6c8e32892248e82",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\_themes\\.gitignore": "f27660c4ec6efa86aac4d61036c5f495e9438805a6f63be44f17db003979a06f",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\_themes\\flask_theme_support.py": "bba3677c6eeb99f678e808e90142a025b798b7658bac1ab4632591df8441d209",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\_themes\\LICENSE": "6afc9d58f919ab52f4806a895a37aefe4d263f8e52278e6a1e87c5d7ec82299c",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\api.rst": "17ebeb0085781088d5558c5447edb0347457a149ddaf51c1be2f9bfad3c10984",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\community\\faq.rst": "4880fd14bd925a1e1709fd4ac5906d467c8521938c93603ead6d7e28adaafa17",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\community\\out-there.rst": "56158799844060f6ff016c0a08a540999e34da42319ad85a2f411dae35f56466",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\community\\recommended.rst": "99c8004abf493d6ad2018352dbdf923a790dfbe1a45dd90b214f1e29b08034d1",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\community\\release-process.rst": "a7a8e987bf671a79e4b44e8722b7446fd429922e7d0bde50dd2fba578b966485",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\community\\support.rst": "7f1a8ee725fce4ef5bc51568d51b54ba1611e518975463bb11d2cd2c20309fd0",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\community\\updates.rst": "202f5d2f2ac8b76c77f00fb0085886510350623873bb2626ef6cb192c84d385b",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\community\\vulnerabilities.rst": "1f0d8095ec84a42307abd03b9ae6cad62e030c02c1aad9715dd47f9deb7a76bc",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\conf.py": "7288e50389e89cc24cd7ac6b96d8108438ff9d5e0191a950907be392a5458478",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\dev\\authors.rst": "711bde324e69bf390c914fcb1e5d4aa17174deb2093b8c7865a7103391716d07",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\dev\\contributing.rst": "5ef36704844d3f399105fbe99d9898f116f4fc0450cb223333de321c368a2d31",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\index.rst": "aca932f8ee72e63c929a61a9e667ee136079a93b9bd1050d115d6ccd449e0e62",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\make.bat": "d65d3af3fd9f81bfa4dd7b773d057125af36f4df5e5bc4234fe3127ccf6c6dcc",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\Makefile": "a1f210795aefeaa886bbfa6122779ba4c8e52b0e8445b62dcecbb82d308d305e",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\requirements.txt": "5a7725baff849507d224e35c1b0c7324e4594ce79fc042df276c97eab96a5ffc",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\user\\advanced.rst": "8fcb54b1f76f1df0b2e7465c17297f31da30459790fdacdb074de6dbfe41a718",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\user\\authentication.rst": "cf7f9d1159c02747f64009c629ac546cd7332b8eba5a0712230022b132d85194",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\user\\install.rst": "8b70734839932fa0a53da6e1d97e9c8077fe15f6e06747f24acf154feea039db",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\docs\\user\\quickstart.rst": "e2be6bd4a434b69e0c23c4ca5bcc12a2c7785ffd3b9eadd747ca98caea666bfd",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\ext\\flower-of-life.jpg": "1b155652b7a20734dc0c056d4d0fb91d1a7951cb99142adaed5316302daeb3df",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\ext\\kr-compressed.png": "6607917997aaa337f9ab9f1d3ff54d0a2c3177e5e10444d1e2d34a3912632871",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\ext\\kr.png": "245f38d6101ce40366c1a30aec5a86b8b8885524ef86968162bf7cf3907307f3",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\ext\\LICENSE": "3172d399cbd8f10609e73fec73d0e0b33eecd3c572a68b0722229d8c7059f725",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\ext\\psf-compressed.png": "9d4148ae5024484659fc8ccf9dacb92c6ee1d5b367104e97c0df1ed9524ad9a5",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\ext\\psf.png": "7a0bf447edc2b67b9138d1ffa64b2f62af05c4dd2da37429584e6b3f5ac84683",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\ext\\requests-logo-compressed.png": "c9ea2210c884700dc0f05266170c056c1dbae2181f68a74c5b8d63ac042c9263",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\ext\\requests-logo.ai": "ada5899494a2fbd06b6a1a6062dc1b755eaef9dee8ae833a864712b1671fd604",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\ext\\requests-logo.png": "c9ea2210c884700dc0f05266170c056c1dbae2181f68a74c5b8d63ac042c9263",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\ext\\requests-logo.svg": "b1e7fd86516c1e925191a41ee1efdb2489654548c7756881c311f50b79233af0",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\ext\\ss-compressed.png": "c769ab657e25fbda10791d30c9c114d40ea84da2a23a7b446c7adbf9c2569fcc",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\ext\\ss.png": "c769ab657e25fbda10791d30c9c114d40ea84da2a23a7b446c7adbf9c2569fcc",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\HISTORY.md": "0eb3e62434380d747997cd019e03d4a502e5e77021554735db19b1cde419a679",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\LICENSE": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\Makefile": "000f4141f90b248af3432a2512f72d658a09a8cec9124c4f642523a86b0668c7",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\MANIFEST.in": "e44e033d6fb54718d34926991771eef6e0eadcddd36ce9e2ad06a1533cbbc517",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\NOTICE": "f5110972dedad2b4e9d314518daf3b7d72d6e02e499acd802181de6f74571dcc",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\pyproject.toml": "a5b52f2e3196da56ac62b0d48b2be83e36eccf62f9d062b93fca8488da49ab60",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\README.md": "4f7bfa1b3f7c87268767235307d0bcae78997a96ca00a3b31062e5b9a295ed7c",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\requirements-dev.txt": "984d3776a35647ed943e26cf2e62a8c4faed695ae64913a404f274f5935dbd15",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\setup.cfg": "68d06c0156b89e98ac163dea286ec652845a1c989da58f07ec36d3b142f1499e",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\setup.py": "b45df91c5c6c34e6a799e5a2cbec75eb8bfcead682aaddd10d5da4583f20bfc1",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\__init__.py": "e3168011198f0c804fb1ad8fb23a54f6bd3aca8a0afb69992874d90215915adb",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\__version__.py": "1557e09606663509e660f5e93a8843539f05e4451bffe5674936807ac4b5f3b8",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\_internal_utils.py": "9cc4329abe21b37d93a95a3901b0ab99c24486f3d487bc57965bb2ab0b252e24",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\adapters.py": "28871e72c72a6a6eab78e097465e03c0fe235fc25c97cb1de7b7edd7b291d9c4",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\api.py": "fd96fd39aeedcd5222cd32b016b3e30c463d7a3b66fce9d2444467003c46b10b",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\auth.py": "905ef9b6a9cb72d67d31ffe19bd4d9223e1c4169cde6ec51cfca16b31e70991d",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\certs.py": "67d49be35d009efea35054f2b2cd23145854eb1b2df1cb442ea7f2f04bf6de0c",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\compat.py": "0b9c3f0cf2d2bab5cf81c75653bf1fa2b6b400f99b6245f61bcf50bc7e71ccf0",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\cookies.py": "6cd8be8aa123e0d3d9d34fa86feac7bf392f39bccdde5129830de0ea9692dd7c",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\exceptions.py": "8c93d2d545804ecf3a4a155468ba2b4e225bd52686ba83445a020225ea7e5646",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\help.py": "80f5f977f1fb5ddf3c6830017a386a1a097d075545453b79066898bcbdcfcc84",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\hooks.py": "0a2bb2b221c0dfd57951f702057148c7cdc8ac3a6ec1f37d45c4d482fdbc7ed4",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\models.py": "938daba17cc2f2efce6a000f422f54e0c91f3bb8b8af615d6aabccaacb4f7a17",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\packages.py": "fe0d2067af355320252874631fa91a9db6a8c71d9e01beaacdc5e2383c932287",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\sessions.py": "ca44c8f145864a5b4e7c7d3b1caa25947ee44c11b0e168620556901a67244f0e",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\status_codes.py": "889500780db96da4ddc3ee8f7c3d1e178aa1a48343251248fb268cab1b382c42",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\structures.py": "f886e6855cf4e92fb968f499b94b6167afba0fd5ce8d1b935c739a6d8d38d573",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\src\\requests\\utils.py": "1e2402e8dabf0dade4b5a32217342487e7429378901c7284b184b990373ef02c",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\__init__.py": "ac7f253daae0905f9b3dec647cae736bb3c090185aa373b30b3e851599e5342c",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\expired\\ca\\ca-private.key": "684a25eabd8f9124bb7ac71d2f48f187ce854d44d960895569796cfae7f09ef8",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\expired\\ca\\ca.cnf": "ba4af4fb0f3251082a74c04987e41db326a69518d2ad758e1090a8c3d6c30d4d",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\expired\\ca\\ca.crt": "c22f6daa203896c0fa1fadcbc63792ec9b112239a9c24709be295857f2459642",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\expired\\ca\\ca.srl": "21a12468038bea8855319d2da79fb922065be2d77539516b29d27d50b5a8bfc1",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\expired\\ca\\Makefile": "09ab0ff83129203660d5ad489618764524f6af7fa4d9586ca5bdb0f68d1ca822",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\expired\\Makefile": "a33636d6474f1e94a1de61c4e1fbd2efb5c55aa86061ab3ce2d2ad9fb5aeb457",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\expired\\README.md": "80690554d2353ab1c348bee8df833bdf7b3cd1cb8d728b4380221f34b5881eeb",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\expired\\server\\cert.cnf": "3b70317a294d4ac19e055ccb7316c4b3d9cca685d7bdc40be98cdfa9994ff081",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\expired\\server\\Makefile": "1c8cf9d72554a803d3b267d9df9c5e54db2e05d2fbd6b16d745f140bfcf74a24",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\expired\\server\\server.csr": "d74b38253b009f907aaf1485597db6346a689f52726ab94dea3c060fec76d666",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\expired\\server\\server.key": "4b23d56980476700835da83f5cad78b87752c944462a264f083abb4d37986718",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\expired\\server\\server.pem": "af5c66efc565fcfb62b0df4f1fe0264400fb2ef70136ec59cc5619dc9e1f62c9",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\mtls\\client\\ca": "56e354b86d39c2cd05f5d59eff9d10c098721075a85892fc7ece023e7b3405b7",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\mtls\\client\\cert.cnf": "b7cbb0ae5934dd229cba5cbf60869a33d352bf9c2799705f99f74e0685148acf",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\mtls\\client\\client.csr": "e904fb3a5f384d97d3e91eada1e7d2712dbc6ba61e91981b0ad961e3318f66e2",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\mtls\\client\\client.key": "ab9b4d2e2e8f19dd7c6c491b83a7a4076f1a2e88e7a3071678ded489c66e9099",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\mtls\\client\\client.pem": "2e0bf05552ca5d2c1b5acaefa835ba5337cb1a2285f1cb232b423f8c4133ab7d",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\mtls\\client\\Makefile": "ec153d8d19a0987a41977094bc8b01cbca1a8b5adc589f1bd8d9bec562bdb9d8",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\mtls\\Makefile": "aa1f5be6bde49113304ba145736bc3a3d23d45dfaa81e0d977fd52378f30b314",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\mtls\\README.md": "57dd4ec5bd44f1d2e1bc2de7e6cb292eb62f2236d34fd889a46d81a19dbde9f7",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\README.md": "a902fe53d4cc6224b59532e47d94fc42726b2227462e801538aa50a7888d38f3",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\valid\\ca": "e781a2bf952740c5eb6b55bbd316d2a21f461cb2ed013192ea226b943fb73afa",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\valid\\server\\cert.cnf": "605014e20661c4d3e5ff5869e5453018e09329a3b7a987d26c8b785db3ee7479",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\valid\\server\\Makefile": "68541e2b167a72cf00a57c0978750b11ff830dc85bdda99eebe50f7791768a03",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\valid\\server\\server.csr": "d3ec6fcf59af2fc4470ab01cc5a8fb7073962b4fec8a17b746a3b4e0347ea807",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\valid\\server\\server.key": "960ff0a98f12204330b3651869fa56a2f9e3e2da6a392730e4fce5bd8bdcdc43",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\certs\\valid\\server\\server.pem": "a37b9fbcbfd8577c9b3983432efde57a69857e3cba5ac65db25f4253fc1710ac",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\compat.py": "d58ff5e3167de0140a667cc51427f809c552e485875c95b9dad43ce13ba15083",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\conftest.py": "c31d83bf96fbf585c0d497fbf21a39b2e69411948ddb947e5ad51e5857976c5c",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\test_adapters.py": "28f88de1601bcde6a9f178b98452d6b90c55f5d1a6c9a2c15622cd760fbd4c91",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\test_help.py": "1c2ac8ca9f4986429717791df766122b23e1fe90aa621318380ccf1f8e83d0f6",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\test_hooks.py": "a9e5163f538543a660be3b06650cd0b803ff0c503f5948f66b6fc50ede38109c",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\test_lowlevel.py": "2dc5990ef15fbbfcf1681827a337e6195144ee0e2031fb951ed1d32e29cdc27d",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\test_packages.py": "90875423db059d65b39416d7b6d01b18938851b8071279877400beb506e08676",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\test_requests.py": "8e553d75084306fd04a2b3fd8ec3f7f7578ae1c44c48d96790e56046cbdf5fbf",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\test_structures.py": "f7b80e00888105ae80312203279e0cf9256726740bcaa15c6cee7c2c07d33d60",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\test_testserver.py": "5c388f68ff0bb13c255856ed19c5943ed493cfa52a62ad557c5ae84887b5da1f",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\test_utils.py": "6d76461599944810c00b059c4c75acca1e034c3c96701a190b8115f87b5442af",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\testserver\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\testserver\\server.py": "15a9092cc5edb005af6732097555515c4b82093d9394f6463c966259f83068c3",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tests\\utils.py": "cfaec86690eba62573c8c730a121332837809333fb2b1006a20e2e8f4d34d4de",
+        "requests-0e322af87745eff34caffe4df68456ebc20d9068\\tox.ini": "641c0b07168239428b7bc1e3a101301a2c7346b3cac7bc3a517ad255de2dbcea"
+      },
+      "before_lock_support": {
+        "unique_names": 1,
+        "identities": 1,
+        "pairs": [
+          [
+            "sphinx",
+            "7.2.6"
+          ]
+        ],
+        "seconds": 0.034336000000621425,
+        "registry_calls": 1
+      },
+      "after_selected_graph": {
+        "unique_names": 1,
+        "identities": 1,
+        "pairs": [
+          [
+            "sphinx",
+            "7.2.6"
+          ]
+        ],
+        "seconds": 0.03354289999970206,
+        "registry_calls": 1,
+        "edges": 0
+      },
+      "after_all_observed_evidence": {
+        "unique_names": 1,
+        "identities": 1,
+        "pairs": [
+          [
+            "sphinx",
+            "7.2.6"
+          ]
+        ]
+      },
+      "syft": {
+        "unique_names": 2,
+        "identities": 2,
+        "pairs": [
+          [
+            "pytest-httpbin",
+            "2.0.0"
+          ],
+          [
+            "sphinx",
+            "7.2.6"
+          ]
+        ]
+      },
+      "syft_execution": {
+        "command": [
+          "syft",
+          "scan",
+          "dir:<same-source-snapshot>",
+          "-o",
+          "syft-json=<output>"
+        ],
+        "exit_code": 0,
+        "seconds": 0.9480668999995032,
+        "version": "1.55.0",
+        "artifact_records": 2
+      },
+      "before_vs_syft": {
+        "common_identities": 1,
+        "left_only": {
+          "unique_names": 0,
+          "identities": 0,
+          "pairs": []
+        },
+        "right_only": {
+          "unique_names": 1,
+          "identities": 1,
+          "pairs": [
+            [
+              "pytest-httpbin",
+              "2.0.0"
+            ]
+          ]
+        },
+        "names_equal": false,
+        "identities_equal": false
+      },
+      "after_selected_vs_syft": {
+        "common_identities": 1,
+        "left_only": {
+          "unique_names": 0,
+          "identities": 0,
+          "pairs": []
+        },
+        "right_only": {
+          "unique_names": 1,
+          "identities": 1,
+          "pairs": [
+            [
+              "pytest-httpbin",
+              "2.0.0"
+            ]
+          ]
+        },
+        "names_equal": false,
+        "identities_equal": false
+      },
+      "after_all_evidence_vs_syft": {
+        "common_identities": 1,
+        "left_only": {
+          "unique_names": 0,
+          "identities": 0,
+          "pairs": []
+        },
+        "right_only": {
+          "unique_names": 1,
+          "identities": 1,
+          "pairs": [
+            [
+              "pytest-httpbin",
+              "2.0.0"
+            ]
+          ]
+        },
+        "names_equal": false,
+        "identities_equal": false
+      },
+      "syft_reproduces_historical_pairs": true,
+      "lock_only": [],
+      "input_unchanged": true
+    }
+  },
+  "publication_note": "Local absolute command paths replaced with placeholders; host release/build fields omitted. Input file hashes and measured identity sets are unchanged."
+}

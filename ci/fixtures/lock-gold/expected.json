@@ -1,0 +1,11 @@
+{
+  "construction": "Hand-authored before fixes. No BOMerang output or Syft output is used to construct expected sets. Only third-party active packages are scored; original lock inventory includes local roots. Edges explicitly listed in lock files only; Pipfile lock has no edges. Marker judgments below test package-level lock predicates independently of root reachability.",
+  "cases": [
+    {"id":"uv-linux311", "format":"uv", "python":"3.11", "platform":"linux", "packages":[["core","1.0"],["common","1.0"],["branch","1.0"]], "edges":[["core@1.0","common@1.0"],["core@1.0","branch@1.0"]], "markers":{"branch@1.0":true,"branch@2.0":false,"win-leaf@5.0":false}},
+    {"id":"uv-win312-web-dev", "format":"uv", "python":"3.12", "platform":"win32", "extras":["web"], "groups":["dev"], "packages":[["core","1.0"],["common","1.0"],["branch","2.0"],["win-leaf","5.0"],["web-leaf","3.0"],["tool","4.0"]], "edges":[["core@1.0","common@1.0"],["core@1.0","branch@2.0"],["core@1.0","win-leaf@5.0"],["tool@4.0","common@1.0"]], "markers":{"branch@1.0":false,"branch@2.0":true,"win-leaf@5.0":true}},
+    {"id":"poetry-linux312", "format":"poetry", "python":"3.12", "platform":"linux", "packages":[["alpha","1.0"],["common","1.0"],["linux-leaf","2.0"]], "edges":[["alpha@1.0","common@1.0"],["alpha@1.0","linux-leaf@2.0"]], "markers":{"linux-leaf@2.0":true,"win-leaf@3.0":false,"tool@4.0":true}},
+    {"id":"poetry-win312-dev", "format":"poetry", "python":"3.12", "platform":"win32", "groups":["dev"], "packages":[["alpha","1.0"],["common","1.0"],["win-leaf","3.0"],["tool","4.0"]], "edges":[["alpha@1.0","common@1.0"],["alpha@1.0","win-leaf@3.0"],["tool@4.0","common@1.0"]], "markers":{"linux-leaf@2.0":false,"win-leaf@3.0":true,"tool@4.0":true}},
+    {"id":"pipfile-linux312", "format":"pipfile", "python":"3.12", "platform":"linux", "packages":[["core","1.0"],["common","2.0"],["linux-leaf","3.0"]], "edges":[], "markers":{"linux-leaf@3.0":true,"win-leaf@5.0":false}},
+    {"id":"pipfile-win312-dev", "format":"pipfile", "python":"3.12", "platform":"win32", "groups":["dev"], "packages":[["core","1.0"],["common","2.0"],["win-leaf","5.0"],["tool","4.0"]], "edges":[], "markers":{"linux-leaf@3.0":false,"win-leaf@5.0":true}}
+  ]
+}

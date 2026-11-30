@@ -19,10 +19,12 @@ Maven 전이 의존성 테스트는 127.0.0.1의 fixture HTTP 서버만 사용�
 
 | 프로세스 | PYTHONPATH | 예상 통과 |
 |---|---|---:|
-| main | python-parser + python-security-integration | 357 |
+| lock-review | python-parser + python-security-integration | 25 |
+| lock-support | python-parser + python-security-integration | 61 |
+| main | python-parser + python-security-integration | 420 |
 | security-review | src/main/java/com/bomerang | 95 |
 | legacy-parser | python-security-integration/python-parser | 26 |
-| 합계 | 별도 프로세스, importlib 수집 | 478 |
+| 합계 | 별도 프로세스, importlib 수집 | 627 |
 
 각 프로세스에 `--import-mode=importlib -p no:cacheprovider -q`를 적용합니다.
 PYTEST_ADDOPTS를 제거하고 PYTHONDONTWRITEBYTECODE=1을 적용합니다.
@@ -52,7 +54,7 @@ PYTEST_ADDOPTS를 제거하고 PYTHONDONTWRITEBYTECODE=1을 적용합니다.
 - priority-default.json / dashboard-default.json과 priority-depth20-experiment.json을 분리합니다.
 - 과거 순위 역전 7쌍/3쌍은 원본 미확보로 미검증입니다. 이 실행은 과거 실험 재현이 아닙니다.
 
-JUnit 3개, 실행 로그, summary.json, flask.json, 정책별 JSON,
+JUnit 5개, 실행 로그, summary.json, flask.json, 정책별 JSON,
 새 SBOM, schema-*.json 및 artifact-checks.json이 출력됩니다.
 Actions는 실패한 경우에도 해당 디렉터리를 artifact로 업로드합니다.
 
@@ -77,3 +79,14 @@ STEP 6 보고서의 공개 사본은 docs/validation-step6.md에 있습니다.
 
 기존 target/classes나 Python bridge .class를 commit할 필요가 없습니다.
 GitHub Actions 실행 성공 여부는 실제 원격 run에서 별도로 확인해야 합니다.
+
+## Lock 검증과 작업 브랜치 CI
+
+수동 Gold 입력과 정답은 `ci/fixtures/lock-gold`에 있으며,
+`python -B ci/evaluate_lock_gold.py --output test-results/lock-gold.json`으로 지표를 재생성합니다.
+정밀 검토와 Syft 재비교 범위는 [검증 보고서](../docs/python-lock-validation.md)에 정리했습니다.
+
+현재 workflow는 main push, main 대상 PR 및 `workflow_dispatch`를 지원합니다.
+작업 브랜치 push만으로 자동 실행되지는 않습니다. main에 병합하지 않고 해당 브랜치를
+검증하려면 Actions의 **Run workflow**에서 작업 브랜치를 선택합니다.
+이 문서 갱신은 기존 workflow 트리거 및 분석 정책을 변경하지 않습니다.

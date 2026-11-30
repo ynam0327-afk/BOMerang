@@ -33,7 +33,7 @@ def main():
     for filename,data in zip(['scan.json','normalized.json','matched.json','priority.json'],outputs):write(out/filename,data)
     summary={'packages':len(packages),'by_ecosystem':{},'lookup_statuses':{},'version_statuses':{},'python_marker_environment':default_environment(),
         'nvd_enrichment_requested':s.nvd,'priority_summary':outputs[-1]['priority_summary'],
-        'limitations':['Environment markers and distribution compatibility use the current Python process environment.','Source distribution buildability and installation are not verified.','Saved Java output is reused; its analysis environment may differ from current Python environment.','No project-wide dependency conflict solver or lockfile support.']}
+        'limitations':['Environment markers and distribution compatibility use the current Python process environment.','Source distribution buildability and installation are not verified.','Saved Java output is reused; its analysis environment may differ from current Python environment.','Lock evidence is supported; no project-wide dependency conflict solver or installation validation.']}
     for p,r in zip(packages,outputs[0]['results']):
         for key,value in [('by_ecosystem',p['ecosystem']),('lookup_statuses',r['lookup_status']),('version_statuses',r['version_status'])]:summary[key][value]=summary[key].get(value,0)+1
     write(out/'summary.json',summary);print(json.dumps(summary,ensure_ascii=False,indent=2))

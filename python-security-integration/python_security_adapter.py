@@ -22,7 +22,7 @@ def _resolution_reason(row):
     return 'missing_version_specifier'
 
 
-def parse_python_file(path,client=None,*,metadata=None,project_files=None):
+def parse_python_file(path,client=None,*,metadata=None,project_files=None,environment=None,extras=(),groups=()):
     from python_parser import PythonParser
     from pypi_client import PyPIClient
     class RecordingClient:
@@ -37,7 +37,7 @@ def parse_python_file(path,client=None,*,metadata=None,project_files=None):
             return getter(*a) if getter else []
     recording=RecordingClient(client or PyPIClient())
     class RecordingParser(PythonParser):
-        def __init__(self):super().__init__(recording);self.observations=[]
+        def __init__(self):super().__init__(recording,environment=environment,extras=extras,groups=groups);self.observations=[]
         def _resolve_version(self,requirement):
             selected=None
             try:
@@ -70,6 +70,11 @@ def parse_python_file(path,client=None,*,metadata=None,project_files=None):
     # Parser debug output must not corrupt the common JSON file.
     with contextlib.redirect_stdout(io.StringIO()):
         nodes=parser.parse(str(path), project_files=project_files) if project_files is not None else parser.parse(str(path))
+    if parser.lock_metadata is not None:
+        if metadata is not None:
+            metadata.update({k: v for k, v in parser.lock_metadata.items() if k != 'nodes'})
+            metadata['lock_packages'] = [asdict(n) for n in parser.lock_metadata['lock_packages']]
+        return [asdict(n) for n in nodes]
     mapping={n.purl:'pkg:pypi/'+canonicalize_name(n.name)+('@'+n.resolved_version if n.resolved_version else '') for n in nodes}
     rows=[]
     for node in nodes:
@@ -144,8 +149,16 @@ def merge_packages(rows):
                 old['optional']=False not in optional_values
         elif 'runtime' in old['scopes']:
             old['scope']='runtime'
-        if row.get('version_status')=='estimated':
+        old_lock = old.get('version_evidence',{}).get('kind') == 'lock_file' if isinstance(old.get('version_evidence'),dict) else False
+        new_lock = row.get('version_evidence',{}).get('kind') == 'lock_file' if isinstance(row.get('version_evidence'),dict) else False
+        if row.get('version_status')=='estimated' and not old_lock:
             for k in ('version_status','selection_policy','version_evidence','resolution_queried_at','declared_version'):old[k]=row.get(k)
+        if new_lock and row.get('lock_validation_status') in ('compatible','structure_verified'):
+            for k in ('version_status','version_evidence','lock_validation_status','lock_source','lock_record',
+                      'active_in_graph','activation_status','dependency_kind'):
+                old[k]=row.get(k)
+            old['selection_policy']=None
+            old['resolution_queried_at']=None
         old['version_observations']=old.get('version_observations',[])+row.get('version_observations',[])
         if row.get('parse_status')=='error':old.update(parse_status='error',parser_error=row.get('parser_error'),graph_resolution_status='partial_parse_error')
         reasons = set(old.get('resolution_reasons', [])) | set(row.get('resolution_reasons', []))
