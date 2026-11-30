@@ -1,0 +1,71 @@
+lock-version = "1.0"
+created-by = "bomerang-hand-authored-gold"
+requires-python = ">=3.10"
+environments = ["sys_platform == 'linux'", "sys_platform == 'win32'"]
+extras = ["web", "speed"]
+dependency-groups = ["dev"]
+default-groups = ["default"]
+
+[[packages]]
+name = "Core_App"
+version = "1.0"
+marker = "'default' in dependency_groups"
+index = "https://pypi.org/simple/"
+dependencies = [{name="leaf"}, {name="branch",version="1.0"}, {name="branch",version="2.0"}, {name="win-leaf"}, {name="web-leaf"}]
+wheels = [{url="https://example.invalid/core_app-1.0-py3-none-any.whl",hashes={sha256="0000000000000000000000000000000000000000000000000000000000000000"}}]
+
+[[packages]]
+name = "leaf"
+version = "1.0"
+marker = "'default' in dependency_groups or 'dev' in dependency_groups or 'web' in extras"
+index = "https://pypi.org/simple/"
+wheels = [{url="https://example.invalid/leaf-1.0-py3-none-any.whl",hashes={sha256="0000000000000000000000000000000000000000000000000000000000000000"}}]
+
+[[packages]]
+name = "branch"
+version = "1.0"
+marker = "'default' in dependency_groups and python_version < '3.12'"
+index = "https://pypi.org/simple/"
+wheels = [{url="https://example.invalid/branch-1.0-py3-none-any.whl",hashes={sha256="0000000000000000000000000000000000000000000000000000000000000000"}}]
+
+[[packages]]
+name = "branch"
+version = "2.0"
+marker = "'default' in dependency_groups and python_version >= '3.12'"
+index = "https://pypi.org/simple/"
+wheels = [{url="https://example.invalid/branch-2.0-py3-none-any.whl",hashes={sha256="0000000000000000000000000000000000000000000000000000000000000000"}}]
+
+[[packages]]
+name = "win-leaf"
+version = "5.0"
+marker = "'default' in dependency_groups and sys_platform == 'win32'"
+index = "https://pypi.org/simple/"
+wheels = [{url="https://example.invalid/win_leaf-5.0-py3-none-any.whl",hashes={sha256="0000000000000000000000000000000000000000000000000000000000000000"}}]
+
+[[packages]]
+name = "web-leaf"
+version = "3.0"
+marker = "'web' in extras"
+index = "https://pypi.org/simple/"
+dependencies = [{name="leaf"}]
+wheels = [{url="https://example.invalid/web_leaf-3.0-py3-none-any.whl",hashes={sha256="0000000000000000000000000000000000000000000000000000000000000000"}}]
+
+[[packages]]
+name = "speed-leaf"
+version = "6.0"
+marker = "'speed' in extras and 'web' not in extras"
+index = "https://pypi.org/simple/"
+wheels = [{url="https://example.invalid/speed_leaf-6.0-py3-none-any.whl",hashes={sha256="0000000000000000000000000000000000000000000000000000000000000000"}}]
+
+[[packages]]
+name = "dev-tool"
+version = "4.0"
+marker = "'dev' in dependency_groups"
+index = "https://pypi.org/simple/"
+dependencies = [{name="leaf"}, {directory={path="src/helper"}}]
+wheels = [{url="https://example.invalid/dev_tool-4.0-py3-none-any.whl",hashes={sha256="0000000000000000000000000000000000000000000000000000000000000000"}}]
+
+[[packages]]
+name = "workspace-helper"
+marker = "'dev' in dependency_groups"
+directory = {path="src/helper", editable=true}

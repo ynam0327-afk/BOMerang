@@ -1,0 +1,29 @@
+{
+  "created_by": "pip",
+  "pip_version": "26.2.1",
+  "network": "loopback only (127.0.0.1), --no-index; no external services",
+  "installed_packages": false,
+  "build_hooks_executed": false,
+  "command": [
+    "python",
+    "-B",
+    "-m",
+    "pip",
+    "--isolated",
+    "--disable-pip-version-check",
+    "--no-cache-dir",
+    "lock",
+    "--no-index",
+    "--find-links",
+    "http://127.0.0.1:51621/",
+    "--only-binary=:all:",
+    "--output",
+    "pylock.toml",
+    "pylock-fixture-app==1.0"
+  ],
+  "lock_sha256": "7ac31b019962853fd404e310c4d223d5fb626382faf9a3b95030b0dba292c5f5",
+  "wheel_sha256": {
+    "pylock_fixture_app-1.0-py3-none-any.whl": "ef2c599e8645a245a14beb67854a5249977de4f2e28a97a08c96b5a0c7c1f45d",
+    "pylock_fixture_leaf-2.0-py3-none-any.whl": "c6ed1c063455239a330ac49cda86ade166cd8e7b15a02797d3f19012dfd86d3e"
+  }
+}

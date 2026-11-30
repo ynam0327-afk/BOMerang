@@ -31,7 +31,7 @@ def make_purl(name: str, version: str | None = None) -> str:
 
 class PythonParser:
 
-    def __init__(self, pypi_client=None, *, environment=None, extras=(), groups=()):
+    def __init__(self, pypi_client=None, *, environment=None, extras=(), groups=None):
         self.pypi_client = pypi_client or PyPIClient()
         self.environment = environment
         self.selected_extras = extras
@@ -58,7 +58,8 @@ class PythonParser:
             return False  # Static extraction records the marker error.
     
     def supports(self, file_name: str) -> bool:
-        return Path(file_name).name in {
+        from lock_parser import is_lock_file
+        return is_lock_file(file_name) or Path(file_name).name in {
         "requirements.txt",
         "pyproject.toml", "uv.lock", "poetry.lock", "Pipfile.lock", "pylock.toml"
     }# 2차 : requirements.txt + toml 지원
@@ -123,16 +124,17 @@ class PythonParser:
                         self._declared_version_sources.setdefault(name, {}).setdefault(version, set()).add(str(file_path))
 
     def parse(self, file_path: str, *, project_files=None) -> list[DependencyNode]:
-        from lock_parser import LOCK_NAMES, parse_lock_project
+        from lock_parser import LOCK_NAMES, is_lock_file, parse_lock_project
         source = Path(file_path).resolve()
-        locks = [source] if source.name in LOCK_NAMES else [source.parent / name for name in LOCK_NAMES
-                                                          if (source.parent / name).is_file()]
+        locks = [source] if is_lock_file(source.name) else sorted({
+            *(source.parent / name for name in LOCK_NAMES if (source.parent / name).is_file()),
+            *(p for p in source.parent.glob('pylock.*.toml') if p.is_file() and is_lock_file(p.name))})
         self.lock_metadata = None
         if locks:
             declarations = [p for p in (source.parent / 'pyproject.toml', source.parent / 'requirements.txt',
                                         source.parent / 'Pipfile') if p.is_file()]
             declarations.extend(Path(p).resolve() for p in (project_files or [])
-                                if Path(p).name not in LOCK_NAMES)
+                                if not is_lock_file(Path(p).name))
             result = parse_lock_project(locks[0], declarations, environment=self.environment,
                                         extras=self.selected_extras, groups=self.selected_groups)
             if len(locks) > 1:

@@ -3,3 +3,6 @@ accuracy-tests/sources/flask/* -text
 accuracy-tests/gold/*.json -text whitespace=cr-at-eol
 accuracy-tests/repository_cases.json -text whitespace=cr-at-eol
 security-fixtures/step5/schema/*.schema.json -text
+# Preserve the actual pip writer bytes pinned by pylock fixture provenance
+ci/fixtures/pylock-generated/pylock.toml -text whitespace=cr-at-eol
+ci/fixtures/pylock-generated/wheels/*.whl -text

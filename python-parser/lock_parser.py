@@ -25,6 +25,14 @@ from toml_parser import make_declaration, parse_pyproject_document, _parse_poetr
 LOCK_NAMES = ("uv.lock", "poetry.lock", "Pipfile.lock", "pylock.toml")
 
 
+def is_pylock(file_name):
+    return re.fullmatch(r'pylock(?:\.[^.]+)?\.toml', Path(file_name).name) is not None
+
+
+def is_lock_file(file_name):
+    return Path(file_name).name in LOCK_NAMES or is_pylock(file_name)
+
+
 @dataclass
 class LockedNode(DependencyNode):
     version_status: str = "confirmed"
@@ -100,11 +108,13 @@ def _identity(name, version, source):
     return purl
 
 
-def parse_lock_project(lock_path, declaration_files=(), *, environment=None, extras=(), groups=()):
+def parse_lock_project(lock_path, declaration_files=(), *, environment=None, extras=(), groups=None):
     path = Path(lock_path).resolve()
     env = default_environment() if environment is None else dict(environment)
     extras = set(map(canonicalize_name, extras))
-    groups = set(map(canonicalize_name, groups))
+    requested_groups = groups
+    groups = set(map(canonicalize_name, groups or ()))
+    pylock = is_pylock(path.name)
     declarations, errors, constraints, conflicts = [], [], {}, []
     declared_python_specs = []
     inventory, records, roots = {}, {}, []
@@ -186,7 +196,32 @@ def parse_lock_project(lock_path, declaration_files=(), *, environment=None, ext
         data = json.loads(path.read_text(encoding="utf-8-sig")) if path.name == "Pipfile.lock" else tomllib.loads(path.read_text(encoding="utf-8-sig"))
         if not isinstance(data, dict):
             raise ValueError("Lock document must be an object")
-        if path.name == "uv.lock":
+        if pylock:
+            from pylock_parser import prepare_pylock
+            data, pylock_metadata, diagnostics = prepare_pylock(
+                data, environment=env, extras=extras, groups=None if requested_groups is None else groups)
+            document.update(pylock_metadata)
+            # A pylock's synthetic default group may be deliberately omitted
+            # by an explicit group selection. Do not force default runtime
+            # declarations back into that selected environment.
+            selected_groups = set(document['selected_dependency_groups'])
+            defaults_selected = not document['default_groups'] or bool(selected_groups & set(document['default_groups']))
+            for declaration in declarations:
+                scope = declaration.get('scope') or 'runtime'
+                group = canonicalize_name(declaration.get('dependency_group') or scope)
+                if declaration.get('optional') and declaration.get('declaration_kind') != 'poetry':
+                    enabled = group in extras
+                elif scope == 'runtime':
+                    enabled = defaults_selected
+                else:
+                    enabled = group in selected_groups
+                declaration['active_in_graph'] = enabled and declaration['marker_active'] is True
+            for diagnostic in diagnostics:
+                category, message = diagnostic['category'], diagnostic['message']
+                error(category, message, **{k: v for k, v in diagnostic.items() if k not in ('category', 'message')})
+            packages = data['package']
+            global_python = data.get('requires-python')
+        elif path.name == "uv.lock":
             if data.get("version") != 1 or data.get("revision", 0) not in range(0, 4):
                 raise ValueError("Unsupported uv lock version/revision")
             packages = data["package"]
@@ -231,7 +266,8 @@ def parse_lock_project(lock_path, declaration_files=(), *, environment=None, ext
             raise ValueError('manifest.members must contain names')
         if any(not isinstance(v,list) or any(not isinstance(s,str) for s in v) for v in data.get('extras',{}).values()):
             raise ValueError('extras must map names to requirement arrays')
-        document["lock_version"] = data.get("version", data.get("metadata", {}).get("lock-version", 6))
+        if not pylock:
+            document["lock_version"] = data.get("version", data.get("metadata", {}).get("lock-version", 6))
         document["requires_python"] = global_python
         global_active = python_active(global_python, env)
         python_states = [global_active, *(python_active(spec, env) for spec in declared_python_specs)]
@@ -262,6 +298,9 @@ def parse_lock_project(lock_path, declaration_files=(), *, environment=None, ext
                 project = any(k in source for k in ("editable", "virtual"))
                 purl = _identity(name, version, source)
                 if purl in inventory and path.name != 'Pipfile.lock':
+                    if pylock and records[purl]['_pylock_raw'] == item['_pylock_raw']:
+                        inventory[purl].version_evidence.setdefault('records', [records[purl]['_pylock_record']]).append(item['_pylock_record'])
+                        continue
                     if all(records[purl].get(k) == v for k, v in item.items()) and len(records[purl]) == len(item) + 1:
                         continue
                     # Keep environment records separate when package identity
@@ -279,7 +318,8 @@ def parse_lock_project(lock_path, declaration_files=(), *, environment=None, ext
                     package_groups = item.get('groups', [item.get('category','main')])
                     values = [marker.get(g, '*') for g in package_groups if canonicalize_name(g) in selected_groups]
                     marker = None if '*' in values else " or ".join("(" + v + ")" for v in values) or "python_version < '0'"
-                states = [global_active, python_active(item.get("python-versions"), env), marker_active(marker, env, extras)]
+                states = ([global_active, item['_pylock_state']] if pylock else
+                          [global_active, python_active(item.get("python-versions"), env), marker_active(marker, env, extras)])
                 if marks:
                     values = [marker_active(m, env, extras) for m in marks]
                     states.append(True if True in values else None if None in values else False)
@@ -296,7 +336,7 @@ def parse_lock_project(lock_path, declaration_files=(), *, environment=None, ext
                 raw_dependencies = item.get('dependencies', [] if path.name == 'uv.lock' else {})
                 if not isinstance(raw_dependencies, (dict,list)):
                     raise ValueError('dependencies must be a table or array')
-                if isinstance(raw_dependencies,list) and any(not isinstance(e,dict) or not isinstance(e.get('name'),str) for e in raw_dependencies):
+                if not pylock and isinstance(raw_dependencies,list) and any(not isinstance(e,dict) or not isinstance(e.get('name'),str) for e in raw_dependencies):
                     raise ValueError('dependency array entries must have a name')
                 if path.name == "Pipfile.lock":
                     if not isinstance(item.get('extras',[]),list) or any(not isinstance(e,str) for e in item.get('extras',[])):
@@ -325,6 +365,14 @@ def parse_lock_project(lock_path, declaration_files=(), *, environment=None, ext
                                   activation_status="unknown" if applicable is None else "inactive")
                 if path.name == 'Pipfile.lock':
                     node.extras = sorted({canonicalize_name(e) for e in item.get('extras',[])})
+                if pylock:
+                    node.lock_record = item['_pylock_raw']
+                    node.markers = [node.lock_record['marker']] if 'marker' in node.lock_record else []
+                    node.version_evidence.update(format='pylock', record=item['_pylock_record'])
+                    node.requirement_contexts.append({'kind':'pylock_selection',
+                        'extras':document['selected_extras'], 'dependency_groups':document['selected_dependency_groups'],
+                        'default_groups':document['default_groups'], 'marker':node.lock_record.get('marker'),
+                        'environment_applicable':applicable})
                 inventory[purl] = node
                 records[purl] = dict(item, _applicable=applicable)
                 if path.name == 'Pipfile.lock':
@@ -390,7 +438,20 @@ def parse_lock_project(lock_path, declaration_files=(), *, environment=None, ext
     projects = [n for n in inventory.values() if n.is_project]
     # Local project records carry dependency roots and workspace edges. They
     # belong to metadata, not the third-party component inventory.
-    if projects:
+    if pylock:
+        # PEP 751 packages are selected independently of the optional audit graph.
+        # Missing edges must not drop selected packages or fabricate closure.
+        roots = [n.purl for n in inventory.values() if records[n.purl]['_applicable'] is True]
+        for purl in roots:
+            node = inventory[purl]
+            for requirement in constraints.get(node.name, []):
+                state = marker_active(str(requirement.marker) if requirement.marker else None, env, extras)
+                if state is None:
+                    conflict(node.name,str(requirement.specifier),None,'unknown_constraint_marker',[node])
+                elif state and requirement.specifier and (node.resolved_version is None or not
+                        requirement.specifier.contains(node.resolved_version,prereleases=True)):
+                    conflict(node.name,str(requirement.specifier),None,'incompatible_constraint',[node])
+    elif projects:
         members = set(data.get('manifest', {}).get('members', []))
         roots.extend(n.purl for n in projects if records[n.purl]["_applicable"] is True and
                      (n.lock_source.get('editable', n.lock_source.get('virtual')) == '.' or n.name in members))
@@ -414,6 +475,8 @@ def parse_lock_project(lock_path, declaration_files=(), *, environment=None, ext
     def root_scopes(node):
         if node.declarations:
             return sorted({d.get('scope') or 'runtime' for d in node.declarations})
+        if pylock:
+            return ['runtime']  # Flat selected inventory, with no invented project-root depth.
         if path.name == 'poetry.lock' and node.optional:
             selected_scopes = ['optional:' + extra for extra in extras
                                if any(canonicalize_name(Requirement(raw).name) == node.name
@@ -460,6 +523,20 @@ def parse_lock_project(lock_path, declaration_files=(), *, environment=None, ext
                 edges.extend(dict(e, _scope=group) if isinstance(e, dict) else e for e in values)
         for edge in edges:
             try:
+                if pylock:
+                    from pylock_parser import reference_matches
+                    matches = [n for n in inventory.values() if reference_matches(edge, records[n.purl]['_pylock_raw'])]
+                    selected = [n for n in matches if n.active_in_graph or records[n.purl]['_applicable'] is True]
+                    unknown = [n for n in matches if records[n.purl]['_applicable'] is None]
+                    state = 'unknown' if unknown else 'active' if len(selected) == 1 else 'inactive'
+                    node.edge_evidence.append({'reference': edge, 'activation_status': state,
+                                               'candidate_purls': [n.purl for n in matches]})
+                    if not matches or len(selected) > 1:
+                        conflict(str(edge.get('name',node.name)),edge.get('version'),purl,
+                                 'ambiguous_pylock_reference' if matches else 'missing_pylock_reference',matches)
+                    elif len(selected) == 1 and not unknown and selected[0].purl not in node.dependencies:
+                        node.dependencies.append(selected[0].purl)
+                    continue
                 if not isinstance(edge, dict) or "name" not in edge:
                     raise ValueError("Dependency must contain a name")
                 active = marker_active(edge.get("marker", edge.get("markers")), env, node.extras)
@@ -498,6 +575,8 @@ def parse_lock_project(lock_path, declaration_files=(), *, environment=None, ext
         if len(selected) > 1:
             distinct = len({(n.resolved_version,json.dumps(n.lock_source,sort_keys=True)) for n in selected}) > 1
             conflict(name,None,None,'incompatible_active_lock_identities' if distinct else 'overlapping_lock_records',selected)
+        elif pylock and any(n.name == name and records[n.purl]['_applicable'] is None for n in inventory.values()):
+            conflict(name,None,None,'unknown_alternative_pylock_record',selected)
     # A conflict prevents declaration precedence. Keep exact lock evidence in
     # inventory but do not assert an environment graph from an inconsistent lock.
     if document["validation_status"] != "invalid":
