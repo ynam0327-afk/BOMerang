@@ -65,7 +65,7 @@ def _component(node: dict[str, Any]) -> dict[str, Any]:
     source_scope = (node.get("scope") or "").lower()
     if "runtime" in node.get("scopes", []):
         source_scope = "runtime"
-    if source_scope in {"test", "dev", "development", "provided", "optional"}:
+    if source_scope in {"test", "dev", "development", "provided", "optional"} or source_scope.startswith('optional:'):
         component["scope"] = "optional"
     elif source_scope in {"excluded"}:
         component["scope"] = "excluded"
@@ -81,7 +81,8 @@ def _component(node: dict[str, Any]) -> dict[str, Any]:
                 "version_status", "selection_policy", "version_evidence",
                 "declarations", "requirement_contexts", "source_files", "declared_versions",
                 "extras", "markers", "metadata_errors",
-                "graph_resolution_status", "dependency_conflicts"):
+                "graph_resolution_status", "dependency_conflicts", "lock_source",
+                "lock_validation_status", "active_in_graph", "activation_status", "edge_evidence", "dependency_kind"):
         prop = _property(key, node.get(key))
         if prop is not None and (node.get(key) != "" or isinstance(node.get(key), (list, dict))):
             properties.append(prop)

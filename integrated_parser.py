@@ -15,21 +15,66 @@ if Path(_python_parser.__file__).resolve() != ROOT/'python-parser'/'python_parse
 from python_security_adapter import parse_python_file,merge_packages,merge_declarations
 
 
-def analyze(project_dir:Path,java_classes:Path,pypi_client=None,resolve_maven=False,exclude_dirs=None)->dict:
+def analyze(project_dir:Path,java_classes:Path,pypi_client=None,resolve_maven=False,exclude_dirs=None,*,python_environment=None,python_extras=(),python_groups=())->dict:
     project_dir=Path(project_dir).resolve();java_classes=Path(java_classes).resolve()
     if not project_dir.is_dir():raise ValueError(f'Not a directory: {project_dir}')
     excluded={'.git','target','.venv','venv','__pycache__','.pytest_cache','out',*(exclude_dirs or [])}
     rows=[];files=[];logs=[]
     declarations=[];declaration_packages=[];declaration_errors=[];conflicts=[]
+    lock_packages=[];lock_documents=[];consumed=set()
     selected_files = [path for path in sorted(project_dir.rglob('*'))
                       if path.is_file() and not any(p in excluded for p in path.relative_to(project_dir).parts)]
     python_files = [path for path in selected_files if path.name in {'requirements.txt', 'pyproject.toml'}]
+    from lock_parser import LOCK_NAMES
+    # Consume each locked project once; neighbouring nested projects remain independent.
+    for directory in sorted({p.parent for p in selected_files if p.name in LOCK_NAMES}):
+        inputs = [p for p in selected_files if p.parent == directory and
+                  p.name in {*LOCK_NAMES, 'pyproject.toml', 'requirements.txt', 'Pipfile'}]
+        locks = [p for p in inputs if p.name in LOCK_NAMES]
+        # uv explicitly lists editable/virtual workspace members. Associate
+        # only files already discovered inside the input directory.
+        uv_file = directory / 'uv.lock'
+        if uv_file in locks:
+            import tomllib
+            try:
+                uv_data = tomllib.loads(uv_file.read_text(encoding='utf-8-sig'))
+                for record in uv_data.get('package', []):
+                    source_info = record.get('source', {})
+                    local = source_info.get('editable', source_info.get('virtual'))
+                    if isinstance(local, str):
+                        member = (directory / local / 'pyproject.toml').resolve()
+                        if member in selected_files and member not in inputs and not any(
+                                (member.parent / name).is_file() for name in LOCK_NAMES):
+                            inputs.append(member)
+            except (ValueError, TypeError, AttributeError):
+                pass  # The lock parser records the format diagnostic.
+        entry = directory / 'pyproject.toml' if (directory / 'pyproject.toml') in inputs else locks[0]
+        metadata={}
+        locked_rows = parse_python_file(entry,pypi_client,metadata=metadata,project_files=inputs,
+                    environment=python_environment,extras=python_extras,groups=python_groups)
+        if len(locks) > 1:
+            metadata['declaration_errors'].append({'source_file':str(directory),'category':'multiple_lock_files',
+                'message':'Multiple lock formats require explicit selection', 'lock_files':[str(p) for p in locks]})
+            for document in metadata.get('lock_documents',[]):
+                document.update(validation_status='conflict',active_package_count=0)
+            for node in metadata.get('lock_packages',[]):
+                node.update(active_in_graph=False,activation_status='unknown',lock_validation_status='conflict')
+        else:
+            rows.extend(locked_rows)
+        for key, dest in [('declarations',declarations),('declaration_packages',declaration_packages),
+                          ('declaration_errors',declaration_errors),('dependency_conflicts',conflicts),
+                          ('lock_packages',lock_packages),('lock_documents',lock_documents)]:
+            dest.extend(metadata.get(key,[]))
+        consumed.update(inputs)
+        files.extend(str(p.relative_to(project_dir)) for p in inputs)
     for path in selected_files:
+        if path in consumed:
+            continue
         source=str(path.relative_to(project_dir))
         if path.name in {'requirements.txt','pyproject.toml'}:
             files.append(source)
             metadata={}
-            rows.extend(parse_python_file(path,pypi_client,metadata=metadata,project_files=python_files))
+            rows.extend(parse_python_file(path,pypi_client,metadata=metadata,project_files=[p for p in python_files if p not in consumed]))
             declarations.extend(metadata['declarations'])
             declaration_packages.extend(metadata['declaration_packages'])
             declaration_errors.extend(metadata['declaration_errors'])
@@ -53,8 +98,15 @@ def analyze(project_dir:Path,java_classes:Path,pypi_client=None,resolve_maven=Fa
     for row in rows + declaration_packages:
         if str(row.get('ecosystem', '')).lower() != 'pypi':
             continue
-        relevant = [c for c in conflicts if canonicalize_name(row['name']) == c['required_package']
-                    or row['purl'] == c['requiring_purl']]
+        def same_lock_project(conflict):
+            if not conflict.get('lock_project'):
+                return (row.get('version_evidence') or {}).get('kind') != 'lock_file'
+            evidence = row.get('version_evidence') or {}
+            if evidence.get('kind') == 'lock_file':
+                return evidence.get('source_file') == conflict['source_file']
+            return any(Path(f).parent == Path(conflict['lock_project']) for f in row.get('source_files',[]) if f)
+        relevant = [c for c in conflicts if same_lock_project(c) and
+                    (canonicalize_name(row['name']) == c['required_package'] or row['purl'] == c['requiring_purl'])]
         if relevant:
             row['dependency_conflicts'] = list({json.dumps(c, sort_keys=True): c
                 for c in row.get('dependency_conflicts', []) + relevant}.values())
@@ -65,7 +117,8 @@ def analyze(project_dir:Path,java_classes:Path,pypi_client=None,resolve_maven=Fa
             'declarations':merge_declarations(declarations),
             'declaration_packages':merge_packages(declaration_packages),
             'declaration_errors':list({json.dumps(e,sort_keys=True):e for e in declaration_errors}.values()),
-            'python_marker_environment':default_environment(),
+            'lock_packages':lock_packages,'lock_documents':lock_documents,
+            'python_marker_environment':default_environment() if python_environment is None else python_environment,
             'analysis_notes':['Current-environment Python markers; not a whole-project version solver.',
                               'Java BOM/scope/exclusion behavior follows existing exporter.',
                               'Direct Python pins are shared across files selected for this analysis; independent environments require separate analyses.']}
@@ -77,13 +130,18 @@ def main():
     p.add_argument('--java-classes',type=Path,default=ROOT/'target'/'classes')
     p.add_argument('--resolve-maven',action='store_true',help='Fetch Maven POMs using the existing Java resolver')
     p.add_argument('--exclude-dir',action='append',default=[],help='Exclude a directory name at any depth')
+    p.add_argument('--python-marker-environment', type=Path, help='JSON target marker environment for lock analysis')
+    p.add_argument('--python-extra', action='append', default=[])
+    p.add_argument('--python-group', action='append', default=[])
     p.add_argument('--security-output',type=Path,help='Write graph, OSV, normalization, matching and priority results here')
     p.add_argument('--nvd',action='store_true',help='Enrich OSV CVE IDs with NVD metadata; requires --security-output')
     p.add_argument('--cyclonedx',action='store_true',help='Generate CycloneDX SBOM; requires --security-output')
     args=p.parse_args()
     if args.nvd and args.security_output is None:p.error('--nvd requires --security-output')
     if args.cyclonedx and args.security_output is None:p.error('--cyclonedx requires --security-output')
-    graph=analyze(args.project_dir,args.java_classes,resolve_maven=args.resolve_maven,exclude_dirs=args.exclude_dir)
+    environment = json.loads(args.python_marker_environment.read_text(encoding='utf-8')) if args.python_marker_environment else None
+    graph=analyze(args.project_dir,args.java_classes,resolve_maven=args.resolve_maven,exclude_dirs=args.exclude_dir,
+                  python_environment=environment,python_extras=args.python_extra,python_groups=args.python_group)
     if args.security_output is not None:
         from integrated_security import pipeline
         from week7_scan import Client

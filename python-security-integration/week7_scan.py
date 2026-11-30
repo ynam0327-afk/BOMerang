@@ -84,6 +84,12 @@ def scan(packages,client,enrich=False):
         if info['version_status']=='unresolved':
             row['security_assessment_reason']='package_version_unresolved'
             continue
+        if p.get('active_in_graph') is False:
+            row.update(reason='inactive_lock_record',security_assessment_reason='inactive_lock_record')
+            continue
+        if p.get('lock_source') and p['lock_source'] != {'registry':'https://pypi.org/simple'}:
+            row.update(reason='non_public_registry_lock_source',security_assessment_reason='non_public_registry_lock_source')
+            continue
         eco={'maven':'Maven','pypi':'PyPI','python':'PyPI'}.get(str(p.get('ecosystem','')).lower()); name=p.get('name')
         if eco=='Maven':name=p['group']+':'+name if p.get('group') and name else None
         if not eco or not name:

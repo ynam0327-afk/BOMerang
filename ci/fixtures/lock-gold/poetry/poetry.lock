@@ -1,0 +1,44 @@
+[metadata]
+lock-version = "2.1"
+python-versions = ">=3.10"
+[[package]]
+name = "alpha"
+version = "1.0"
+groups = ["main"]
+optional = false
+python-versions = ">=3.10"
+[package.dependencies]
+common = ">=1.0"
+linux-leaf = {version = "2.0", markers = "sys_platform == 'linux'"}
+win-leaf = {version = "3.0", markers = "sys_platform == 'win32'"}
+[[package]]
+name = "common"
+version = "1.0"
+groups = ["main", "dev"]
+optional = false
+python-versions = "*"
+[[package]]
+name = "linux-leaf"
+version = "2.0"
+groups = ["main"]
+optional = false
+markers = {main = "sys_platform == 'linux'"}
+[[package]]
+name = "win-leaf"
+version = "3.0"
+groups = ["main"]
+optional = false
+markers = {main = "sys_platform == 'win32'"}
+[[package]]
+name = "tool"
+version = "4.0"
+groups = ["dev"]
+optional = false
+python-versions = "^3.10"
+[package.dependencies]
+common = ">=1.0"
+[[package]]
+name = "unused"
+version = "9.0"
+groups = ["feature"]
+optional = true

@@ -31,8 +31,12 @@ def make_purl(name: str, version: str | None = None) -> str:
 
 class PythonParser:
 
-    def __init__(self, pypi_client=None):
+    def __init__(self, pypi_client=None, *, environment=None, extras=(), groups=()):
         self.pypi_client = pypi_client or PyPIClient()
+        self.environment = environment
+        self.selected_extras = extras
+        self.selected_groups = groups
+        self.lock_metadata = None
         self._available_versions_cache = {}
         self._declared_exact_versions = {}
         self._declared_version_sources = {}
@@ -56,7 +60,7 @@ class PythonParser:
     def supports(self, file_name: str) -> bool:
         return Path(file_name).name in {
         "requirements.txt",
-        "pyproject.toml"
+        "pyproject.toml", "uv.lock", "poetry.lock", "Pipfile.lock", "pylock.toml"
     }# 2차 : requirements.txt + toml 지원
 
     def _collect_declared_versions(
@@ -119,6 +123,32 @@ class PythonParser:
                         self._declared_version_sources.setdefault(name, {}).setdefault(version, set()).add(str(file_path))
 
     def parse(self, file_path: str, *, project_files=None) -> list[DependencyNode]:
+        from lock_parser import LOCK_NAMES, parse_lock_project
+        source = Path(file_path).resolve()
+        locks = [source] if source.name in LOCK_NAMES else [source.parent / name for name in LOCK_NAMES
+                                                          if (source.parent / name).is_file()]
+        self.lock_metadata = None
+        if locks:
+            declarations = [p for p in (source.parent / 'pyproject.toml', source.parent / 'requirements.txt',
+                                        source.parent / 'Pipfile') if p.is_file()]
+            declarations.extend(Path(p).resolve() for p in (project_files or [])
+                                if Path(p).name not in LOCK_NAMES)
+            result = parse_lock_project(locks[0], declarations, environment=self.environment,
+                                        extras=self.selected_extras, groups=self.selected_groups)
+            if len(locks) > 1:
+                result['declaration_errors'].append({'source_file': str(source.parent),
+                    'category': 'multiple_lock_files', 'message': 'Multiple lock formats require an explicit lock-file selection'})
+                result['lock_documents'][0]['validation_status'] = 'conflict'
+                result['lock_documents'][0]['active_package_count'] = 0
+                for node in result['lock_packages']:
+                    node.active_in_graph = False
+                    node.activation_status = 'unknown'
+                    node.lock_validation_status = 'conflict'
+                result['nodes'] = []
+            self.lock_metadata = result
+            for key in ('declarations', 'declaration_packages', 'declaration_errors', 'dependency_conflicts'):
+                setattr(self, key, result[key])
+            return result['nodes']
         # Version lists belong to this analysis, including referenced files.
         self._available_versions_cache = {}
         self._declared_exact_versions = {}

@@ -55,6 +55,10 @@ def scan(packages,client,enrich=False):
     for p in packages:
         info=version_info(p); row={'package':p,**info,'queried_at':now(),'lookup_status':'skipped','vulnerabilities':[]};rows.append(row)
         if info['version_status']=='unresolved':continue
+        if p.get('active_in_graph') is False:
+            row['reason']='inactive_lock_record';continue
+        if p.get('lock_source') and p['lock_source'] != {'registry':'https://pypi.org/simple'}:
+            row['reason']='non_public_registry_lock_source';continue
         eco={'maven':'Maven','pypi':'PyPI','python':'PyPI'}.get(str(p.get('ecosystem','')).lower()); name=p.get('name')
         if eco=='Maven':name=p['group']+':'+name if p.get('group') and name else None
         if not eco or not name:row['reason']='unsupported_ecosystem_or_missing_coordinates';continue
