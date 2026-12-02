@@ -1,0 +1,526 @@
+{
+  "archive_creation_performed": false,
+  "original_raw_files_in_original_65": false,
+  "volumes": [
+    {
+      "logical_archive_name": "bomerang-benchmark-J01-cve-core-20261202.zip",
+      "repository_id": "J01",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 57,
+      "uncompressed_source_bytes": 2377589
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-J01-diagnostics-20261202.zip",
+      "repository_id": "J01",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 36,
+      "uncompressed_source_bytes": 465976
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-J01-http-evidence-20261202.zip",
+      "repository_id": "J01",
+      "kind": "http-evidence",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 6,
+      "uncompressed_source_bytes": 12
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-J02-cve-core-20261202.zip",
+      "repository_id": "J02",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 57,
+      "uncompressed_source_bytes": 720692
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-J02-diagnostics-20261202.zip",
+      "repository_id": "J02",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 36,
+      "uncompressed_source_bytes": 145577
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-J02-http-evidence-20261202.zip",
+      "repository_id": "J02",
+      "kind": "http-evidence",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 6,
+      "uncompressed_source_bytes": 12
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-J03-cve-core-20261202.zip",
+      "repository_id": "J03",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 51,
+      "uncompressed_source_bytes": 1702410
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-J03-diagnostics-20261202.zip",
+      "repository_id": "J03",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 36,
+      "uncompressed_source_bytes": 301811
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-J04-cve-core-20261202.zip",
+      "repository_id": "J04",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 51,
+      "uncompressed_source_bytes": 11140435
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-J04-diagnostics-20261202.zip",
+      "repository_id": "J04",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 36,
+      "uncompressed_source_bytes": 785871
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-J05-cve-core-20261202.zip",
+      "repository_id": "J05",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 27,
+      "uncompressed_source_bytes": 1329538
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-J05-diagnostics-20261202.zip",
+      "repository_id": "J05",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 27,
+      "uncompressed_source_bytes": 106945
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M01-cve-core-20261202.zip",
+      "repository_id": "M01",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 27,
+      "uncompressed_source_bytes": 10606034
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M01-diagnostics-20261202.zip",
+      "repository_id": "M01",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 27,
+      "uncompressed_source_bytes": 1534439
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M02-cve-core-20261202.zip",
+      "repository_id": "M02",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 27,
+      "uncompressed_source_bytes": 121812418
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M02-diagnostics-20261202.zip",
+      "repository_id": "M02",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 27,
+      "uncompressed_source_bytes": 9528112
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M03-cve-core-20261202.zip",
+      "repository_id": "M03",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 1190,
+      "uncompressed_source_bytes": 70326440
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M03-diagnostics-20261202.zip",
+      "repository_id": "M03",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 36,
+      "uncompressed_source_bytes": 13686745
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M03-http-evidence-20261202.zip",
+      "repository_id": "M03",
+      "kind": "http-evidence",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 1023,
+      "uncompressed_source_bytes": 21826331
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M04-cve-core-20261202.zip",
+      "repository_id": "M04",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 3182,
+      "uncompressed_source_bytes": 306167118
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M04-diagnostics-20261202.zip",
+      "repository_id": "M04",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 42,
+      "uncompressed_source_bytes": 85914151
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M04-http-evidence-20261202.zip",
+      "repository_id": "M04",
+      "kind": "http-evidence",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 3120,
+      "uncompressed_source_bytes": 53950088
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M05-cve-core-20261202.zip",
+      "repository_id": "M05",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 1032,
+      "uncompressed_source_bytes": 22807453
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M05-diagnostics-20261202.zip",
+      "repository_id": "M05",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 36,
+      "uncompressed_source_bytes": 5449593
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M05-http-evidence-20261202.zip",
+      "repository_id": "M05",
+      "kind": "http-evidence",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 981,
+      "uncompressed_source_bytes": 96874935
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M06-cve-core-20261202.zip",
+      "repository_id": "M06",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 135,
+      "uncompressed_source_bytes": 13323134
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M06-diagnostics-20261202.zip",
+      "repository_id": "M06",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 36,
+      "uncompressed_source_bytes": 1949187
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M06-http-evidence-20261202.zip",
+      "repository_id": "M06",
+      "kind": "http-evidence",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 83,
+      "uncompressed_source_bytes": 852593
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M07-cve-core-20261202.zip",
+      "repository_id": "M07",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 27,
+      "uncompressed_source_bytes": 9354681
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M07-diagnostics-20261202.zip",
+      "repository_id": "M07",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 27,
+      "uncompressed_source_bytes": 2413963
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M08-cve-core-20261202.zip",
+      "repository_id": "M08",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 24,
+      "uncompressed_source_bytes": 111629046
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M08-diagnostics-20261202.zip",
+      "repository_id": "M08",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 27,
+      "uncompressed_source_bytes": 7027685
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M09-cve-core-20261202.zip",
+      "repository_id": "M09",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 24,
+      "uncompressed_source_bytes": 643237478
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M09-diagnostics-20261202.zip",
+      "repository_id": "M09",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 27,
+      "uncompressed_source_bytes": 43263728
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M10-cve-core-20261202.zip",
+      "repository_id": "M10",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 24,
+      "uncompressed_source_bytes": 95286844
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-M10-diagnostics-20261202.zip",
+      "repository_id": "M10",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 27,
+      "uncompressed_source_bytes": 8598525
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-P01-cve-core-20261202.zip",
+      "repository_id": "P01",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 84,
+      "uncompressed_source_bytes": 8282609
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-P01-diagnostics-20261202.zip",
+      "repository_id": "P01",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 36,
+      "uncompressed_source_bytes": 1372320
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-P01-http-evidence-20261202.zip",
+      "repository_id": "P01",
+      "kind": "http-evidence",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 33,
+      "uncompressed_source_bytes": 123090
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-P02-cve-core-20261202.zip",
+      "repository_id": "P02",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 582,
+      "uncompressed_source_bytes": 14104563
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-P02-diagnostics-20261202.zip",
+      "repository_id": "P02",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 36,
+      "uncompressed_source_bytes": 3014911
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-P02-http-evidence-20261202.zip",
+      "repository_id": "P02",
+      "kind": "http-evidence",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 531,
+      "uncompressed_source_bytes": 62649828
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-P03-cve-core-20261202.zip",
+      "repository_id": "P03",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 51,
+      "uncompressed_source_bytes": 315666
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-P03-diagnostics-20261202.zip",
+      "repository_id": "P03",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 36,
+      "uncompressed_source_bytes": 67827
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-P04-cve-core-20261202.zip",
+      "repository_id": "P04",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 177,
+      "uncompressed_source_bytes": 8984589
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-P04-diagnostics-20261202.zip",
+      "repository_id": "P04",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 36,
+      "uncompressed_source_bytes": 1912714
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-P04-http-evidence-20261202.zip",
+      "repository_id": "P04",
+      "kind": "http-evidence",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 126,
+      "uncompressed_source_bytes": 252
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-P05-cve-core-20261202.zip",
+      "repository_id": "P05",
+      "kind": "cve-core",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 51,
+      "uncompressed_source_bytes": 4244179
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-P05-diagnostics-20261202.zip",
+      "repository_id": "P05",
+      "kind": "diagnostics",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 36,
+      "uncompressed_source_bytes": 1344313
+    },
+    {
+      "logical_archive_name": "bomerang-benchmark-derived-identities-20261202.zip",
+      "kind": "derived-identities",
+      "archive_created": false,
+      "archive_sha256": null,
+      "compressed_bytes": null,
+      "source_file_count": 3,
+      "uncompressed_source_bytes": 111446988
+    }
+  ],
+  "context_archive": {
+    "logical_archive_name": "bomerang-benchmark-context-20261202.zip",
+    "archive_created": false,
+    "archive_sha256": null,
+    "compressed_bytes": null,
+    "required_items": [
+      "data/input-identity.json and source-index.json",
+      "sanitized allowlist environment and DB/query timestamps",
+      "partial independent truth 20 files and completeness flags",
+      "bounded-scope evidence and source hashes",
+      "timing exclusions including original M04 rep-02",
+      "source-to-delivery SHA256 manifest and transformation rules"
+    ],
+    "excluded_items": [
+      "AWS backup, credentials, server configuration",
+      "whole external source snapshots and input ZIPs",
+      "venvs/caches/compiled binaries",
+      "unreviewed personal information or host absolute paths"
+    ]
+  },
+  "bytes_are_uncompressed_source_sizes_not_compressed_measurements": true
+}

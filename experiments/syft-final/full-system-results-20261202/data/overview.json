@@ -1,0 +1,41 @@
+{
+  "planned_primary_steps": 120,
+  "primary_steps_analyzed": 120,
+  "additional_M04": 1,
+  "preserved_total_steps": 121,
+  "A_repository_states": {
+    "success": 8,
+    "partial_success": 5,
+    "failure": 7
+  },
+  "A_main_attempt_states": {
+    "success": 26,
+    "partial_success": 12,
+    "failure": 22
+  },
+  "B_main_attempt_states": {
+    "success": 60
+  },
+  "B_repository_process_completed": 20,
+  "B_reference_flag_repositories": 3,
+  "B_reference_flag_cases": 9,
+  "full_independent_truth_repositories": 0,
+  "known_declaration_truth_repositories": 18,
+  "cause_repository_counts": {
+    "api_input_limit": 7,
+    "java_parser": 1,
+    "python_parser": 1,
+    "lock_conflict": 1,
+    "unresolved_version": 8,
+    "external_metadata": 0,
+    "osv_failure": 1,
+    "nvd_timeout": 2,
+    "backend_integration": 1,
+    "other": 3
+  },
+  "new_experiments": 0,
+  "application_or_policy_changes": 0,
+  "main_run": "full-system-01",
+  "M04_replacement_run": "M04-clean-replacement-01",
+  "all_metrics_scope_caveat": "closed lexical declarations only; all full-project accuracy and CVE metrics remain N/A"
+}

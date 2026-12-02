@@ -1,0 +1,159 @@
+[
+  {
+    "role": "Python parser",
+    "public_start": [
+      "CAUSE-ANALYSIS.ko.md",
+      "GROUND-TRUTH-REVIEW.ko.md",
+      "data/bounded-scope-metrics.json",
+      "data/package-differences/P01.json",
+      "data/package-differences/P02.json",
+      "data/package-differences/P03.json",
+      "data/package-differences/P04.json",
+      "data/package-differences/P05.json"
+    ],
+    "repository_focus": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "M03",
+      "M04",
+      "M05",
+      "M06"
+    ],
+    "restricted_inputs": [
+      "original graph and normalized package observations",
+      "declaration/lock observations and metadata errors",
+      "query failure metadata and multi-module conflicts"
+    ],
+    "checks": [
+      "Requests static install_requires four-name discovery",
+      "Pipenv multiple-lock selection policy and 85 lock observations",
+      "markers/extras/groups and confirmed/inferred/unresolved separation",
+      "independent declaration vs environment closure truth"
+    ]
+  },
+  {
+    "role": "Java parser",
+    "public_start": [
+      "CAUSE-ANALYSIS.ko.md",
+      "GROUND-TRUTH-REVIEW.ko.md",
+      "SYFT-REFERENCE-REVIEW.ko.md"
+    ],
+    "repository_focus": [
+      "J01",
+      "J02",
+      "J03",
+      "J04",
+      "J05",
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10"
+    ],
+    "restricted_inputs": [
+      "graph/version evidence",
+      "fixed dependency manifest snippets and hashes",
+      "Java subprocess options/exit logs"
+    ],
+    "checks": [
+      "Retrofit libs.* alias coverage without claiming binary root cause proven",
+      "resolve_maven=false unresolved versions/parent/BOM/profiles",
+      "API-blocked seven inputs are not parser omission samples",
+      "independent direct/transitive/version truth"
+    ]
+  },
+  {
+    "role": "Vulnerability analysis",
+    "public_start": [
+      "VULNERABILITY-HANDOFF.ko.md",
+      "data/source-index.json",
+      "data/vulnerability-quantities.json",
+      "data/independent-truth-current.json",
+      "SAFE-DATA-DELIVERY.ko.md"
+    ],
+    "repository_focus": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "J01",
+      "J02",
+      "J03",
+      "J04",
+      "J05",
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10"
+    ],
+    "restricted_inputs": [
+      "BOMerang and Syft original SBOM paths / reviewed delivery copies",
+      "BOMerang scan/normalized/matched/priority and HTTP evidence",
+      "Grype full raw results/ignored matches and DB metadata",
+      "packages/lookup/vulnerability JSONL with versions/PURLs/states"
+    ],
+    "checks": [
+      "independent affected/unaffected truth and exact versions",
+      "CVE/GHSA/PYSEC alias and dedup agreement",
+      "lookup failed/skipped/unknown are not safe negatives",
+      "source SHA vs redacted delivery SHA and unchanged scientific identities"
+    ]
+  },
+  {
+    "role": "Backend and frontend",
+    "public_start": [
+      "CAUSE-ANALYSIS.ko.md",
+      "TIMING-ANALYSIS.ko.md",
+      "data/execution-cases-121.json",
+      "data/http-time-breakdown.json"
+    ],
+    "repository_focus": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "J01",
+      "J02",
+      "J03",
+      "J04",
+      "J05",
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10"
+    ],
+    "restricted_inputs": [
+      "redacted request/response/status and failure logs",
+      "download file hashes and display count consistency",
+      "pipeline inspection/version hash evidence"
+    ],
+    "checks": [
+      "HTTP200 vs empty/partial analysis states",
+      "upload and 600-second time budgets are service conditions",
+      "raw/download/dashboard consistency",
+      "local TestClient evidence is distinct from production AWS/browser UX"
+    ]
+  }
+]

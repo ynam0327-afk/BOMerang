@@ -1,0 +1,3545 @@
+[
+  {
+    "id": "P01",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 29.445534299999053,
+      "min": 29.345055000001594,
+      "max": 30.70720910000091,
+      "population_stddev": 0.6198013286379801,
+      "sample_stddev": 0.759098498531059
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 30.03874790000009,
+      "min": 29.916507700001603,
+      "max": 31.277332699999533,
+      "population_stddev": 0.6147158018959024,
+      "sample_stddev": 0.7528700257353745
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "dashboard": {
+        "n": 3,
+        "median": 0.0006420999998226762,
+        "min": 0.0003581000000849599,
+        "max": 0.0007884999995440012,
+        "population_stddev": 0.00017867820836594284,
+        "sample_stddev": 0.0002188352193256262
+      },
+      "dependency": {
+        "n": 3,
+        "median": 0.2245586999997613,
+        "min": 0.22199779999937164,
+        "max": 0.5364341999993485,
+        "population_stddev": 0.14762683260834467,
+        "sample_stddev": 0.18080520611685474
+      },
+      "input_unpack": {
+        "n": 3,
+        "median": 0.03571120000015071,
+        "min": 0.03262220000033267,
+        "max": 0.04235750000043481,
+        "population_stddev": 0.004061900086093276,
+        "sample_stddev": 0.004974791298547794
+      },
+      "risk_and_priority": {
+        "n": 3,
+        "median": 0.0036063999996258644,
+        "min": 0.0034224000009999145,
+        "max": 0.006265899999561952,
+        "population_stddev": 0.001299242877430147,
+        "sample_stddev": 0.0015912410508246236
+      },
+      "sbom": {
+        "n": 3,
+        "median": 0.0017334000003756955,
+        "min": 0.0016434999997727573,
+        "max": 0.001805199999580509,
+        "population_stddev": 6.615145915250214e-05,
+        "sample_stddev": 8.101866033209718e-05
+      },
+      "security_pipeline": {
+        "n": 3,
+        "median": 28.749816100000317,
+        "min": 28.48397130000012,
+        "max": 30.080051599999933,
+        "population_stddev": 0.6982257090649974,
+        "sample_stddev": 0.8551483562511113
+      },
+      "version_matching": {
+        "n": 3,
+        "median": 0.0035669000008056173,
+        "min": 0.0034142000004067086,
+        "max": 0.005761799999163486,
+        "population_stddev": 0.0010724908208400781,
+        "sample_stddev": 0.0013135276324384413
+      },
+      "vulnerability_normalization": {
+        "n": 3,
+        "median": 0.0008226000009017298,
+        "min": 0.0005819999987579649,
+        "max": 0.0010640000000421423,
+        "population_stddev": 0.00019677576687254902,
+        "sample_stddev": 0.00024100011129130137
+      },
+      "vulnerability_queries": {
+        "n": 3,
+        "median": 28.74066529999982,
+        "min": 28.46838939999907,
+        "max": 30.070563799999945,
+        "population_stddev": 0.6999783325251316,
+        "sample_stddev": 0.8572948728453913
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 0.226292100000137,
+      "min": 0.2236412999991444,
+      "max": 0.538239399998929,
+      "population_stddev": 0.14768213208729983,
+      "sample_stddev": 0.1808729338700957
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 3,
+      "median": 0.9792672366307316,
+      "min": 0.966815175094309,
+      "max": 0.9794040358758318,
+      "population_stddev": 0.005902466210707329,
+      "sample_stddev": 0.007229015220125947
+    },
+    "input_preparation_modes": {
+      "original_API_unpack": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/P01/rep-01/bomerang",
+      "runs/full-system-01/P01/rep-02/bomerang",
+      "runs/full-system-01/P01/rep-03/bomerang"
+    ]
+  },
+  {
+    "id": "P01",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 3.54172970000036,
+      "min": 3.517527699999846,
+      "max": 3.6067543999997724,
+      "population_stddev": 0.03767603483341064,
+      "sample_stddev": 0.04614353043659055
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 3.6969976000000315,
+      "min": 3.66907910000009,
+      "max": 3.7705521999996563,
+      "population_stddev": 0.04279993749589611,
+      "sample_stddev": 0.05241900394397933
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 2.580971800000043,
+        "min": 2.5521895000001678,
+        "max": 2.582284099999015,
+        "population_stddev": 0.013887755892874882,
+        "sample_stddev": 0.01700895780493683
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 0.10246639999968465,
+        "min": 0.0954213000004529,
+        "max": 0.11378400000103284,
+        "population_stddev": 0.007563878011098319,
+        "sample_stddev": 0.00926382080192428
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 0.8699168999992253,
+        "min": 0.8582915000006324,
+        "max": 0.9106862999997247,
+        "population_stddev": 0.022466045907529226,
+        "sample_stddev": 0.02751517450569442
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 0.8699168999992253,
+      "min": 0.8582915000006324,
+      "max": 0.9106862999997247,
+      "population_stddev": 0.022466045907529226,
+      "sample_stddev": 0.02751517450569442
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "fresh_zip_extract_per_repeat_v1": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/P01/rep-01/syft-grype",
+      "runs/full-system-01/P01/rep-02/syft-grype",
+      "runs/full-system-01/P01/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "P02",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 188.36751340000046,
+      "min": 184.1029709000013,
+      "max": 228.2992608000004,
+      "population_stddev": 19.905450995690334,
+      "sample_stddev": 24.379099019708338
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 189.21263399999953,
+      "min": 184.93789060000017,
+      "max": 229.31273909999982,
+      "population_stddev": 19.987271059253988,
+      "sample_stddev": 24.479307722934855
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "dashboard": {
+        "n": 3,
+        "median": 0.0006412999991880497,
+        "min": 0.0005522000010387274,
+        "max": 0.0007515000015700934,
+        "population_stddev": 8.151573836247427e-05,
+        "sample_stddev": 9.983598249713895e-05
+      },
+      "dependency": {
+        "n": 3,
+        "median": 78.88853139999992,
+        "min": 71.7849309000012,
+        "max": 112.40289479999956,
+        "population_stddev": 17.712182516726187,
+        "sample_stddev": 21.692904698512166
+      },
+      "input_unpack": {
+        "n": 3,
+        "median": 0.03124530000059167,
+        "min": 0.030520300000716816,
+        "max": 0.03267710000000079,
+        "population_stddev": 0.0008961313442321486,
+        "sample_stddev": 0.0010975322679415748
+      },
+      "risk_and_priority": {
+        "n": 3,
+        "median": 0.018101399999068235,
+        "min": 0.01759409999976924,
+        "max": 0.019461600000795443,
+        "population_stddev": 0.0007884621873425027,
+        "sample_stddev": 0.0009656650202339246
+      },
+      "sbom": {
+        "n": 3,
+        "median": 0.00823810000110825,
+        "min": 0.007732400001259521,
+        "max": 0.008333300000231247,
+        "population_stddev": 0.00026370782199755456,
+        "sample_stddev": 0.000322974802537351
+      },
+      "security_pipeline": {
+        "n": 3,
+        "median": 115.37140929999987,
+        "min": 104.7342523999996,
+        "max": 116.09125719999975,
+        "population_stddev": 5.192396641474743,
+        "sample_stddev": 6.359361156877102
+      },
+      "version_matching": {
+        "n": 3,
+        "median": 0.016553400000702823,
+        "min": 0.015878300000622403,
+        "max": 0.017483899999206187,
+        "population_stddev": 0.0006582419019019606,
+        "sample_stddev": 0.0008061783934894716
+      },
+      "vulnerability_normalization": {
+        "n": 3,
+        "median": 0.0013637000010930933,
+        "min": 0.0011918000000150641,
+        "max": 0.001687700001639314,
+        "population_stddev": 0.00020560004926920843,
+        "sample_stddev": 0.00025180760590032107
+      },
+      "vulnerability_queries": {
+        "n": 3,
+        "median": 115.33061830000042,
+        "min": 104.69715999999971,
+        "max": 116.05412980000074,
+        "population_stddev": 5.1916029139651405,
+        "sample_stddev": 6.358389043180435
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 78.89626380000118,
+      "min": 71.79316900000231,
+      "max": 112.41122809999979,
+      "population_stddev": 17.712310573969734,
+      "sample_stddev": 21.693061535964446
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 3,
+      "median": 0.5686880526054507,
+      "min": 0.5051729817077016,
+      "max": 0.6161048033455669,
+      "population_stddev": 0.04544640498407812,
+      "sample_stddev": 0.05566025142743483
+    },
+    "input_preparation_modes": {
+      "original_API_unpack": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/P02/rep-01/bomerang",
+      "runs/full-system-01/P02/rep-02/bomerang",
+      "runs/full-system-01/P02/rep-03/bomerang"
+    ]
+  },
+  {
+    "id": "P02",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 3.3031642000023567,
+      "min": 3.3021932000010565,
+      "max": 3.308898900000713,
+      "population_stddev": 0.002958904406083633,
+      "sample_stddev": 0.003623902996288905
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 3.37055060000057,
+      "min": 3.3638566999998147,
+      "max": 3.37325040000178,
+      "population_stddev": 0.003948822848416142,
+      "sample_stddev": 0.004836300531631596
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 2.3668245999997453,
+        "min": 2.356033500000194,
+        "max": 2.3933617000002414,
+        "population_stddev": 0.01568459977486823,
+        "sample_stddev": 0.019209633134099537
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 0.097586500000034,
+        "min": 0.09595890000127838,
+        "max": 0.09968990000015765,
+        "population_stddev": 0.001527297333640433,
+        "sample_stddev": 0.0018705495764661689
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 0.8356787000011536,
+        "min": 0.8179507000004378,
+        "max": 0.8511718000008841,
+        "population_stddev": 0.013572683419553012,
+        "sample_stddev": 0.016623074409119205
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 0.8356787000011536,
+      "min": 0.8179507000004378,
+      "max": 0.8511718000008841,
+      "population_stddev": 0.013572683419553012,
+      "sample_stddev": 0.016623074409119205
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "fresh_zip_extract_per_repeat_v1": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/P02/rep-01/syft-grype",
+      "runs/full-system-01/P02/rep-02/syft-grype",
+      "runs/full-system-01/P02/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "P03",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 0.539542700000311,
+      "min": 0.5242177999989508,
+      "max": 0.5423735999993369,
+      "population_stddev": 0.007975654821672389,
+      "sample_stddev": 0.009768142338832858
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 1.00922730000093,
+      "min": 0.9985184999986814,
+      "max": 1.028059000000212,
+      "population_stddev": 0.012210889778716013,
+      "sample_stddev": 0.014955224631610411
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 3,
+    "standby_excluded_n": 0,
+    "stages": {
+      "dashboard": {
+        "n": 3,
+        "median": 0.00031850000050326344,
+        "min": 0.00029829999948560726,
+        "max": 0.0003469000002951361,
+        "population_stddev": 1.9934782856933717e-05,
+        "sample_stddev": 2.441502306633454e-05
+      },
+      "dependency": {
+        "n": 3,
+        "median": 0.0909018999991531,
+        "min": 0.0870959000003495,
+        "max": 0.09159950000139361,
+        "population_stddev": 0.0019791887991302405,
+        "sample_stddev": 0.0024240013312504397
+      },
+      "input_unpack": {
+        "n": 3,
+        "median": 0.05710459999863815,
+        "min": 0.05469649999940884,
+        "max": 0.05758280000009108,
+        "population_stddev": 0.0012630803854781231,
+        "sample_stddev": 0.0015469512242696425
+      },
+      "risk_and_priority": {
+        "n": 3,
+        "median": 0.00033369999982824083,
+        "min": 0.00028190000011818483,
+        "max": 0.00037290000000211876,
+        "population_stddev": 3.726911137251122e-05,
+        "sample_stddev": 4.564515301480506e-05
+      },
+      "sbom": {
+        "n": 3,
+        "median": 0.000450999999884516,
+        "min": 0.0004056999987369636,
+        "max": 0.0004563999991660239,
+        "population_stddev": 2.273455553829713e-05,
+        "sample_stddev": 2.7844030298896655e-05
+      },
+      "security_pipeline": {
+        "n": 3,
+        "median": 0.002656399999978021,
+        "min": 0.0024611999997432576,
+        "max": 0.002748200000496581,
+        "population_stddev": 0.00011967515318991516,
+        "sample_stddev": 0.00014657153010235135
+      },
+      "version_matching": {
+        "n": 3,
+        "median": 0.00030340000012074597,
+        "min": 0.00029720000020461157,
+        "max": 0.00032749999991210643,
+        "population_stddev": 1.306964239576172e-05,
+        "sample_stddev": 1.6006977495131247e-05
+      },
+      "vulnerability_normalization": {
+        "n": 3,
+        "median": 0.0002504999993107049,
+        "min": 0.00024540000049455557,
+        "max": 0.00026870000147027895,
+        "population_stddev": 1.0000778369717781e-05,
+        "sample_stddev": 1.2248402018235791e-05
+      },
+      "vulnerability_queries": {
+        "n": 3,
+        "median": 0.0002848999993148027,
+        "min": 0.0002696999999898253,
+        "max": 0.0002946999993582722,
+        "population_stddev": 1.0285264263626328e-05,
+        "sample_stddev": 1.2596824657783534e-05
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 0.09135829999831913,
+      "min": 0.08750159999908647,
+      "max": 0.09205050000127812,
+      "population_stddev": 0.0020012709005950554,
+      "sample_stddev": 0.002451046271769021
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 3,
+      "median": 0.0005252836777364367,
+      "min": 0.0004998677583621645,
+      "max": 0.000562170913232748,
+      "population_stddev": 2.5578463612595262e-05,
+      "sample_stddev": 3.132709212760243e-05
+    },
+    "input_preparation_modes": {
+      "original_API_unpack": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/P03/rep-01/bomerang",
+      "runs/full-system-01/P03/rep-02/bomerang",
+      "runs/full-system-01/P03/rep-03/bomerang"
+    ]
+  },
+  {
+    "id": "P03",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 3.5388127000005625,
+      "min": 3.5049889000001713,
+      "max": 3.614663100001053,
+      "population_stddev": 0.04585697907932428,
+      "sample_stddev": 0.05616309994491381
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 3.611332099999345,
+      "min": 3.576976000000286,
+      "max": 3.690164800000275,
+      "population_stddev": 0.04738335460430934,
+      "sample_stddev": 0.0580325205409569
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 2.424557000000277,
+        "min": 2.4148681000006036,
+        "max": 2.48384679999981,
+        "population_stddev": 0.030490829624602506,
+        "sample_stddev": 0.03734348720720665
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 0.20057359999918845,
+        "min": 0.1981119000010949,
+        "max": 0.21918629999890982,
+        "population_stddev": 0.009408169637950853,
+        "sample_stddev": 0.01152260751326237
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 0.8950694000013755,
+        "min": 0.8895472000003792,
+        "max": 0.9327044000001479,
+        "population_stddev": 0.01917588714325778,
+        "sample_stddev": 0.023485569433088875
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 0.8950694000013755,
+      "min": 0.8895472000003792,
+      "max": 0.9327044000001479,
+      "population_stddev": 0.01917588714325778,
+      "sample_stddev": 0.023485569433088875
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "fresh_zip_extract_per_repeat_v1": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/P03/rep-01/syft-grype",
+      "runs/full-system-01/P03/rep-02/syft-grype",
+      "runs/full-system-01/P03/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "P04",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 42.440115699999296,
+      "min": 37.81600629999957,
+      "max": 49.574162400000205,
+      "population_stddev": 4.836564953363559,
+      "sample_stddev": 5.9235581217843185
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 43.45201520000046,
+      "min": 38.70853089999946,
+      "max": 50.7000349000009,
+      "population_stddev": 4.930974673293991,
+      "sample_stddev": 6.039185942078632
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "dashboard": {
+        "n": 3,
+        "median": 0.0005755999991379213,
+        "min": 0.0004777000012836652,
+        "max": 0.0008438999993813923,
+        "population_stddev": 0.00015480157130888031,
+        "sample_stddev": 0.0001895924305439105
+      },
+      "dependency": {
+        "n": 3,
+        "median": 0.23678909999944153,
+        "min": 0.23424970000087342,
+        "max": 0.24623550000069372,
+        "population_stddev": 0.005156898583150292,
+        "sample_stddev": 0.0063158850919998715
+      },
+      "input_unpack": {
+        "n": 3,
+        "median": 0.1711728000009316,
+        "min": 0.16129840000030526,
+        "max": 0.1963658000004216,
+        "population_stddev": 0.014764497835893106,
+        "sample_stddev": 0.018082743003182297
+      },
+      "risk_and_priority": {
+        "n": 3,
+        "median": 0.006495100000392995,
+        "min": 0.006219799999598763,
+        "max": 0.00961260000076436,
+        "population_stddev": 0.0015386028362938038,
+        "sample_stddev": 0.0018843959328593888
+      },
+      "sbom": {
+        "n": 3,
+        "median": 0.00863270000081684,
+        "min": 0.006293500000538188,
+        "max": 0.009583800001564668,
+        "population_stddev": 0.0013825307691766261,
+        "sample_stddev": 0.0016932474690901417
+      },
+      "security_pipeline": {
+        "n": 3,
+        "median": 41.33113820000108,
+        "min": 36.79052520000005,
+        "max": 48.32242100000076,
+        "population_stddev": 4.743180160883902,
+        "sample_stddev": 5.8091855761288915
+      },
+      "version_matching": {
+        "n": 3,
+        "median": 0.005670000000463915,
+        "min": 0.005017299999963143,
+        "max": 0.00879739999982121,
+        "population_stddev": 0.0016497745319204705,
+        "sample_stddev": 0.0020205528969220554
+      },
+      "vulnerability_normalization": {
+        "n": 3,
+        "median": 0.0008164999999280553,
+        "min": 0.0004903999997623032,
+        "max": 0.0008907999999792082,
+        "population_stddev": 0.00017390350462553856,
+        "sample_stddev": 0.00021298742540715185
+      },
+      "vulnerability_queries": {
+        "n": 3,
+        "median": 41.31626089999918,
+        "min": 36.776963700000124,
+        "max": 48.299844799999846,
+        "population_stddev": 4.739344211585474,
+        "sample_stddev": 5.804487516898723
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 0.24383350000243809,
+      "min": 0.24308259999997972,
+      "max": 0.25486820000151056,
+      "population_stddev": 0.005387524913882128,
+      "sample_stddev": 0.006598343507771549
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 3,
+      "median": 0.9735190448597166,
+      "min": 0.9725237352734559,
+      "max": 0.9742947225266613,
+      "population_stddev": 0.0007248534615519778,
+      "sample_stddev": 0.0008877605595462251
+    },
+    "input_preparation_modes": {
+      "original_API_unpack": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/P04/rep-01/bomerang",
+      "runs/full-system-01/P04/rep-02/bomerang",
+      "runs/full-system-01/P04/rep-03/bomerang"
+    ]
+  },
+  {
+    "id": "P04",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 4.467413299998952,
+      "min": 4.367324000000735,
+      "max": 5.594707500000368,
+      "population_stddev": 0.5565050002173597,
+      "sample_stddev": 0.6815766449199865
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 4.831584499999735,
+      "min": 4.706184900000153,
+      "max": 6.038630799999737,
+      "population_stddev": 0.600749338229575,
+      "sample_stddev": 0.7357646709885631
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 2.82871139999952,
+        "min": 2.7618044999999256,
+        "max": 3.6467573000008997,
+        "population_stddev": 0.40232892651635005,
+        "sample_stddev": 0.4927502893633832
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 0.5755641000014293,
+        "min": 0.5747745999997278,
+        "max": 0.6836342999995395,
+        "population_stddev": 0.05113188364082872,
+        "sample_stddev": 0.06262351225369646
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 1.0639272999997047,
+        "min": 1.0299553999993805,
+        "max": 1.2643158999999287,
+        "population_stddev": 0.10340563328744004,
+        "sample_stddev": 0.12664551904179155
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 1.0639272999997047,
+      "min": 1.0299553999993805,
+      "max": 1.2643158999999287,
+      "population_stddev": 0.10340563328744004,
+      "sample_stddev": 0.12664551904179155
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "fresh_zip_extract_per_repeat_v1": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/P04/rep-01/syft-grype",
+      "runs/full-system-01/P04/rep-02/syft-grype",
+      "runs/full-system-01/P04/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "P05",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 2.6115317000003415,
+      "min": 2.463109300000724,
+      "max": 2.817137099998945,
+      "population_stddev": 0.14515833213801496,
+      "sample_stddev": 0.17778192282579072
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 3.35516060000009,
+      "min": 3.281620199999452,
+      "max": 3.547751899999639,
+      "population_stddev": 0.11221293301019758,
+      "sample_stddev": 0.13743221420804744
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 3,
+    "standby_excluded_n": 0,
+    "stages": {
+      "dashboard": {
+        "n": 3,
+        "median": 0.00039199999991978984,
+        "min": 0.0003673999999591615,
+        "max": 0.000404500000513508,
+        "population_stddev": 1.5412188733590687e-05,
+        "sample_stddev": 1.8875999108384422e-05
+      },
+      "dependency": {
+        "n": 3,
+        "median": 0.29109409999909985,
+        "min": 0.28656450000016775,
+        "max": 0.29690889999983483,
+        "population_stddev": 0.004233934164081458,
+        "sample_stddev": 0.005185489153268399
+      },
+      "input_unpack": {
+        "n": 3,
+        "median": 0.48185900000135007,
+        "min": 0.4644581000011385,
+        "max": 0.5460637000014685,
+        "population_stddev": 0.035094331252174926,
+        "sample_stddev": 0.04298160221601881
+      },
+      "risk_and_priority": {
+        "n": 3,
+        "median": 0.00034190000042144675,
+        "min": 0.00034080000114045106,
+        "max": 0.0004979999994247919,
+        "population_stddev": 7.384688299136209e-05,
+        "sample_stddev": 9.044359121192549e-05
+      },
+      "sbom": {
+        "n": 3,
+        "median": 0.0005813000007037772,
+        "min": 0.0005065000004833564,
+        "max": 0.000787000000855187,
+        "population_stddev": 0.00011859725512275281,
+        "sample_stddev": 0.00014525137997271136
+      },
+      "security_pipeline": {
+        "n": 3,
+        "median": 0.003504399999656016,
+        "min": 0.0029958000013721175,
+        "max": 0.003751899999770103,
+        "population_stddev": 0.0003147516509335024,
+        "sample_stddev": 0.00038549047024284276
+      },
+      "version_matching": {
+        "n": 3,
+        "median": 0.00035170000046491623,
+        "min": 0.000335599999743863,
+        "max": 0.0003818000004685018,
+        "population_stddev": 1.914755595192937e-05,
+        "sample_stddev": 2.3450870951808996e-05
+      },
+      "vulnerability_normalization": {
+        "n": 3,
+        "median": 0.0003632000007200986,
+        "min": 0.00030639999931736384,
+        "max": 0.0004602999997587176,
+        "population_stddev": 6.354338859612136e-05,
+        "sample_stddev": 7.782443929394241e-05
+      },
+      "vulnerability_queries": {
+        "n": 3,
+        "median": 0.0003727999992406694,
+        "min": 0.00033970000004046597,
+        "max": 0.0005937999994785059,
+        "population_stddev": 0.00011279451314797045,
+        "sample_stddev": 0.00013814450149908798
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 0.29188109999995504,
+      "min": 0.2870710000006511,
+      "max": 0.2974902000005386,
+      "population_stddev": 0.004257787550901496,
+      "sample_stddev": 0.005214703466441562
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 3,
+      "median": 0.00015135341303796783,
+      "min": 0.00012058341074014225,
+      "max": 0.00022737614078298504,
+      "population_stddev": 4.4883720589002344e-05,
+      "sample_stddev": 5.49711066003537e-05
+    },
+    "input_preparation_modes": {
+      "original_API_unpack": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/P05/rep-01/bomerang",
+      "runs/full-system-01/P05/rep-02/bomerang",
+      "runs/full-system-01/P05/rep-03/bomerang"
+    ]
+  },
+  {
+    "id": "P05",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 6.2993908999997075,
+      "min": 6.098931800001083,
+      "max": 6.370527399998537,
+      "population_stddev": 0.11499199119084537,
+      "sample_stddev": 0.14083585146209465
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 6.960379300000568,
+      "min": 6.811715699999695,
+      "max": 7.05164589999913,
+      "population_stddev": 0.09888093800811715,
+      "sample_stddev": 0.12110392170383112
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 2.901421600001413,
+        "min": 2.8669630000003963,
+        "max": 2.9915420999986964,
+        "population_stddev": 0.052524123336252594,
+        "sample_stddev": 0.06432865068041464
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 2.162873999999647,
+        "min": 2.099051600000166,
+        "max": 2.203217100000984,
+        "population_stddev": 0.042883972465546746,
+        "sample_stddev": 0.052521925342076496
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 1.2161113000001933,
+        "min": 1.0984585999995033,
+        "max": 1.2292107999983273,
+        "population_stddev": 0.058793322109635233,
+        "sample_stddev": 0.07200681972584948
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 1.2161113000001933,
+      "min": 1.0984585999995033,
+      "max": 1.2292107999983273,
+      "population_stddev": 0.058793322109635233,
+      "sample_stddev": 0.07200681972584948
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "fresh_zip_extract_per_repeat_v1": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/P05/rep-01/syft-grype",
+      "runs/full-system-01/P05/rep-02/syft-grype",
+      "runs/full-system-01/P05/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "J01",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 3.4962752999999793,
+      "min": 3.3967139000014868,
+      "max": 3.5974861000013334,
+      "population_stddev": 0.0819658293974808,
+      "sample_stddev": 0.10038722918392255
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 4.513891899998271,
+      "min": 4.275437700000111,
+      "max": 4.558197400001518,
+      "population_stddev": 0.12417569576665036,
+      "sample_stddev": 0.1520835465416873
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "dashboard": {
+        "n": 3,
+        "median": 0.0010160000001633307,
+        "min": 0.0008326999995915685,
+        "max": 0.001053699999829405,
+        "population_stddev": 9.652931638140576e-05,
+        "sample_stddev": 0.0001182237851770628
+      },
+      "dependency": {
+        "n": 3,
+        "median": 0.43154389999835985,
+        "min": 0.4272717999992892,
+        "max": 0.5265862999985984,
+        "population_stddev": 0.04584354861473021,
+        "sample_stddev": 0.05614665105228182
+      },
+      "input_unpack": {
+        "n": 3,
+        "median": 0.11354739999842423,
+        "min": 0.11123910000060278,
+        "max": 0.14877769999839074,
+        "population_stddev": 0.0171776624226591,
+        "sample_stddev": 0.02103825395464775
+      },
+      "java_initialization": {
+        "n": 3,
+        "median": 0.0007098000005498761,
+        "min": 0.00057820000074571,
+        "max": 0.0008242000003519934,
+        "population_stddev": 0.0001005108726619897,
+        "sample_stddev": 0.00012310017581186497
+      },
+      "risk_and_priority": {
+        "n": 3,
+        "median": 0.003312000000732951,
+        "min": 0.003094900001087808,
+        "max": 0.004016099999716971,
+        "population_stddev": 0.0003932060042337983,
+        "sample_stddev": 0.0004815770370857239
+      },
+      "sbom": {
+        "n": 3,
+        "median": 0.00697789999867382,
+        "min": 0.004516400000284193,
+        "max": 0.0092519000008906,
+        "population_stddev": 0.0019337648514950005,
+        "sample_stddev": 0.0023683685843458196
+      },
+      "security_pipeline": {
+        "n": 3,
+        "median": 2.1236560999986978,
+        "min": 1.9582105000008596,
+        "max": 2.299705900000845,
+        "population_stddev": 0.13943731640680798,
+        "sample_stddev": 0.17077513814984435
+      },
+      "version_matching": {
+        "n": 3,
+        "median": 0.0036665999996330356,
+        "min": 0.0032112999997480074,
+        "max": 0.003735899999810499,
+        "population_stddev": 0.00023269095861379685,
+        "sample_stddev": 0.0002849870581814402
+      },
+      "vulnerability_normalization": {
+        "n": 3,
+        "median": 0.0006948999998712679,
+        "min": 0.0005756000009569107,
+        "max": 0.0007461000004695961,
+        "population_stddev": 7.143309195484198e-05,
+        "sample_stddev": 8.74873130193365e-05
+      },
+      "vulnerability_queries": {
+        "n": 3,
+        "median": 2.1142858999992313,
+        "min": 1.9473163999991812,
+        "max": 2.289838700000473,
+        "population_stddev": 0.1398487776599018,
+        "sample_stddev": 0.17127907320934738
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 0.44079579999925045,
+      "min": 0.4317881999995734,
+      "max": 0.5335641999972722,
+      "population_stddev": 0.04600177179133519,
+      "sample_stddev": 0.05634043407636405
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 3,
+      "median": 0.6047252343084207,
+      "min": 0.5732942064971468,
+      "max": 0.6365107845724892,
+      "population_stddev": 0.025808195206644825,
+      "sample_stddev": 0.03160845471921124
+    },
+    "input_preparation_modes": {
+      "original_API_unpack": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/J01/rep-01/bomerang",
+      "runs/full-system-01/J01/rep-02/bomerang",
+      "runs/full-system-01/J01/rep-03/bomerang"
+    ]
+  },
+  {
+    "id": "J01",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 6.834991499998068,
+      "min": 5.874186799999734,
+      "max": 6.875187399999049,
+      "population_stddev": 0.4626930327639563,
+      "sample_stddev": 0.5666809189062759
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 7.1208963000008225,
+      "min": 6.095001699999557,
+      "max": 7.1405536999991455,
+      "population_stddev": 0.4883105942816849,
+      "sample_stddev": 0.5980558959926726
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 4.152586899999733,
+        "min": 3.7273246999993717,
+        "max": 4.30670420000024,
+        "population_stddev": 0.245012626869594,
+        "sample_stddev": 0.3000779581847163
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 0.5896328999988327,
+        "min": 0.5155592000010074,
+        "max": 0.6231055999996897,
+        "population_stddev": 0.044936452450336,
+        "sample_stddev": 0.05503568967708102
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 1.9453775999991194,
+        "min": 1.6313028999993548,
+        "max": 2.0927716999995027,
+        "population_stddev": 0.19244664232180814,
+        "sample_stddev": 0.23569803820016605
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 1.9453775999991194,
+      "min": 1.6313028999993548,
+      "max": 2.0927716999995027,
+      "population_stddev": 0.19244664232180814,
+      "sample_stddev": 0.23569803820016605
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "fresh_zip_extract_per_repeat_v1": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/J01/rep-01/syft-grype",
+      "runs/full-system-01/J01/rep-02/syft-grype",
+      "runs/full-system-01/J01/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "J02",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 4.823196600000301,
+      "min": 3.8579372000003787,
+      "max": 5.316289999998844,
+      "population_stddev": 0.6056823241118416,
+      "sample_stddev": 0.7418063201485162
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 5.51077129999976,
+      "min": 4.972829299998921,
+      "max": 6.0232114999998885,
+      "population_stddev": 0.428858863085119,
+      "sample_stddev": 0.5252426931143271
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "dashboard": {
+        "n": 3,
+        "median": 0.0008467999996355502,
+        "min": 0.0008393999996769708,
+        "max": 0.0009608000000298489,
+        "population_stddev": 5.5566496875331356e-05,
+        "sample_stddev": 6.805478206925884e-05
+      },
+      "dependency": {
+        "n": 3,
+        "median": 0.49847330000011425,
+        "min": 0.4508256999997684,
+        "max": 0.6342643000007229,
+        "population_stddev": 0.07771687178275057,
+        "sample_stddev": 0.09518334013652145
+      },
+      "input_unpack": {
+        "n": 3,
+        "median": 0.3390541000007943,
+        "min": 0.3284057999990182,
+        "max": 0.6483133000001544,
+        "population_stddev": 0.14835971586884097,
+        "sample_stddev": 0.18170280113147633
+      },
+      "java_initialization": {
+        "n": 3,
+        "median": 0.0007459999997081468,
+        "min": 0.0007139000008464791,
+        "max": 0.0019215000011172378,
+        "population_stddev": 0.0005618549065267482,
+        "sample_stddev": 0.0006881289152348355
+      },
+      "risk_and_priority": {
+        "n": 3,
+        "median": 0.001194000000396045,
+        "min": 0.0011336999996274244,
+        "max": 0.0012552999996842118,
+        "population_stddev": 4.9643551689615336e-05,
+        "sample_stddev": 6.080068532951964e-05
+      },
+      "sbom": {
+        "n": 3,
+        "median": 0.0019701000001077773,
+        "min": 0.0014009000005898997,
+        "max": 0.00278729999990901,
+        "population_stddev": 0.0005690059008909324,
+        "sample_stddev": 0.0006968870589077203
+      },
+      "security_pipeline": {
+        "n": 3,
+        "median": 2.170712499999354,
+        "min": 1.8062616000006528,
+        "max": 2.8725180000001274,
+        "population_stddev": 0.4425002358920951,
+        "sample_stddev": 0.5419498944984118
+      },
+      "version_matching": {
+        "n": 3,
+        "median": 0.0012420000002748566,
+        "min": 0.0007716000000073109,
+        "max": 0.0022501999992528,
+        "population_stddev": 0.0006168019091301691,
+        "sample_stddev": 0.0007554249748717155
+      },
+      "vulnerability_normalization": {
+        "n": 3,
+        "median": 0.0005008000007364899,
+        "min": 0.0003412000005482696,
+        "max": 0.0008689999995112885,
+        "population_stddev": 0.00022101187450833805,
+        "sample_stddev": 0.0002706831598207285
+      },
+      "vulnerability_queries": {
+        "n": 3,
+        "median": 2.162532700000156,
+        "min": 1.8007735999999568,
+        "max": 2.8681945000007545,
+        "population_stddev": 0.4432475606464871,
+        "sample_stddev": 0.5428651766586174
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 0.5012606000000233,
+      "min": 0.4522266000003583,
+      "max": 0.6362344000008306,
+      "population_stddev": 0.0778039775501648,
+      "sample_stddev": 0.09529002247843066
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 3,
+      "median": 0.46677110244297915,
+      "min": 0.4067747809093609,
+      "max": 0.5946667195777537,
+      "population_stddev": 0.07835831381574236,
+      "sample_stddev": 0.09596894297672315
+    },
+    "input_preparation_modes": {
+      "original_API_unpack": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/J02/rep-01/bomerang",
+      "runs/full-system-01/J02/rep-02/bomerang",
+      "runs/full-system-01/J02/rep-03/bomerang"
+    ]
+  },
+  {
+    "id": "J02",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 6.72467719999986,
+      "min": 6.427509700000883,
+      "max": 7.7629208999987895,
+      "population_stddev": 0.5724781972289871,
+      "sample_stddev": 0.7011397360397045
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 7.199733800000104,
+      "min": 6.8343356999994285,
+      "max": 8.303741200001241,
+      "population_stddev": 0.6246332821190145,
+      "sample_stddev": 0.7650164087757586
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 3.3650274999999965,
+        "min": 3.1253785000008065,
+        "max": 4.079265899999882,
+        "population_stddev": 0.40517065089388976,
+        "sample_stddev": 0.49623067672068344
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 1.540248100000099,
+        "min": 1.4119702999996662,
+        "max": 1.5777235999994446,
+        "population_stddev": 0.07097242307479443,
+        "sample_stddev": 0.08692311117108856
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 1.89016090000041,
+        "min": 1.8194015999997646,
+        "max": 2.105931399999463,
+        "population_stddev": 0.12186655429165576,
+        "sample_stddev": 0.14925543736287003
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 1.89016090000041,
+      "min": 1.8194015999997646,
+      "max": 2.105931399999463,
+      "population_stddev": 0.12186655429165576,
+      "sample_stddev": 0.14925543736287003
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "fresh_zip_extract_per_repeat_v1": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/J02/rep-01/syft-grype",
+      "runs/full-system-01/J02/rep-02/syft-grype",
+      "runs/full-system-01/J02/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "J03",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 10.463171200000943,
+      "min": 9.634001799999169,
+      "max": 11.116563199999291,
+      "population_stddev": 0.6066695333569144,
+      "sample_stddev": 0.7430153996084095
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 12.030150399999911,
+      "min": 10.449366799999552,
+      "max": 12.203331400000025,
+      "population_stddev": 0.789181028862337,
+      "sample_stddev": 0.9665454176986849
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "dashboard": {
+        "n": 3,
+        "median": 0.0005863999995199265,
+        "min": 0.0005772000004071742,
+        "max": 0.001616499999727239,
+        "population_stddev": 0.00048777671793072907,
+        "sample_stddev": 0.0005974020336698821
+      },
+      "dependency": {
+        "n": 3,
+        "median": 3.2983903999993345,
+        "min": 2.9677867999998853,
+        "max": 3.459898900000553,
+        "population_stddev": 0.20481917631367397,
+        "sample_stddev": 0.2508512357528218
+      },
+      "input_unpack": {
+        "n": 3,
+        "median": 2.2039922999992996,
+        "min": 1.7881983000006585,
+        "max": 2.489632300001176,
+        "population_stddev": 0.28799778478944904,
+        "sample_stddev": 0.3527238098930163
+      },
+      "java_initialization": {
+        "n": 3,
+        "median": 0.0007105999993655132,
+        "min": 0.0006677999990643002,
+        "max": 0.0008273999992525205,
+        "population_stddev": 6.745059101912933e-05,
+        "sample_stddev": 8.260976542301022e-05
+      },
+      "risk_and_priority": {
+        "n": 3,
+        "median": 0.0038805000003776513,
+        "min": 0.0020184000004519476,
+        "max": 0.005015300001105061,
+        "population_stddev": 0.0012354305171922353,
+        "sample_stddev": 0.0015130871898918485
+      },
+      "sbom": {
+        "n": 3,
+        "median": 0.004382899998745415,
+        "min": 0.0028644000012718607,
+        "max": 0.006501300000309129,
+        "population_stddev": 0.0014914758690620514,
+        "sample_stddev": 0.0018266774214380605
+      },
+      "security_pipeline": {
+        "n": 3,
+        "median": 0.014098699999522069,
+        "min": 0.009464700000535231,
+        "max": 0.016081499999927473,
+        "population_stddev": 0.002772634007665612,
+        "sample_stddev": 0.003395769281134366
+      },
+      "version_matching": {
+        "n": 3,
+        "median": 0.003487699999823235,
+        "min": 0.002250899999125977,
+        "max": 0.0058054000000993256,
+        "population_stddev": 0.0014733136420224107,
+        "sample_stddev": 0.0018044333270182112
+      },
+      "vulnerability_normalization": {
+        "n": 3,
+        "median": 0.0010113999996974599,
+        "min": 0.0005593000005319482,
+        "max": 0.0010235999998258194,
+        "population_stddev": 0.00021605496692402569,
+        "sample_stddev": 0.00026461221267887983
+      },
+      "vulnerability_queries": {
+        "n": 3,
+        "median": 0.0011794000001827953,
+        "min": 0.0011365999998815823,
+        "max": 0.001274300000659423,
+        "population_stddev": 5.754142501080327e-05,
+        "sample_stddev": 7.047356517454501e-05
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 3.30277329999808,
+      "min": 2.970651200001157,
+      "max": 3.4664002000008622,
+      "population_stddev": 0.20624848085948122,
+      "sample_stddev": 0.25260176916495597
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 3,
+      "median": 0.00012178908060486558,
+      "min": 0.00010224383016881106,
+      "max": 0.0001224205708766732,
+      "population_stddev": 9.36611184693567e-06,
+      "sample_stddev": 1.1471097449414466e-05
+    },
+    "input_preparation_modes": {
+      "original_API_unpack": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/J03/rep-01/bomerang",
+      "runs/full-system-01/J03/rep-02/bomerang",
+      "runs/full-system-01/J03/rep-03/bomerang"
+    ]
+  },
+  {
+    "id": "J03",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 17.327591200000825,
+      "min": 17.23790960000042,
+      "max": 19.108660600000803,
+      "population_stddev": 0.861520638883322,
+      "sample_stddev": 1.055142984070354
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 20.386613900000157,
+      "min": 20.129372800000056,
+      "max": 23.784245800001372,
+      "population_stddev": 1.6656054007001564,
+      "sample_stddev": 2.039941672269649
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 4.294976600000155,
+        "min": 3.493542800000796,
+        "max": 4.424430999999458,
+        "population_stddev": 0.4117182718474345,
+        "sample_stddev": 0.5042498419033534
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 11.890401099999508,
+        "min": 9.875008600000001,
+        "max": 12.27957779999997,
+        "population_stddev": 1.0538405145237955,
+        "sample_stddev": 1.290685765427692
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 2.404651800001375,
+        "min": 1.853965700000117,
+        "max": 3.157606000000669,
+        "population_stddev": 0.5343400124158049,
+        "sample_stddev": 0.654430189785575
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 2.404651800001375,
+      "min": 1.853965700000117,
+      "max": 3.157606000000669,
+      "population_stddev": 0.5343400124158049,
+      "sample_stddev": 0.654430189785575
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "fresh_zip_extract_per_repeat_v1": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/J03/rep-01/syft-grype",
+      "runs/full-system-01/J03/rep-02/syft-grype",
+      "runs/full-system-01/J03/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "J04",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 30.522574599999643,
+      "min": 29.29262850000123,
+      "max": 34.69973369999934,
+      "population_stddev": 2.3141644088203663,
+      "sample_stddev": 2.8342609912596926
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 31.32095180000033,
+      "min": 30.115035500000886,
+      "max": 36.21335089999957,
+      "population_stddev": 2.636901670819558,
+      "sample_stddev": 3.229531797700166
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 3,
+    "standby_excluded_n": 0,
+    "stages": {
+      "dashboard": {
+        "n": 3,
+        "median": 0.0007200999989436241,
+        "min": 0.00044359999992593657,
+        "max": 0.0013976999998703832,
+        "population_stddev": 0.00040081872053844965,
+        "sample_stddev": 0.0004909006723372047
+      },
+      "dependency": {
+        "n": 3,
+        "median": 4.547742799999469,
+        "min": 3.8002794000003632,
+        "max": 7.229849800000011,
+        "population_stddev": 1.472501749568622,
+        "sample_stddev": 1.8034389658993117
+      },
+      "input_unpack": {
+        "n": 3,
+        "median": 3.2319618000001356,
+        "min": 2.3033818999992945,
+        "max": 4.1722621000008075,
+        "population_stddev": 0.7629721479425504,
+        "sample_stddev": 0.9344462252072633
+      },
+      "java_initialization": {
+        "n": 3,
+        "median": 0.0011708000001817709,
+        "min": 0.001065500000549946,
+        "max": 0.0012393000015435973,
+        "population_stddev": 7.148176181876026e-05,
+        "sample_stddev": 8.754692118556174e-05
+      },
+      "risk_and_priority": {
+        "n": 3,
+        "median": 0.0008278000004793284,
+        "min": 0.000565199999982724,
+        "max": 0.001845099999627564,
+        "population_stddev": 0.0005519663896388659,
+        "sample_stddev": 0.0006760180048907325
+      },
+      "sbom": {
+        "n": 3,
+        "median": 0.0007356999994954094,
+        "min": 0.0004895000001852168,
+        "max": 0.000939900000958005,
+        "population_stddev": 0.00018414132282745061,
+        "sample_stddev": 0.00022552614074418308
+      },
+      "security_pipeline": {
+        "n": 3,
+        "median": 0.006861099998786813,
+        "min": 0.005372999999963213,
+        "max": 0.014425400000618538,
+        "population_stddev": 0.00396343035900405,
+        "sample_stddev": 0.004854191005307935
+      },
+      "version_matching": {
+        "n": 3,
+        "median": 0.0008177999989129603,
+        "min": 0.0007251000006363029,
+        "max": 0.0017549000003782567,
+        "population_stddev": 0.0004651448689381357,
+        "sample_stddev": 0.0005696837926860946
+      },
+      "vulnerability_normalization": {
+        "n": 3,
+        "median": 0.0007349999996222323,
+        "min": 0.0005137999996804865,
+        "max": 0.00160169999981008,
+        "population_stddev": 0.0004694707114970377,
+        "sample_stddev": 0.0005749818461745572
+      },
+      "vulnerability_queries": {
+        "n": 3,
+        "median": 0.00068950000058976,
+        "min": 0.0005682999999407912,
+        "max": 0.0016107999999803724,
+        "population_stddev": 0.0004655092049593505,
+        "sample_stddev": 0.0005701300113595406
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 4.548478499998964,
+      "min": 3.8007689000005485,
+      "max": 7.230789700000969,
+      "population_stddev": 1.4726735214878004,
+      "sample_stddev": 1.8036493426763747
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 3,
+      "median": 1.9870469512847388e-05,
+      "min": 1.8619006010744514e-05,
+      "max": 5.4989943971067835e-05,
+      "population_stddev": 1.685819541954589e-05,
+      "sample_stddev": 2.0646988381006005e-05
+    },
+    "input_preparation_modes": {
+      "original_API_unpack": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/J04/rep-01/bomerang",
+      "runs/full-system-01/J04/rep-02/bomerang",
+      "runs/full-system-01/J04/rep-03/bomerang"
+    ]
+  },
+  {
+    "id": "J04",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 31.638921099998697,
+      "min": 26.487519500000417,
+      "max": 48.05765969999993,
+      "population_stddev": 9.197722326190148,
+      "sample_stddev": 11.2648632474853
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 35.5042609000011,
+      "min": 29.609447300001193,
+      "max": 52.33842640000148,
+      "population_stddev": 9.63064810550381,
+      "sample_stddev": 11.795086875392913
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 6.728502199999639,
+        "min": 5.987217300000339,
+        "max": 9.036200099999405,
+        "population_stddev": 1.298343774682895,
+        "sample_stddev": 1.5901398793460726
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 23.533693800000037,
+        "min": 17.894512300001225,
+        "max": 32.3928562000001,
+        "population_stddev": 5.967384521641493,
+        "sample_stddev": 7.308523588501969
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 2.1180099999983213,
+        "min": 1.8645049999995535,
+        "max": 6.628603400000429,
+        "population_stddev": 2.1885142390331556,
+        "sample_stddev": 2.6803715902233236
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 2.1180099999983213,
+      "min": 1.8645049999995535,
+      "max": 6.628603400000429,
+      "population_stddev": 2.1885142390331556,
+      "sample_stddev": 2.6803715902233236
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "fresh_zip_extract_per_repeat_v1": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/J04/rep-01/syft-grype",
+      "runs/full-system-01/J04/rep-02/syft-grype",
+      "runs/full-system-01/J04/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "J05",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "normal_worker_wall_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 0,
+    "source_partial_n": 0,
+    "failed_n": 3,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {},
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {},
+    "case_paths": []
+  },
+  {
+    "id": "J05",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 20.14562339999975,
+      "min": 19.177697200002513,
+      "max": 21.056141600000046,
+      "population_stddev": 0.7669910824525035,
+      "sample_stddev": 0.939368394636787
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 23.47373829999924,
+      "min": 22.7806432999987,
+      "max": 25.450665200000003,
+      "population_stddev": 1.1312548388335522,
+      "sample_stddev": 1.3854985620983118
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 3.3998348000004626,
+        "min": 3.2743845999993937,
+        "max": 5.338412900000549,
+        "population_stddev": 0.9448124814354498,
+        "sample_stddev": 1.1571542410648281
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 13.60565680000036,
+        "min": 13.534277000000657,
+        "max": 14.66375010000047,
+        "population_stddev": 0.5164371523532181,
+        "sample_stddev": 0.6325037537406806
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 2.183451699998841,
+        "min": 2.172205600001689,
+        "max": 2.2074886999998853,
+        "population_stddev": 0.014716390256667529,
+        "sample_stddev": 0.018023823492250707
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 2.183451699998841,
+      "min": 2.172205600001689,
+      "max": 2.2074886999998853,
+      "population_stddev": 0.014716390256667529,
+      "sample_stddev": 0.018023823492250707
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "fresh_zip_extract_per_repeat_v1": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/J05/rep-01/syft-grype",
+      "runs/full-system-01/J05/rep-02/syft-grype",
+      "runs/full-system-01/J05/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "M01",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "normal_worker_wall_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 0,
+    "source_partial_n": 0,
+    "failed_n": 3,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {},
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {},
+    "case_paths": []
+  },
+  {
+    "id": "M01",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 58.55715539999983,
+      "min": 55.51060770000004,
+      "max": 67.34768500000064,
+      "population_stddev": 5.0185352283427385,
+      "sample_stddev": 6.146425282810786
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 72.00731730000007,
+      "min": 69.12942780000049,
+      "max": 83.43295039999975,
+      "population_stddev": 6.177181112581533,
+      "sample_stddev": 7.565470887291221
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 3.1921431999999186,
+        "min": 3.128558599999451,
+        "max": 3.237247099999877,
+        "population_stddev": 0.0445851908457509,
+        "sample_stddev": 0.054605483828348636
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 49.82290610000018,
+        "min": 46.87323359999937,
+        "max": 57.48403900000085,
+        "population_stddev": 4.471921242665596,
+        "sample_stddev": 5.4769626072217905
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 5.605690700000196,
+        "min": 5.445230900000752,
+        "max": 6.626398899999913,
+        "population_stddev": 0.5231050904810346,
+        "sample_stddev": 0.6406702767654803
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 5.605690700000196,
+      "min": 5.445230900000752,
+      "max": 6.626398899999913,
+      "population_stddev": 0.5231050904810346,
+      "sample_stddev": 0.6406702767654803
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "fresh_zip_extract_per_repeat_v1": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/M01/rep-01/syft-grype",
+      "runs/full-system-01/M01/rep-02/syft-grype",
+      "runs/full-system-01/M01/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "M02",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "normal_worker_wall_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 0,
+    "source_partial_n": 0,
+    "failed_n": 3,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {},
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {},
+    "case_paths": []
+  },
+  {
+    "id": "M02",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 71.8287793999989,
+      "min": 66.27835919999961,
+      "max": 82.80891849999898,
+      "population_stddev": 6.868850864775194,
+      "sample_stddev": 8.4125898689871
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 90.28919200000018,
+      "min": 80.77454510000098,
+      "max": 99.72609890000058,
+      "population_stddev": 7.736961138336901,
+      "sample_stddev": 9.47580347433415
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 13.286871799999062,
+        "min": 12.828983000001244,
+        "max": 14.898533300000054,
+        "population_stddev": 0.8875780646715,
+        "sample_stddev": 1.087056682666092
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 49.73806159999913,
+        "min": 45.96330379999927,
+        "max": 60.89868000000024,
+        "population_stddev": 6.340992401778015,
+        "sample_stddev": 7.766097923610658
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 7.486072399999102,
+        "min": 7.192184499999712,
+        "max": 8.623366699999679,
+        "population_stddev": 0.6171701469139965,
+        "sample_stddev": 0.7558759722089108
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 7.486072399999102,
+      "min": 7.192184499999712,
+      "max": 8.623366699999679,
+      "population_stddev": 0.6171701469139965,
+      "sample_stddev": 0.7558759722089108
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "fresh_zip_extract_per_repeat_v1": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/M02/rep-01/syft-grype",
+      "runs/full-system-01/M02/rep-02/syft-grype",
+      "runs/full-system-01/M02/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "M03",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "normal_worker_wall_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 0,
+    "source_partial_n": 2,
+    "failed_n": 1,
+    "analysis_partial_n": 2,
+    "standby_excluded_n": 0,
+    "stages": {},
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {},
+    "case_paths": []
+  },
+  {
+    "id": "M03",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 5.112393899999006,
+      "min": 4.604494799999884,
+      "max": 5.5561910000014905,
+      "population_stddev": 0.38882201281535134,
+      "sample_stddev": 0.47620776607975623
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 6.321787700000641,
+      "min": 5.574627399999372,
+      "max": 6.732279299998481,
+      "population_stddev": 0.47922504445989805,
+      "sample_stddev": 0.5869284154446665
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 3.4957829999984824,
+        "min": 3.26833649999935,
+        "max": 3.894145899999785,
+        "population_stddev": 0.25864224875904196,
+        "sample_stddev": 0.31677076769282425
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 0.29727290000118956,
+        "min": 0.23830099999941012,
+        "max": 0.36611509999966074,
+        "population_stddev": 0.05223172476710921,
+        "sample_stddev": 0.06397053703245405
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 1.2504958000008628,
+        "min": 1.0978573000011238,
+        "max": 1.364772200000516,
+        "population_stddev": 0.10934205814818855,
+        "sample_stddev": 0.13391612494439484
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 1.2504958000008628,
+      "min": 1.0978573000011238,
+      "max": 1.364772200000516,
+      "population_stddev": 0.10934205814818855,
+      "sample_stddev": 0.13391612494439484
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "reuse_verified_prepared_snapshot_no_reextraction": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/M03/rep-01/syft-grype",
+      "runs/full-system-01/M03/rep-02/syft-grype",
+      "runs/full-system-01/M03/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "M04",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 200.86377410000205,
+      "min": 198.55979469999875,
+      "max": 210.15484579999975,
+      "population_stddev": 5.0119584154275145,
+      "sample_stddev": 6.138370364922764
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 205.72437300000092,
+      "min": 203.36691930000234,
+      "max": 215.08351550000043,
+      "population_stddev": 5.059971045116363,
+      "sample_stddev": 6.197173586896205
+    },
+    "all_attempt_n": 4,
+    "main_attempt_n": 3,
+    "additional_n": 1,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 1,
+    "stages": {
+      "dashboard": {
+        "n": 3,
+        "median": 0.0011783999998442596,
+        "min": 0.001095399999030633,
+        "max": 0.0011854000003950205,
+        "population_stddev": 4.087650831517134e-05,
+        "sample_stddev": 5.006329391940175e-05
+      },
+      "dependency": {
+        "n": 3,
+        "median": 53.65607330000057,
+        "min": 53.12936599999739,
+        "max": 59.68708169999991,
+        "population_stddev": 2.9749718598631545,
+        "sample_stddev": 3.6435815279016954
+      },
+      "input_unpack": {
+        "n": 3,
+        "median": 0.45606559999941965,
+        "min": 0.41226739999910933,
+        "max": 0.504039899999043,
+        "population_stddev": 0.037478894119755905,
+        "sample_stddev": 0.045902083358599424
+      },
+      "java_initialization": {
+        "n": 3,
+        "median": 0.0005805000000691507,
+        "min": 0.0004262000002199784,
+        "max": 0.0008938999999372754,
+        "population_stddev": 0.0001945854110114216,
+        "sample_stddev": 0.00023831748418386302
+      },
+      "risk_and_priority": {
+        "n": 3,
+        "median": 0.10280000000057044,
+        "min": 0.09781459999976505,
+        "max": 0.18118130000220845,
+        "population_stddev": 0.03817865761043321,
+        "sample_stddev": 0.04675911510499353
+      },
+      "sbom": {
+        "n": 3,
+        "median": 0.04271609999705106,
+        "min": 0.04255580000062764,
+        "max": 0.044355199999699835,
+        "population_stddev": 0.0008131000528975214,
+        "sample_stddev": 0.0009958401197144692
+      },
+      "security_pipeline": {
+        "n": 3,
+        "median": 143.62812219999978,
+        "min": 141.92494680000163,
+        "max": 146.87471360000018,
+        "population_stddev": 2.053218436614499,
+        "sample_stddev": 2.5146687500902645
+      },
+      "version_matching": {
+        "n": 3,
+        "median": 0.17358730000341893,
+        "min": 0.10022960000060266,
+        "max": 0.1778398999995261,
+        "population_stddev": 0.0356258261851224,
+        "sample_stddev": 0.04363254790931684
+      },
+      "vulnerability_normalization": {
+        "n": 3,
+        "median": 0.0036476000022958033,
+        "min": 0.0019306000012875302,
+        "max": 0.005508799997187452,
+        "population_stddev": 0.001461189379889064,
+        "sample_stddev": 0.0017895841991509875
+      },
+      "vulnerability_queries": {
+        "n": 3,
+        "median": 143.26232150000214,
+        "min": 141.6393207000001,
+        "max": 146.67268469999908,
+        "population_stddev": 2.0976034449179903,
+        "sample_stddev": 2.5690290613766384
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 53.70042850000027,
+      "min": 53.17208209999444,
+      "max": 59.729637500000536,
+      "population_stddev": 2.9745596108823387,
+      "sample_stddev": 3.643076628076705
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 3,
+      "median": 0.7132312540770919,
+      "min": 0.6979267317946339,
+      "max": 0.7133333357541036,
+      "population_stddev": 0.007238801838602389,
+      "sample_stddev": 0.008865685426848282
+    },
+    "input_preparation_modes": {
+      "original_API_unpack": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/M04/rep-01/bomerang",
+      "runs/full-system-01/M04/rep-03/bomerang",
+      "runs/M04-clean-replacement-01/attempt-01/bomerang"
+    ]
+  },
+  {
+    "id": "M04",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 8.039977300000828,
+      "min": 7.1495408000009775,
+      "max": 8.929955200001132,
+      "population_stddev": 0.7268511431547914,
+      "sample_stddev": 0.8902072098439445
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 11.2580453999999,
+      "min": 10.200363699997979,
+      "max": 12.835435900000448,
+      "population_stddev": 1.0827155606384031,
+      "sample_stddev": 1.326050330067753
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 5.720211100000597,
+        "min": 4.964541599998483,
+        "max": 6.076367699999537,
+        "population_stddev": 0.46356603192590967,
+        "sample_stddev": 0.5677501201526075
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 0.5145377999997436,
+        "min": 0.47154460000092513,
+        "max": 0.6773840999994718,
+        "population_stddev": 0.08865490675735112,
+        "sample_stddev": 0.1085796423747653
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 1.8052284000004875,
+        "min": 1.713454600001569,
+        "max": 2.176203400002123,
+        "population_stddev": 0.2000503639071388,
+        "sample_stddev": 0.2450106572152893
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 1.8052284000004875,
+      "min": 1.713454600001569,
+      "max": 2.176203400002123,
+      "population_stddev": 0.2000503639071388,
+      "sample_stddev": 0.2450106572152893
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "reuse_verified_prepared_snapshot_no_reextraction": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/M04/rep-01/syft-grype",
+      "runs/full-system-01/M04/rep-02/syft-grype",
+      "runs/full-system-01/M04/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "M05",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 99.19047950000095,
+      "min": 95.72996540000167,
+      "max": 123.32413420000012,
+      "population_stddev": 12.273940772483488,
+      "sample_stddev": 15.032446012863272
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 101.58568019999802,
+      "min": 98.24813580000045,
+      "max": 125.6955661000029,
+      "population_stddev": 12.22832427334498,
+      "sample_stddev": 14.976577439492543
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "dashboard": {
+        "n": 3,
+        "median": 0.0016161999992618803,
+        "min": 0.0008054999998421408,
+        "max": 0.0016845000027387869,
+        "population_stddev": 0.00039924099998572496,
+        "sample_stddev": 0.0004889683671817661
+      },
+      "dependency": {
+        "n": 3,
+        "median": 23.35454849999951,
+        "min": 22.451914900000702,
+        "max": 52.352438699999766,
+        "population_stddev": 13.887379190319326,
+        "sample_stddev": 17.00849644041387
+      },
+      "input_unpack": {
+        "n": 3,
+        "median": 1.0286454999986745,
+        "min": 0.7843532999977469,
+        "max": 1.0427057999986573,
+        "population_stddev": 0.11861346432570287,
+        "sample_stddev": 0.1452712321108938
+      },
+      "java_initialization": {
+        "n": 3,
+        "median": 0.0008572999977332074,
+        "min": 0.0005218000005697832,
+        "max": 0.0009123000018007588,
+        "population_stddev": 0.0001725866930319949,
+        "sample_stddev": 0.00021137466716137024
+      },
+      "risk_and_priority": {
+        "n": 3,
+        "median": 0.044028200001775986,
+        "min": 0.04135619999942719,
+        "max": 0.04512830000021495,
+        "population_stddev": 0.0015838961257699103,
+        "sample_stddev": 0.0019398686568537049
+      },
+      "sbom": {
+        "n": 3,
+        "median": 0.03183129999888479,
+        "min": 0.017175100001622923,
+        "max": 0.03909430000203429,
+        "population_stddev": 0.009116570359415273,
+        "sample_stddev": 0.011165472792374431
+      },
+      "security_pipeline": {
+        "n": 3,
+        "median": 67.95795989999897,
+        "min": 67.56147870000132,
+        "max": 72.45888380000179,
+        "population_stddev": 2.2211130845461433,
+        "sample_stddev": 2.7202968590786423
+      },
+      "version_matching": {
+        "n": 3,
+        "median": 0.24076770000829129,
+        "min": 0.18995359999098582,
+        "max": 0.29383700000835233,
+        "population_stddev": 0.04241355150608429,
+        "sample_stddev": 0.051945779684579745
+      },
+      "vulnerability_normalization": {
+        "n": 3,
+        "median": 0.0032171000020753127,
+        "min": 0.0031280000002880115,
+        "max": 0.004968699999153614,
+        "population_stddev": 0.0008474942048905134,
+        "sample_stddev": 0.001037964180973749
+      },
+      "vulnerability_queries": {
+        "n": 3,
+        "median": 67.6174202000002,
+        "min": 67.33065960000022,
+        "max": 72.17560619999858,
+        "population_stddev": 2.219429326279102,
+        "sample_stddev": 2.7182346847764194
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 23.393642800001544,
+      "min": 22.483746199999587,
+      "max": 52.36961380000139,
+      "population_stddev": 13.878840367105461,
+      "sample_stddev": 16.998038560474974
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 3,
+      "median": 0.7033394331509811,
+      "min": 0.5482902486089388,
+      "max": 0.7276465096632373,
+      "population_stddev": 0.07944232847033866,
+      "sample_stddev": 0.0972965843654533
+    },
+    "input_preparation_modes": {
+      "original_API_unpack": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/M05/rep-01/bomerang",
+      "runs/full-system-01/M05/rep-02/bomerang",
+      "runs/full-system-01/M05/rep-03/bomerang"
+    ]
+  },
+  {
+    "id": "M05",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 6.708965099995112,
+      "min": 5.156694499997684,
+      "max": 6.749175299999479,
+      "population_stddev": 0.741406769007789,
+      "sample_stddev": 0.9080341379572981
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 8.402775499998825,
+      "min": 6.598415199998271,
+      "max": 8.4440906000018,
+      "population_stddev": 0.8604869882084556,
+      "sample_stddev": 1.0538770257075007
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 3.8530643999984022,
+        "min": 2.934059700000944,
+        "max": 3.9371962000004714,
+        "population_stddev": 0.4543530976405794,
+        "sample_stddev": 0.5564666261361815
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 1.172584599997208,
+        "min": 0.9767796999985876,
+        "max": 1.2268714999991062,
+        "population_stddev": 0.10741018718641439,
+        "sample_stddev": 0.1315500758917716
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 1.5991842999974324,
+        "min": 1.2458550999981526,
+        "max": 1.6692394000019704,
+        "population_stddev": 0.18529361267953434,
+        "sample_stddev": 0.2269374018308792
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 1.5991842999974324,
+      "min": 1.2458550999981526,
+      "max": 1.6692394000019704,
+      "population_stddev": 0.18529361267953434,
+      "sample_stddev": 0.2269374018308792
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "reuse_verified_prepared_snapshot_no_reextraction": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/M05/rep-01/syft-grype",
+      "runs/full-system-01/M05/rep-02/syft-grype",
+      "runs/full-system-01/M05/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "M06",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 2,
+      "median": 101.5031136000016,
+      "min": 94.91037280000091,
+      "max": 108.09585440000228,
+      "population_stddev": 6.5927408000006835,
+      "sample_stddev": 9.323543452571416
+    },
+    "normal_worker_wall_seconds": {
+      "n": 2,
+      "median": 102.47284935000062,
+      "min": 95.66503860000012,
+      "max": 109.28066010000111,
+      "population_stddev": 6.807810750000499,
+      "sample_stddev": 9.627698292720057
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 2,
+    "source_partial_n": 1,
+    "failed_n": 0,
+    "analysis_partial_n": 1,
+    "standby_excluded_n": 0,
+    "stages": {
+      "dashboard": {
+        "n": 2,
+        "median": 0.0007156999981816625,
+        "min": 0.0005426999996416271,
+        "max": 0.000888699996721698,
+        "population_stddev": 0.00017299999854003545,
+        "sample_stddev": 0.00024465894422584375
+      },
+      "dependency": {
+        "n": 2,
+        "median": 5.360866550001447,
+        "min": 4.787863500001549,
+        "max": 5.933869600001344,
+        "population_stddev": 0.5730030499998975,
+        "sample_stddev": 0.8103486845910037
+      },
+      "input_unpack": {
+        "n": 2,
+        "median": 0.556916249997812,
+        "min": 0.49260859999776585,
+        "max": 0.6212238999978581,
+        "population_stddev": 0.06430765000004612,
+        "sample_stddev": 0.09094475079440739
+      },
+      "java_initialization": {
+        "n": 2,
+        "median": 0.0008064000012382166,
+        "min": 0.0007965000004332978,
+        "max": 0.0008163000020431355,
+        "population_stddev": 9.900000804918818e-06,
+        "sample_stddev": 1.400071540582075e-05
+      },
+      "risk_and_priority": {
+        "n": 2,
+        "median": 0.02549974999965343,
+        "min": 0.018527299998822855,
+        "max": 0.03247220000048401,
+        "population_stddev": 0.006972450000830577,
+        "sample_stddev": 0.0098605333541429
+      },
+      "sbom": {
+        "n": 2,
+        "median": 0.0079334000020026,
+        "min": 0.005262600003334228,
+        "max": 0.010604200000670971,
+        "population_stddev": 0.0026707999986683717,
+        "sample_stddev": 0.0037770815805028553
+      },
+      "security_pipeline": {
+        "n": 2,
+        "median": 93.82846075000089,
+        "min": 88.27862399999867,
+        "max": 99.3782975000031,
+        "population_stddev": 5.549836750002214,
+        "sample_stddev": 7.848654400809751
+      },
+      "version_matching": {
+        "n": 2,
+        "median": 0.542767549999553,
+        "min": 0.48794940001971554,
+        "max": 0.5975856999793905,
+        "population_stddev": 0.05481814997983747,
+        "sample_stddev": 0.07752457116568856
+      },
+      "vulnerability_normalization": {
+        "n": 2,
+        "median": 0.003310750000309781,
+        "min": 0.003257500000472646,
+        "max": 0.003364000000146916,
+        "population_stddev": 5.3249999837134965e-05,
+        "sample_stddev": 7.530687196604136e-05
+      },
+      "vulnerability_queries": {
+        "n": 2,
+        "median": 93.36527835000015,
+        "min": 87.86246630000096,
+        "max": 98.86809039999935,
+        "population_stddev": 5.502812049999193,
+        "sample_stddev": 7.782151432298953
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 2,
+      "median": 5.368799950003449,
+      "min": 4.7931261000048835,
+      "max": 5.944473800002015,
+      "population_stddev": 0.5756738499985659,
+      "sample_stddev": 0.8141257661715066
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 2,
+      "median": 0.9201874793550161,
+      "min": 0.9146335069811637,
+      "max": 0.9257414517288685,
+      "population_stddev": 0.005553972373852356,
+      "sample_stddev": 0.007854503056147495
+    },
+    "input_preparation_modes": {
+      "original_API_unpack": 2
+    },
+    "case_paths": [
+      "runs/full-system-01/M06/rep-01/bomerang",
+      "runs/full-system-01/M06/rep-03/bomerang"
+    ]
+  },
+  {
+    "id": "M06",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 4.248231800000212,
+      "min": 4.00230670000019,
+      "max": 5.183198600003379,
+      "population_stddev": 0.5087181878026953,
+      "sample_stddev": 0.6230499914949743
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 5.003245899999456,
+      "min": 4.565752900001826,
+      "max": 6.15329120000024,
+      "population_stddev": 0.6695174191628768,
+      "sample_stddev": 0.8199880254270662
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 2.50548560000243,
+        "min": 2.427941300000384,
+        "max": 3.083952800003317,
+        "population_stddev": 0.2926865042775235,
+        "sample_stddev": 0.3584662950394293
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 0.5968529999991006,
+        "min": 0.5124442000014824,
+        "max": 0.699910399998771,
+        "population_stddev": 0.07665887594702579,
+        "sample_stddev": 0.09388756516276388
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 1.1458931999986817,
+        "min": 1.0619211999983236,
+        "max": 1.3993354000012914,
+        "population_stddev": 0.1434234553457642,
+        "sample_stddev": 0.1756571413719853
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 1.1458931999986817,
+      "min": 1.0619211999983236,
+      "max": 1.3993354000012914,
+      "population_stddev": 0.1434234553457642,
+      "sample_stddev": 0.1756571413719853
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "reuse_verified_prepared_snapshot_no_reextraction": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/M06/rep-01/syft-grype",
+      "runs/full-system-01/M06/rep-02/syft-grype",
+      "runs/full-system-01/M06/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "M07",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "normal_worker_wall_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 0,
+    "source_partial_n": 0,
+    "failed_n": 3,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {},
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {},
+    "case_paths": []
+  },
+  {
+    "id": "M07",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 10.827520999999251,
+      "min": 10.596788300001208,
+      "max": 10.930596400001377,
+      "population_stddev": 0.1395588145867415,
+      "sample_stddev": 0.1709239424226013
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 16.12365570000111,
+      "min": 15.593239900001208,
+      "max": 16.16746829999829,
+      "population_stddev": 0.2609807826410164,
+      "sample_stddev": 0.3196348750713478
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 3.134320500001195,
+        "min": 3.1095529000012903,
+        "max": 3.143557499999588,
+        "population_stddev": 0.014356837317187978,
+        "sample_stddev": 0.017583462873629357
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 4.725714000000153,
+        "min": 4.703949700000521,
+        "max": 4.900610900000174,
+        "population_stddev": 0.08802666134592722,
+        "sample_stddev": 0.10781020202914861
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 2.895665000000008,
+        "min": 2.761521399999765,
+        "max": 2.980013799999142,
+        "population_stddev": 0.08996799081389813,
+        "sample_stddev": 0.11018783533872734
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 2.895665000000008,
+      "min": 2.761521399999765,
+      "max": 2.980013799999142,
+      "population_stddev": 0.08996799081389813,
+      "sample_stddev": 0.11018783533872734
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "reuse_verified_prepared_snapshot_no_reextraction": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/M07/rep-01/syft-grype",
+      "runs/full-system-01/M07/rep-02/syft-grype",
+      "runs/full-system-01/M07/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "M08",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "normal_worker_wall_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 0,
+    "source_partial_n": 0,
+    "failed_n": 3,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {},
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {},
+    "case_paths": []
+  },
+  {
+    "id": "M08",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 10.47550400000182,
+      "min": 10.409293199998501,
+      "max": 10.552033600000868,
+      "population_stddev": 0.05832425787109852,
+      "sample_stddev": 0.07143233570534843
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 16.129946699998982,
+      "min": 15.918862200000149,
+      "max": 16.16350220000095,
+      "population_stddev": 0.1082853059286391,
+      "sample_stddev": 0.13262187308316997
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 6.211447699999553,
+        "min": 6.1622616999993625,
+        "max": 6.279032400001597,
+        "population_stddev": 0.04786828067078905,
+        "sample_stddev": 0.05862643125388202
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 1.4328733000002103,
+        "min": 1.4032785000017611,
+        "max": 1.4402109000002383,
+        "population_stddev": 0.01596417771260301,
+        "sample_stddev": 0.019552044779494446
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 2.840127899999061,
+        "min": 2.8238454000020283,
+        "max": 2.8437529999973776,
+        "population_stddev": 0.0086575188498912,
+        "sample_stddev": 0.010603251810380257
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 2.840127899999061,
+      "min": 2.8238454000020283,
+      "max": 2.8437529999973776,
+      "population_stddev": 0.0086575188498912,
+      "sample_stddev": 0.010603251810380257
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "reuse_verified_prepared_snapshot_no_reextraction": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/M08/rep-01/syft-grype",
+      "runs/full-system-01/M08/rep-02/syft-grype",
+      "runs/full-system-01/M08/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "M09",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "normal_worker_wall_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 0,
+    "source_partial_n": 0,
+    "failed_n": 3,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {},
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {},
+    "case_paths": []
+  },
+  {
+    "id": "M09",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 77.58400650000112,
+      "min": 64.21242820000043,
+      "max": 81.3493301999988,
+      "population_stddev": 7.353383038184698,
+      "sample_stddev": 9.00601816339461
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 121.57039179999992,
+      "min": 101.93263429999934,
+      "max": 130.96833739999784,
+      "population_stddev": 12.096992076272569,
+      "sample_stddev": 14.81572900467952
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 43.88455530000283,
+        "min": 35.97020319999865,
+        "max": 44.62332470000183,
+        "population_stddev": 3.916620724312574,
+        "sample_stddev": 4.796861145287836
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 16.088341599999694,
+        "min": 12.62324499999886,
+        "max": 16.95651530000032,
+        "population_stddev": 1.8719523828697273,
+        "sample_stddev": 2.292664080408963
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 17.6111095999986,
+        "min": 15.61898000000292,
+        "max": 19.769490199996653,
+        "population_stddev": 1.6948917395082237,
+        "sample_stddev": 2.075809965526666
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 17.6111095999986,
+      "min": 15.61898000000292,
+      "max": 19.769490199996653,
+      "population_stddev": 1.6948917395082237,
+      "sample_stddev": 2.075809965526666
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "reuse_verified_prepared_snapshot_no_reextraction": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/M09/rep-01/syft-grype",
+      "runs/full-system-01/M09/rep-02/syft-grype",
+      "runs/full-system-01/M09/rep-03/syft-grype"
+    ]
+  },
+  {
+    "id": "M10",
+    "system": "bomerang",
+    "normal_pipeline_boundary_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "normal_worker_wall_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 0,
+    "source_partial_n": 0,
+    "failed_n": 3,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {},
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {},
+    "case_paths": []
+  },
+  {
+    "id": "M10",
+    "system": "syft-grype",
+    "normal_pipeline_boundary_seconds": {
+      "n": 3,
+      "median": 32.22469039999487,
+      "min": 32.203638700004376,
+      "max": 32.65553490000093,
+      "population_stddev": 0.20824140180443554,
+      "sample_stddev": 0.2550425888713776
+    },
+    "normal_worker_wall_seconds": {
+      "n": 3,
+      "median": 54.433138500000496,
+      "min": 54.0488222999993,
+      "max": 55.51726730000155,
+      "population_stddev": 0.6217685273660649,
+      "sample_stddev": 0.7615078150842889
+    },
+    "all_attempt_n": 3,
+    "main_attempt_n": 3,
+    "additional_n": 0,
+    "normal_n": 3,
+    "source_partial_n": 0,
+    "failed_n": 0,
+    "analysis_partial_n": 0,
+    "standby_excluded_n": 0,
+    "stages": {
+      "grype_vulnerability": {
+        "n": 3,
+        "median": 5.741502999997465,
+        "min": 5.647705100000167,
+        "max": 5.824669100002211,
+        "population_stddev": 0.07228869861774631,
+        "sample_stddev": 0.08853521289165704
+      },
+      "input_preparation": {
+        "n": 3,
+        "median": 18.669348100000207,
+        "min": 18.57664670000304,
+        "max": 19.29862140000114,
+        "population_stddev": 0.3207328246190181,
+        "sample_stddev": 0.39281588203908036
+      },
+      "syft_analysis_and_sbom": {
+        "n": 3,
+        "median": 7.802322899999126,
+        "min": 7.709208399999625,
+        "max": 7.813839299997198,
+        "population_stddev": 0.046845565203804354,
+        "sample_stddev": 0.05737386573079966
+      }
+    },
+    "dependency_plus_SBOM_candidate_seconds": {
+      "n": 3,
+      "median": 7.802322899999126,
+      "min": 7.709208399999625,
+      "max": 7.813839299997198,
+      "population_stddev": 0.046845565203804354,
+      "sample_stddev": 0.05737386573079966
+    },
+    "strictly_comparable_stage_claim": false,
+    "lookup_share_of_API": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null,
+      "sample_stddev": null
+    },
+    "input_preparation_modes": {
+      "reuse_verified_prepared_snapshot_no_reextraction": 3
+    },
+    "case_paths": [
+      "runs/full-system-01/M10/rep-01/syft-grype",
+      "runs/full-system-01/M10/rep-02/syft-grype",
+      "runs/full-system-01/M10/rep-03/syft-grype"
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "actual": {
+    "initial": 20,
+    "search": 1,
+    "no_match": 0,
+    "java": 5,
+    "java_failure": 1,
+    "all_failure": 7,
+    "numeric_sort_asc": "0",
+    "numeric_sort_desc": "266",
+    "failed_input_NA": "N/A",
+    "loaded_figures": 8,
+    "final_rows": 20
+  },
+  "expected": {
+    "initial": 20,
+    "search": 1,
+    "no_match": 0,
+    "java": 5,
+    "java_failure": 1,
+    "all_failure": 7,
+    "numeric_sort_asc": "0",
+    "numeric_sort_desc": "266",
+    "failed_input_NA": "N/A",
+    "loaded_figures": 8,
+    "final_rows": 20
+  },
+  "browser": "local isolated Edge headless",
+  "screenshots_taken": 0,
+  "external_service_tested": false
+}

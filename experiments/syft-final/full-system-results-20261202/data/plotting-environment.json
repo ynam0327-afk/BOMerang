@@ -1,0 +1,8 @@
+{
+  "matplotlib": "3.11.2",
+  "numpy": "2.5.5",
+  "SVG_figures": 8,
+  "new_png_figures": 0,
+  "private_visual_review_png": 1,
+  "source_measurement_environment_changed": false
+}

@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "P01",
+    "repeat": 1,
+    "case": "runs/full-system-01/P01/rep-01/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 29.445534299999053,
+    "security_query_inclusive_seconds": 28.46838939999907,
+    "hosts": {
+      "api.osv.dev": {
+        "request_n": 7,
+        "observed_call_wall_seconds_sum": 8.551778200002445,
+        "error_n": 0,
+        "status_counts": {
+          "200": 7
+        }
+      },
+      "services.nvd.nist.gov": {
+        "request_n": 4,
+        "observed_call_wall_seconds_sum": 6.9452184999991005,
+        "error_n": 0,
+        "status_counts": {
+          "200": 4
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "P01",
+    "repeat": 2,
+    "case": "runs/full-system-01/P01/rep-02/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 29.345055000001594,
+    "security_query_inclusive_seconds": 28.74066529999982,
+    "hosts": {
+      "api.osv.dev": {
+        "request_n": 7,
+        "observed_call_wall_seconds_sum": 8.899274400002469,
+        "error_n": 0,
+        "status_counts": {
+          "200": 7
+        }
+      },
+      "services.nvd.nist.gov": {
+        "request_n": 4,
+        "observed_call_wall_seconds_sum": 8.433222500001648,
+        "error_n": 0,
+        "status_counts": {
+          "200": 4
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "P01",
+    "repeat": 3,
+    "case": "runs/full-system-01/P01/rep-03/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 30.70720910000091,
+    "security_query_inclusive_seconds": 30.070563799999945,
+    "hosts": {
+      "api.osv.dev": {
+        "request_n": 7,
+        "observed_call_wall_seconds_sum": 10.262612000000445,
+        "error_n": 0,
+        "status_counts": {
+          "200": 7
+        }
+      },
+      "services.nvd.nist.gov": {
+        "request_n": 4,
+        "observed_call_wall_seconds_sum": 6.513948299998447,
+        "error_n": 0,
+        "status_counts": {
+          "200": 4
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "P02",
+    "repeat": 1,
+    "case": "runs/full-system-01/P02/rep-01/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 228.2992608000004,
+    "security_query_inclusive_seconds": 115.33061830000042,
+    "hosts": {
+      "pypi.org": {
+        "request_n": 107,
+        "observed_call_wall_seconds_sum": 111.12553080000544,
+        "error_n": 0,
+        "status_counts": {
+          "200": 107
+        }
+      },
+      "api.osv.dev": {
+        "request_n": 60,
+        "observed_call_wall_seconds_sum": 71.8900937999988,
+        "error_n": 0,
+        "status_counts": {
+          "200": 60
+        }
+      },
+      "services.nvd.nist.gov": {
+        "request_n": 10,
+        "observed_call_wall_seconds_sum": 17.233593799999653,
+        "error_n": 0,
+        "status_counts": {
+          "200": 10
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "P02",
+    "repeat": 2,
+    "case": "runs/full-system-01/P02/rep-02/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 188.36751340000046,
+    "security_query_inclusive_seconds": 116.05412980000074,
+    "hosts": {
+      "pypi.org": {
+        "request_n": 107,
+        "observed_call_wall_seconds_sum": 70.53751440000087,
+        "error_n": 0,
+        "status_counts": {
+          "200": 107
+        }
+      },
+      "api.osv.dev": {
+        "request_n": 60,
+        "observed_call_wall_seconds_sum": 72.59041859999888,
+        "error_n": 0,
+        "status_counts": {
+          "200": 60
+        }
+      },
+      "services.nvd.nist.gov": {
+        "request_n": 10,
+        "observed_call_wall_seconds_sum": 15.699949699997887,
+        "error_n": 0,
+        "status_counts": {
+          "200": 10
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "P02",
+    "repeat": 3,
+    "case": "runs/full-system-01/P02/rep-03/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 184.1029709000013,
+    "security_query_inclusive_seconds": 104.69715999999971,
+    "hosts": {
+      "pypi.org": {
+        "request_n": 107,
+        "observed_call_wall_seconds_sum": 77.71227119999276,
+        "error_n": 0,
+        "status_counts": {
+          "200": 107
+        }
+      },
+      "api.osv.dev": {
+        "request_n": 60,
+        "observed_call_wall_seconds_sum": 61.14910140000029,
+        "error_n": 0,
+        "status_counts": {
+          "200": 60
+        }
+      },
+      "services.nvd.nist.gov": {
+        "request_n": 10,
+        "observed_call_wall_seconds_sum": 15.315043000000514,
+        "error_n": 0,
+        "status_counts": {
+          "200": 10
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "P03",
+    "repeat": 1,
+    "case": "runs/full-system-01/P03/rep-01/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 0.5423735999993369,
+    "security_query_inclusive_seconds": 0.0002848999993148027,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "P03",
+    "repeat": 2,
+    "case": "runs/full-system-01/P03/rep-02/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 0.539542700000311,
+    "security_query_inclusive_seconds": 0.0002696999999898253,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "P03",
+    "repeat": 3,
+    "case": "runs/full-system-01/P03/rep-03/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 0.5242177999989508,
+    "security_query_inclusive_seconds": 0.0002946999993582722,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "P04",
+    "repeat": 1,
+    "case": "runs/full-system-01/P04/rep-01/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 37.81600629999957,
+    "security_query_inclusive_seconds": 36.776963700000124,
+    "hosts": {
+      "api.osv.dev": {
+        "request_n": 42,
+        "observed_call_wall_seconds_sum": 36.664157900000646,
+        "error_n": 0,
+        "status_counts": {
+          "200": 42
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "P04",
+    "repeat": 2,
+    "case": "runs/full-system-01/P04/rep-02/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 42.440115699999296,
+    "security_query_inclusive_seconds": 41.31626089999918,
+    "hosts": {
+      "api.osv.dev": {
+        "request_n": 42,
+        "observed_call_wall_seconds_sum": 41.204503199998726,
+        "error_n": 0,
+        "status_counts": {
+          "200": 42
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "P04",
+    "repeat": 3,
+    "case": "runs/full-system-01/P04/rep-03/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 49.574162400000205,
+    "security_query_inclusive_seconds": 48.299844799999846,
+    "hosts": {
+      "api.osv.dev": {
+        "request_n": 42,
+        "observed_call_wall_seconds_sum": 48.182854500008034,
+        "error_n": 0,
+        "status_counts": {
+          "200": 42
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "P05",
+    "repeat": 1,
+    "case": "runs/full-system-01/P05/rep-01/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 2.817137099998945,
+    "security_query_inclusive_seconds": 0.00033970000004046597,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "P05",
+    "repeat": 2,
+    "case": "runs/full-system-01/P05/rep-02/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 2.6115317000003415,
+    "security_query_inclusive_seconds": 0.0005937999994785059,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "P05",
+    "repeat": 3,
+    "case": "runs/full-system-01/P05/rep-03/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 2.463109300000724,
+    "security_query_inclusive_seconds": 0.0003727999992406694,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "J01",
+    "repeat": 1,
+    "case": "runs/full-system-01/J01/rep-01/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 3.4962752999999793,
+    "security_query_inclusive_seconds": 2.1142858999992313,
+    "hosts": {
+      "api.osv.dev": {
+        "request_n": 2,
+        "observed_call_wall_seconds_sum": 2.1067868000009184,
+        "error_n": 0,
+        "status_counts": {
+          "200": 2
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "J01",
+    "repeat": 2,
+    "case": "runs/full-system-01/J01/rep-02/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 3.5974861000013334,
+    "security_query_inclusive_seconds": 2.289838700000473,
+    "hosts": {
+      "api.osv.dev": {
+        "request_n": 2,
+        "observed_call_wall_seconds_sum": 2.2836004000000685,
+        "error_n": 0,
+        "status_counts": {
+          "200": 2
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "J01",
+    "repeat": 3,
+    "case": "runs/full-system-01/J01/rep-03/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 3.3967139000014868,
+    "security_query_inclusive_seconds": 1.9473163999991812,
+    "hosts": {
+      "api.osv.dev": {
+        "request_n": 2,
+        "observed_call_wall_seconds_sum": 1.940417100000559,
+        "error_n": 0,
+        "status_counts": {
+          "200": 2
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "J02",
+    "repeat": 1,
+    "case": "runs/full-system-01/J02/rep-01/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 3.8579372000003787,
+    "security_query_inclusive_seconds": 1.8007735999999568,
+    "hosts": {
+      "api.osv.dev": {
+        "request_n": 2,
+        "observed_call_wall_seconds_sum": 1.7939714999993157,
+        "error_n": 0,
+        "status_counts": {
+          "200": 2
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "J02",
+    "repeat": 2,
+    "case": "runs/full-system-01/J02/rep-02/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 5.316289999998844,
+    "security_query_inclusive_seconds": 2.162532700000156,
+    "hosts": {
+      "api.osv.dev": {
+        "request_n": 2,
+        "observed_call_wall_seconds_sum": 2.154070299999148,
+        "error_n": 0,
+        "status_counts": {
+          "200": 2
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "J02",
+    "repeat": 3,
+    "case": "runs/full-system-01/J02/rep-03/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 4.823196600000301,
+    "security_query_inclusive_seconds": 2.8681945000007545,
+    "hosts": {
+      "api.osv.dev": {
+        "request_n": 2,
+        "observed_call_wall_seconds_sum": 2.862558800001352,
+        "error_n": 0,
+        "status_counts": {
+          "200": 2
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "J03",
+    "repeat": 1,
+    "case": "runs/full-system-01/J03/rep-01/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 9.634001799999169,
+    "security_query_inclusive_seconds": 0.0011794000001827953,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "J03",
+    "repeat": 2,
+    "case": "runs/full-system-01/J03/rep-02/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 10.463171200000943,
+    "security_query_inclusive_seconds": 0.001274300000659423,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "J03",
+    "repeat": 3,
+    "case": "runs/full-system-01/J03/rep-03/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 11.116563199999291,
+    "security_query_inclusive_seconds": 0.0011365999998815823,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "J04",
+    "repeat": 1,
+    "case": "runs/full-system-01/J04/rep-01/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 29.29262850000123,
+    "security_query_inclusive_seconds": 0.0016107999999803724,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "J04",
+    "repeat": 2,
+    "case": "runs/full-system-01/J04/rep-02/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 34.69973369999934,
+    "security_query_inclusive_seconds": 0.00068950000058976,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "J04",
+    "repeat": 3,
+    "case": "runs/full-system-01/J04/rep-03/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 30.522574599999643,
+    "security_query_inclusive_seconds": 0.0005682999999407912,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "J05",
+    "repeat": 1,
+    "case": "runs/full-system-01/J05/rep-01/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 8.17758859999958,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "J05",
+    "repeat": 2,
+    "case": "runs/full-system-01/J05/rep-02/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 4.185568700000658,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "J05",
+    "repeat": 3,
+    "case": "runs/full-system-01/J05/rep-03/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 5.822387099999105,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M01",
+    "repeat": 1,
+    "case": "runs/full-system-01/M01/rep-01/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 5.883846299999277,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M01",
+    "repeat": 2,
+    "case": "runs/full-system-01/M01/rep-02/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 6.271598899998935,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M01",
+    "repeat": 3,
+    "case": "runs/full-system-01/M01/rep-03/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 5.435629899999185,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M02",
+    "repeat": 1,
+    "case": "runs/full-system-01/M02/rep-01/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 4.950421699999424,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M02",
+    "repeat": 2,
+    "case": "runs/full-system-01/M02/rep-02/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 7.5102808000010555,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M02",
+    "repeat": 3,
+    "case": "runs/full-system-01/M02/rep-03/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 5.596476599999733,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M03",
+    "repeat": 1,
+    "case": "runs/full-system-01/M03/rep-01/bomerang",
+    "status": "failed",
+    "normal_timing_eligible": false,
+    "api_seconds": 601.6029397000002,
+    "security_query_inclusive_seconds": null,
+    "hosts": {
+      "pypi.org": {
+        "request_n": 191,
+        "observed_call_wall_seconds_sum": 37.520491499988566,
+        "error_n": 0,
+        "status_counts": {
+          "200": 191
+        }
+      },
+      "api.osv.dev": {
+        "request_n": 132,
+        "observed_call_wall_seconds_sum": 86.53944720000072,
+        "error_n": 0,
+        "status_counts": {
+          "200": 132
+        }
+      },
+      "services.nvd.nist.gov": {
+        "request_n": 82,
+        "observed_call_wall_seconds_sum": 188.99687109999832,
+        "error_n": 1,
+        "status_counts": {
+          "200": 81,
+          "TimeoutError": 1
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M03",
+    "repeat": 2,
+    "case": "runs/full-system-01/M03/rep-02/bomerang",
+    "status": "partial_service_failure",
+    "normal_timing_eligible": false,
+    "api_seconds": 78.67658859999938,
+    "security_query_inclusive_seconds": 48.61002290000033,
+    "hosts": {
+      "pypi.org": {
+        "request_n": 191,
+        "observed_call_wall_seconds_sum": 24.55925350002508,
+        "error_n": 0,
+        "status_counts": {
+          "200": 191
+        }
+      },
+      "api.osv.dev": {
+        "request_n": 135,
+        "observed_call_wall_seconds_sum": 13.9106568999905,
+        "error_n": 121,
+        "status_counts": {
+          "200": 14,
+          "ConnectionResetError": 1,
+          "URLError": 120
+        }
+      },
+      "services.nvd.nist.gov": {
+        "request_n": 6,
+        "observed_call_wall_seconds_sum": 15.60355680000066,
+        "error_n": 0,
+        "status_counts": {
+          "200": 6
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M03",
+    "repeat": 3,
+    "case": "runs/full-system-01/M03/rep-03/bomerang",
+    "status": "partial_service_failure",
+    "normal_timing_eligible": false,
+    "api_seconds": 565.3966841000001,
+    "security_query_inclusive_seconds": 551.0509801000007,
+    "hosts": {
+      "pypi.org": {
+        "request_n": 191,
+        "observed_call_wall_seconds_sum": 10.272060599992983,
+        "error_n": 0,
+        "status_counts": {
+          "200": 191
+        }
+      },
+      "api.osv.dev": {
+        "request_n": 135,
+        "observed_call_wall_seconds_sum": 76.63536769998791,
+        "error_n": 0,
+        "status_counts": {
+          "200": 135
+        }
+      },
+      "services.nvd.nist.gov": {
+        "request_n": 83,
+        "observed_call_wall_seconds_sum": 81.72066050000831,
+        "error_n": 1,
+        "status_counts": {
+          "200": 82,
+          "TimeoutError": 1
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M04",
+    "repeat": 1,
+    "case": "runs/full-system-01/M04/rep-01/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 210.15484579999975,
+    "security_query_inclusive_seconds": 146.67268469999908,
+    "hosts": {
+      "pypi.org": {
+        "request_n": 511,
+        "observed_call_wall_seconds_sum": 54.534394600006635,
+        "error_n": 0,
+        "status_counts": {
+          "200": 511
+        }
+      },
+      "api.osv.dev": {
+        "request_n": 269,
+        "observed_call_wall_seconds_sum": 145.9256927999886,
+        "error_n": 0,
+        "status_counts": {
+          "200": 269
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M04",
+    "repeat": 2,
+    "case": "runs/full-system-01/M04/rep-02/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": false,
+    "api_seconds": 10278.678402799998,
+    "security_query_inclusive_seconds": 10244.886659599999,
+    "hosts": {
+      "pypi.org": {
+        "request_n": 511,
+        "observed_call_wall_seconds_sum": 23.87874650001322,
+        "error_n": 0,
+        "status_counts": {
+          "200": 511
+        }
+      },
+      "api.osv.dev": {
+        "request_n": 269,
+        "observed_call_wall_seconds_sum": 10244.074352300015,
+        "error_n": 0,
+        "status_counts": {
+          "200": 269
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M04",
+    "repeat": 3,
+    "case": "runs/full-system-01/M04/rep-03/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 200.86377410000205,
+    "security_query_inclusive_seconds": 143.26232150000214,
+    "hosts": {
+      "pypi.org": {
+        "request_n": 511,
+        "observed_call_wall_seconds_sum": 46.14404099998501,
+        "error_n": 0,
+        "status_counts": {
+          "200": 511
+        }
+      },
+      "api.osv.dev": {
+        "request_n": 269,
+        "observed_call_wall_seconds_sum": 142.1724720000093,
+        "error_n": 0,
+        "status_counts": {
+          "200": 269
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M04",
+    "repeat": "extra-01",
+    "case": "runs/M04-clean-replacement-01/attempt-01/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 198.55979469999875,
+    "security_query_inclusive_seconds": 141.6393207000001,
+    "hosts": {
+      "pypi.org": {
+        "request_n": 511,
+        "observed_call_wall_seconds_sum": 46.121449099995516,
+        "error_n": 0,
+        "status_counts": {
+          "200": 511
+        }
+      },
+      "api.osv.dev": {
+        "request_n": 269,
+        "observed_call_wall_seconds_sum": 140.61669289999918,
+        "error_n": 0,
+        "status_counts": {
+          "200": 269
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M05",
+    "repeat": 1,
+    "case": "runs/full-system-01/M05/rep-01/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 123.32413420000012,
+    "security_query_inclusive_seconds": 67.6174202000002,
+    "hosts": {
+      "pypi.org": {
+        "request_n": 203,
+        "observed_call_wall_seconds_sum": 46.323190400016756,
+        "error_n": 0,
+        "status_counts": {
+          "200": 203
+        }
+      },
+      "api.osv.dev": {
+        "request_n": 122,
+        "observed_call_wall_seconds_sum": 64.02607890000581,
+        "error_n": 0,
+        "status_counts": {
+          "200": 122
+        }
+      },
+      "services.nvd.nist.gov": {
+        "request_n": 2,
+        "observed_call_wall_seconds_sum": 1.5375282000022708,
+        "error_n": 0,
+        "status_counts": {
+          "200": 2
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M05",
+    "repeat": 2,
+    "case": "runs/full-system-01/M05/rep-02/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 95.72996540000167,
+    "security_query_inclusive_seconds": 67.33065960000022,
+    "hosts": {
+      "pypi.org": {
+        "request_n": 203,
+        "observed_call_wall_seconds_sum": 16.73544409998067,
+        "error_n": 0,
+        "status_counts": {
+          "200": 203
+        }
+      },
+      "api.osv.dev": {
+        "request_n": 122,
+        "observed_call_wall_seconds_sum": 63.64147470000535,
+        "error_n": 0,
+        "status_counts": {
+          "200": 122
+        }
+      },
+      "services.nvd.nist.gov": {
+        "request_n": 2,
+        "observed_call_wall_seconds_sum": 1.5876405999988492,
+        "error_n": 0,
+        "status_counts": {
+          "200": 2
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M05",
+    "repeat": 3,
+    "case": "runs/full-system-01/M05/rep-03/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 99.19047950000095,
+    "security_query_inclusive_seconds": 72.17560619999858,
+    "hosts": {
+      "pypi.org": {
+        "request_n": 203,
+        "observed_call_wall_seconds_sum": 15.642279499985307,
+        "error_n": 0,
+        "status_counts": {
+          "200": 203
+        }
+      },
+      "api.osv.dev": {
+        "request_n": 122,
+        "observed_call_wall_seconds_sum": 68.4698499999904,
+        "error_n": 0,
+        "status_counts": {
+          "200": 122
+        }
+      },
+      "services.nvd.nist.gov": {
+        "request_n": 2,
+        "observed_call_wall_seconds_sum": 1.565193399994314,
+        "error_n": 0,
+        "status_counts": {
+          "200": 2
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M06",
+    "repeat": 1,
+    "case": "runs/full-system-01/M06/rep-01/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 108.09585440000228,
+    "security_query_inclusive_seconds": 98.86809039999935,
+    "hosts": {
+      "api.osv.dev": {
+        "request_n": 13,
+        "observed_call_wall_seconds_sum": 18.054625099997793,
+        "error_n": 0,
+        "status_counts": {
+          "200": 13
+        }
+      },
+      "services.nvd.nist.gov": {
+        "request_n": 15,
+        "observed_call_wall_seconds_sum": 12.324949300000299,
+        "error_n": 0,
+        "status_counts": {
+          "200": 15
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M06",
+    "repeat": 2,
+    "case": "runs/full-system-01/M06/rep-02/bomerang",
+    "status": "partial_service_failure",
+    "normal_timing_eligible": false,
+    "api_seconds": 105.83700239999962,
+    "security_query_inclusive_seconds": 97.39830250000159,
+    "hosts": {
+      "api.osv.dev": {
+        "request_n": 13,
+        "observed_call_wall_seconds_sum": 7.105557400005637,
+        "error_n": 0,
+        "status_counts": {
+          "200": 13
+        }
+      },
+      "services.nvd.nist.gov": {
+        "request_n": 15,
+        "observed_call_wall_seconds_sum": 27.776661400002922,
+        "error_n": 1,
+        "status_counts": {
+          "200": 14,
+          "TimeoutError": 1
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M06",
+    "repeat": 3,
+    "case": "runs/full-system-01/M06/rep-03/bomerang",
+    "status": "completed",
+    "normal_timing_eligible": true,
+    "api_seconds": 94.91037280000091,
+    "security_query_inclusive_seconds": 87.86246630000096,
+    "hosts": {
+      "api.osv.dev": {
+        "request_n": 13,
+        "observed_call_wall_seconds_sum": 6.981593699994846,
+        "error_n": 0,
+        "status_counts": {
+          "200": 13
+        }
+      },
+      "services.nvd.nist.gov": {
+        "request_n": 15,
+        "observed_call_wall_seconds_sum": 12.59939630000008,
+        "error_n": 0,
+        "status_counts": {
+          "200": 15
+        }
+      }
+    },
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M07",
+    "repeat": 1,
+    "case": "runs/full-system-01/M07/rep-01/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 3.2247318000008818,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M07",
+    "repeat": 2,
+    "case": "runs/full-system-01/M07/rep-02/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 3.2430982000005315,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M07",
+    "repeat": 3,
+    "case": "runs/full-system-01/M07/rep-03/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 3.2622833999994327,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M08",
+    "repeat": 1,
+    "case": "runs/full-system-01/M08/rep-01/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 0.268676299998333,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M08",
+    "repeat": 2,
+    "case": "runs/full-system-01/M08/rep-02/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 0.21618319999834057,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M08",
+    "repeat": 3,
+    "case": "runs/full-system-01/M08/rep-03/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 0.22271770000224933,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M09",
+    "repeat": 1,
+    "case": "runs/full-system-01/M09/rep-01/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 0.1344377000023087,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M09",
+    "repeat": 2,
+    "case": "runs/full-system-01/M09/rep-02/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 0.1310609000029217,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M09",
+    "repeat": 3,
+    "case": "runs/full-system-01/M09/rep-03/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 0.142189000001963,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M10",
+    "repeat": 1,
+    "case": "runs/full-system-01/M10/rep-01/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 0.9896096000011312,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M10",
+    "repeat": 2,
+    "case": "runs/full-system-01/M10/rep-02/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 0.8313715999975102,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  },
+  {
+    "id": "M10",
+    "repeat": 3,
+    "case": "runs/full-system-01/M10/rep-03/bomerang",
+    "status": "upload_limit_exceeded",
+    "normal_timing_eligible": false,
+    "api_seconds": 0.8711035000014817,
+    "security_query_inclusive_seconds": null,
+    "hosts": {},
+    "interpretation": "sum of observed completed HTTP calls; not whole engine duration; client throttle/scheduling and unfinished requests are not fully included"
+  }
+]

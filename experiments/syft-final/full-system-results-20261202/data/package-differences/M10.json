@@ -1,0 +1,13 @@
+{
+  "id": "M10",
+  "representative_pair": {
+    "a": null,
+    "b": "runs/full-system-01/M10/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "comparable": false,
+  "graph_name": null,
+  "graph_name_version_frozen": null,
+  "observed_all_layers_name": null
+}

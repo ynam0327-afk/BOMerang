@@ -1,5 +1,7 @@
 # BOMerang 20개 비교실험 준비 공유본
 
+> 후속 자료: [전체 시스템 비교실험 결과와 팀 전달 안내](full-system-results-20261202/README.md). 아래 내용은 기존 준비 단계의 기록입니다.
+
 [TEAM-HANDOFF.md](TEAM-HANDOFF.md)가 팀 전달 문서다. [GROUND-TRUTH-PLAN.md](GROUND-TRUTH-PLAN.md)는 20개별 정답 확보 계획이며 [protocol.md](protocol.md)는 평가 기준이다. `repositories.json/csv`의 20개 전체 SHA·ZIP 해시와 `commands/scopes/<ID>.json`의 포함/제외 파일·선언 해시는 기존 준비 단계 그대로다.
 
 ## 확보 상태

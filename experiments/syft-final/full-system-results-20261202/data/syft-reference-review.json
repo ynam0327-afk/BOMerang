@@ -1,0 +1,401 @@
+[
+  {
+    "id": "M02",
+    "repeat": 3,
+    "reference": "1b19b0a3a5c0dacc",
+    "raw_target_id": "1b19b0a3a5c0dacc",
+    "reference_defined": false,
+    "raw_artifact_exact_target_present": false,
+    "raw_relationship_n": 28,
+    "raw_relationship_types": {
+      "dependency-of": 28
+    },
+    "cdx_affected_dependency_nodes": [
+      {
+        "ref": "1b19b0a3a5c0dacc",
+        "dependsOn": [
+          "pkg:maven/com.fasterxml.jackson.module/jackson-module-scala_2.12@%40jackson.version%40?package-id=135300b27d8c6866",
+          "pkg:maven/com.google.api-client/google-api-client@%40google-api-client.version%40?package-id=dddda78b7df4d773",
+          "pkg:maven/com.google.apis/google-api-services-bigquery@%40bigquery.version%40?package-id=a60449ed265ce9df",
+          "pkg:maven/com.google.apis/google-api-services-pubsub@%40pubsub.version%40?package-id=7e0bb77e2bf42bd4",
+          "pkg:maven/com.google.http-client/google-http-client?package-id=16f8b2a61d31d982",
+          "pkg:maven/joda-time/joda-time@%40joda.version%40?package-id=705a7020ffc203f4",
+          "pkg:maven/junit/junit@%40junit.version%40?package-id=f7488840f2f9de11",
+          "pkg:maven/org.apache.beam/%40flink.artifact.name%40?package-id=8a24be177fbf519b",
+          "pkg:maven/org.apache.beam/beam-runners-direct-java?package-id=2038113a1c3227a3",
+          "pkg:maven/org.apache.beam/beam-runners-direct-java@%40project.version%40?package-id=e9f6d82a433b65cb",
+          "pkg:maven/org.apache.beam/beam-runners-google-cloud-dataflow-java?package-id=7606c1b19d0c544b",
+          "pkg:maven/org.apache.beam/beam-runners-jet?package-id=6c103d59d0c68eed",
+          "pkg:maven/org.apache.beam/beam-runners-portability-java?package-id=30c7f22af3083fb5",
+          "pkg:maven/org.apache.beam/beam-runners-spark-3?package-id=9f6a33d197e3a045",
+          "pkg:maven/org.apache.beam/beam-sdks-java-core?package-id=8afab59136a6257f",
+          "pkg:maven/org.apache.beam/beam-sdks-java-core@%40project.version%40?package-id=504464dadcc15df7",
+          "pkg:maven/org.apache.beam/beam-sdks-java-extensions-python@%40project.version%40?package-id=84d8d1d95ecf9633",
+          "pkg:maven/org.apache.beam/beam-sdks-java-io-components@%40project.version%40?package-id=2a20f71e19eb8b3d",
+          "pkg:maven/org.apache.beam/beam-sdks-java-io-google-cloud-platform?package-id=ebfe51f9f6d471f9",
+          "pkg:maven/org.apache.beam/beam-sdks-java-io-hadoop-file-system?package-id=063ef2334da2090f",
+          "pkg:maven/org.apache.beam/beam-sdks-java-io-kafka?package-id=e1a52787289da9f2",
+          "pkg:maven/org.apache.kafka/kafka-clients@%40kafka.version%40?package-id=9cc84e49dcce2df1",
+          "pkg:maven/org.apache.spark/spark-streaming_2.12?package-id=e725ea239e0f037e",
+          "pkg:maven/org.hamcrest/hamcrest-core@%40hamcrest.version%40?package-id=db6e8c5daec9deb8",
+          "pkg:maven/org.hamcrest/hamcrest-library@%40hamcrest.version%40?package-id=504ec3764f2cef25",
+          "pkg:maven/org.mockito/mockito-core@%40mockito.version%40?package-id=2d632f05459aefb6",
+          "pkg:maven/org.slf4j/slf4j-api@%40slf4j.version%40?package-id=d91820888706a89d",
+          "pkg:maven/org.slf4j/slf4j-jdk14@%40slf4j.version%40?package-id=5a73cf029cf29cd0"
+        ]
+      }
+    ],
+    "schema_valid": true,
+    "reference_integrity_valid": false,
+    "raw_artifact_rows": 5375,
+    "cdx_component_rows": 5763,
+    "grype_match_rows": 27,
+    "grype_matches_exact_missing_identity": 0,
+    "package_count_effect": "published package counts use actual artifacts/components, never dependency refs; absent refs are not inserted as detected packages",
+    "grype_impact": "observed CLI completed; missing-target vulnerability effect cannot be quantified without independent identity/truth or counterfactual execution; no claim of no effect",
+    "attribution": "observed Syft JSON relationship endpoints already lack artifact identity; exact project-root omission vs conversion root-reference mechanism remains unverified; do not assert upstream defect",
+    "source_case": "runs/full-system-01/M02/rep-03/syft-grype"
+  },
+  {
+    "id": "M02",
+    "repeat": 2,
+    "reference": "1b19b0a3a5c0dacc",
+    "raw_target_id": "1b19b0a3a5c0dacc",
+    "reference_defined": false,
+    "raw_artifact_exact_target_present": false,
+    "raw_relationship_n": 28,
+    "raw_relationship_types": {
+      "dependency-of": 28
+    },
+    "cdx_affected_dependency_nodes": [
+      {
+        "ref": "1b19b0a3a5c0dacc",
+        "dependsOn": [
+          "pkg:maven/com.fasterxml.jackson.module/jackson-module-scala_2.12@%40jackson.version%40?package-id=135300b27d8c6866",
+          "pkg:maven/com.google.api-client/google-api-client@%40google-api-client.version%40?package-id=dddda78b7df4d773",
+          "pkg:maven/com.google.apis/google-api-services-bigquery@%40bigquery.version%40?package-id=a60449ed265ce9df",
+          "pkg:maven/com.google.apis/google-api-services-pubsub@%40pubsub.version%40?package-id=7e0bb77e2bf42bd4",
+          "pkg:maven/com.google.http-client/google-http-client?package-id=16f8b2a61d31d982",
+          "pkg:maven/joda-time/joda-time@%40joda.version%40?package-id=705a7020ffc203f4",
+          "pkg:maven/junit/junit@%40junit.version%40?package-id=f7488840f2f9de11",
+          "pkg:maven/org.apache.beam/%40flink.artifact.name%40?package-id=8a24be177fbf519b",
+          "pkg:maven/org.apache.beam/beam-runners-direct-java?package-id=2038113a1c3227a3",
+          "pkg:maven/org.apache.beam/beam-runners-direct-java@%40project.version%40?package-id=e9f6d82a433b65cb",
+          "pkg:maven/org.apache.beam/beam-runners-google-cloud-dataflow-java?package-id=7606c1b19d0c544b",
+          "pkg:maven/org.apache.beam/beam-runners-jet?package-id=6c103d59d0c68eed",
+          "pkg:maven/org.apache.beam/beam-runners-portability-java?package-id=30c7f22af3083fb5",
+          "pkg:maven/org.apache.beam/beam-runners-spark-3?package-id=9f6a33d197e3a045",
+          "pkg:maven/org.apache.beam/beam-sdks-java-core?package-id=8afab59136a6257f",
+          "pkg:maven/org.apache.beam/beam-sdks-java-core@%40project.version%40?package-id=504464dadcc15df7",
+          "pkg:maven/org.apache.beam/beam-sdks-java-extensions-python@%40project.version%40?package-id=84d8d1d95ecf9633",
+          "pkg:maven/org.apache.beam/beam-sdks-java-io-components@%40project.version%40?package-id=2a20f71e19eb8b3d",
+          "pkg:maven/org.apache.beam/beam-sdks-java-io-google-cloud-platform?package-id=ebfe51f9f6d471f9",
+          "pkg:maven/org.apache.beam/beam-sdks-java-io-hadoop-file-system?package-id=063ef2334da2090f",
+          "pkg:maven/org.apache.beam/beam-sdks-java-io-kafka?package-id=e1a52787289da9f2",
+          "pkg:maven/org.apache.kafka/kafka-clients@%40kafka.version%40?package-id=9cc84e49dcce2df1",
+          "pkg:maven/org.apache.spark/spark-streaming_2.12?package-id=e725ea239e0f037e",
+          "pkg:maven/org.hamcrest/hamcrest-core@%40hamcrest.version%40?package-id=db6e8c5daec9deb8",
+          "pkg:maven/org.hamcrest/hamcrest-library@%40hamcrest.version%40?package-id=504ec3764f2cef25",
+          "pkg:maven/org.mockito/mockito-core@%40mockito.version%40?package-id=2d632f05459aefb6",
+          "pkg:maven/org.slf4j/slf4j-api@%40slf4j.version%40?package-id=d91820888706a89d",
+          "pkg:maven/org.slf4j/slf4j-jdk14@%40slf4j.version%40?package-id=5a73cf029cf29cd0"
+        ]
+      }
+    ],
+    "schema_valid": true,
+    "reference_integrity_valid": false,
+    "raw_artifact_rows": 5375,
+    "cdx_component_rows": 5763,
+    "grype_match_rows": 27,
+    "grype_matches_exact_missing_identity": 0,
+    "package_count_effect": "published package counts use actual artifacts/components, never dependency refs; absent refs are not inserted as detected packages",
+    "grype_impact": "observed CLI completed; missing-target vulnerability effect cannot be quantified without independent identity/truth or counterfactual execution; no claim of no effect",
+    "attribution": "observed Syft JSON relationship endpoints already lack artifact identity; exact project-root omission vs conversion root-reference mechanism remains unverified; do not assert upstream defect",
+    "source_case": "runs/full-system-01/M02/rep-02/syft-grype"
+  },
+  {
+    "id": "M02",
+    "repeat": 1,
+    "reference": "1b19b0a3a5c0dacc",
+    "raw_target_id": "1b19b0a3a5c0dacc",
+    "reference_defined": false,
+    "raw_artifact_exact_target_present": false,
+    "raw_relationship_n": 28,
+    "raw_relationship_types": {
+      "dependency-of": 28
+    },
+    "cdx_affected_dependency_nodes": [
+      {
+        "ref": "1b19b0a3a5c0dacc",
+        "dependsOn": [
+          "pkg:maven/com.fasterxml.jackson.module/jackson-module-scala_2.12@%40jackson.version%40?package-id=135300b27d8c6866",
+          "pkg:maven/com.google.api-client/google-api-client@%40google-api-client.version%40?package-id=dddda78b7df4d773",
+          "pkg:maven/com.google.apis/google-api-services-bigquery@%40bigquery.version%40?package-id=a60449ed265ce9df",
+          "pkg:maven/com.google.apis/google-api-services-pubsub@%40pubsub.version%40?package-id=7e0bb77e2bf42bd4",
+          "pkg:maven/com.google.http-client/google-http-client?package-id=16f8b2a61d31d982",
+          "pkg:maven/joda-time/joda-time@%40joda.version%40?package-id=705a7020ffc203f4",
+          "pkg:maven/junit/junit@%40junit.version%40?package-id=f7488840f2f9de11",
+          "pkg:maven/org.apache.beam/%40flink.artifact.name%40?package-id=8a24be177fbf519b",
+          "pkg:maven/org.apache.beam/beam-runners-direct-java?package-id=2038113a1c3227a3",
+          "pkg:maven/org.apache.beam/beam-runners-direct-java@%40project.version%40?package-id=e9f6d82a433b65cb",
+          "pkg:maven/org.apache.beam/beam-runners-google-cloud-dataflow-java?package-id=7606c1b19d0c544b",
+          "pkg:maven/org.apache.beam/beam-runners-jet?package-id=6c103d59d0c68eed",
+          "pkg:maven/org.apache.beam/beam-runners-portability-java?package-id=30c7f22af3083fb5",
+          "pkg:maven/org.apache.beam/beam-runners-spark-3?package-id=9f6a33d197e3a045",
+          "pkg:maven/org.apache.beam/beam-sdks-java-core?package-id=8afab59136a6257f",
+          "pkg:maven/org.apache.beam/beam-sdks-java-core@%40project.version%40?package-id=504464dadcc15df7",
+          "pkg:maven/org.apache.beam/beam-sdks-java-extensions-python@%40project.version%40?package-id=84d8d1d95ecf9633",
+          "pkg:maven/org.apache.beam/beam-sdks-java-io-components@%40project.version%40?package-id=2a20f71e19eb8b3d",
+          "pkg:maven/org.apache.beam/beam-sdks-java-io-google-cloud-platform?package-id=ebfe51f9f6d471f9",
+          "pkg:maven/org.apache.beam/beam-sdks-java-io-hadoop-file-system?package-id=063ef2334da2090f",
+          "pkg:maven/org.apache.beam/beam-sdks-java-io-kafka?package-id=e1a52787289da9f2",
+          "pkg:maven/org.apache.kafka/kafka-clients@%40kafka.version%40?package-id=9cc84e49dcce2df1",
+          "pkg:maven/org.apache.spark/spark-streaming_2.12?package-id=e725ea239e0f037e",
+          "pkg:maven/org.hamcrest/hamcrest-core@%40hamcrest.version%40?package-id=db6e8c5daec9deb8",
+          "pkg:maven/org.hamcrest/hamcrest-library@%40hamcrest.version%40?package-id=504ec3764f2cef25",
+          "pkg:maven/org.mockito/mockito-core@%40mockito.version%40?package-id=2d632f05459aefb6",
+          "pkg:maven/org.slf4j/slf4j-api@%40slf4j.version%40?package-id=d91820888706a89d",
+          "pkg:maven/org.slf4j/slf4j-jdk14@%40slf4j.version%40?package-id=5a73cf029cf29cd0"
+        ]
+      }
+    ],
+    "schema_valid": true,
+    "reference_integrity_valid": false,
+    "raw_artifact_rows": 5375,
+    "cdx_component_rows": 5763,
+    "grype_match_rows": 27,
+    "grype_matches_exact_missing_identity": 0,
+    "package_count_effect": "published package counts use actual artifacts/components, never dependency refs; absent refs are not inserted as detected packages",
+    "grype_impact": "observed CLI completed; missing-target vulnerability effect cannot be quantified without independent identity/truth or counterfactual execution; no claim of no effect",
+    "attribution": "observed Syft JSON relationship endpoints already lack artifact identity; exact project-root omission vs conversion root-reference mechanism remains unverified; do not assert upstream defect",
+    "source_case": "runs/full-system-01/M02/rep-01/syft-grype"
+  },
+  {
+    "id": "M01",
+    "repeat": 3,
+    "reference": "6f49f030b018ef29",
+    "raw_target_id": "6f49f030b018ef29",
+    "reference_defined": false,
+    "raw_artifact_exact_target_present": false,
+    "raw_relationship_n": 11,
+    "raw_relationship_types": {
+      "dependency-of": 11
+    },
+    "cdx_affected_dependency_nodes": [
+      {
+        "ref": "6f49f030b018ef29",
+        "dependsOn": [
+          "pkg:maven/org.apache.flink/flink-clients@%40project.version%40?package-id=a8cdb56d520e0a60",
+          "pkg:maven/org.apache.flink/flink-connector-datagen@%40project.version%40?package-id=f5f6b03983bc2d57",
+          "pkg:maven/org.apache.flink/flink-streaming-java@%40project.version%40?package-id=af3ae16a88b393df",
+          "pkg:maven/org.apache.flink/flink-table-api-java@%40project.version%40?package-id=a8e3c14641485767",
+          "pkg:maven/org.apache.flink/flink-table-planner-loader@%40project.version%40?package-id=f9f7896749911aa7",
+          "pkg:maven/org.apache.flink/flink-table-runtime@%40project.version%40?package-id=30153a601a7aafb5",
+          "pkg:maven/org.apache.flink/flink-walkthrough-common@%40project.version%40?package-id=0c28cd984c625a8c",
+          "pkg:maven/org.apache.logging.log4j/log4j-api@%40log4j.version%40?package-id=6b8f5a2bac1a3c21",
+          "pkg:maven/org.apache.logging.log4j/log4j-core@%40log4j.version%40?package-id=1ce4b7b9700da757",
+          "pkg:maven/org.apache.logging.log4j/log4j-slf4j2-impl@%40log4j.version%40?package-id=e76639ad981b83c4",
+          "pkg:maven/org.junit.jupiter/junit-jupiter@%40junit5.version%40?package-id=f8c9c25d848cc1d1"
+        ]
+      }
+    ],
+    "schema_valid": true,
+    "reference_integrity_valid": false,
+    "raw_artifact_rows": 535,
+    "cdx_component_rows": 723,
+    "grype_match_rows": 17,
+    "grype_matches_exact_missing_identity": 0,
+    "package_count_effect": "published package counts use actual artifacts/components, never dependency refs; absent refs are not inserted as detected packages",
+    "grype_impact": "observed CLI completed; missing-target vulnerability effect cannot be quantified without independent identity/truth or counterfactual execution; no claim of no effect",
+    "attribution": "observed Syft JSON relationship endpoints already lack artifact identity; exact project-root omission vs conversion root-reference mechanism remains unverified; do not assert upstream defect",
+    "source_case": "runs/full-system-01/M01/rep-03/syft-grype"
+  },
+  {
+    "id": "M01",
+    "repeat": 2,
+    "reference": "6f49f030b018ef29",
+    "raw_target_id": "6f49f030b018ef29",
+    "reference_defined": false,
+    "raw_artifact_exact_target_present": false,
+    "raw_relationship_n": 11,
+    "raw_relationship_types": {
+      "dependency-of": 11
+    },
+    "cdx_affected_dependency_nodes": [
+      {
+        "ref": "6f49f030b018ef29",
+        "dependsOn": [
+          "pkg:maven/org.apache.flink/flink-clients@%40project.version%40?package-id=a8cdb56d520e0a60",
+          "pkg:maven/org.apache.flink/flink-connector-datagen@%40project.version%40?package-id=f5f6b03983bc2d57",
+          "pkg:maven/org.apache.flink/flink-streaming-java@%40project.version%40?package-id=af3ae16a88b393df",
+          "pkg:maven/org.apache.flink/flink-table-api-java@%40project.version%40?package-id=a8e3c14641485767",
+          "pkg:maven/org.apache.flink/flink-table-planner-loader@%40project.version%40?package-id=f9f7896749911aa7",
+          "pkg:maven/org.apache.flink/flink-table-runtime@%40project.version%40?package-id=30153a601a7aafb5",
+          "pkg:maven/org.apache.flink/flink-walkthrough-common@%40project.version%40?package-id=0c28cd984c625a8c",
+          "pkg:maven/org.apache.logging.log4j/log4j-api@%40log4j.version%40?package-id=6b8f5a2bac1a3c21",
+          "pkg:maven/org.apache.logging.log4j/log4j-core@%40log4j.version%40?package-id=1ce4b7b9700da757",
+          "pkg:maven/org.apache.logging.log4j/log4j-slf4j2-impl@%40log4j.version%40?package-id=e76639ad981b83c4",
+          "pkg:maven/org.junit.jupiter/junit-jupiter@%40junit5.version%40?package-id=f8c9c25d848cc1d1"
+        ]
+      }
+    ],
+    "schema_valid": true,
+    "reference_integrity_valid": false,
+    "raw_artifact_rows": 535,
+    "cdx_component_rows": 723,
+    "grype_match_rows": 17,
+    "grype_matches_exact_missing_identity": 0,
+    "package_count_effect": "published package counts use actual artifacts/components, never dependency refs; absent refs are not inserted as detected packages",
+    "grype_impact": "observed CLI completed; missing-target vulnerability effect cannot be quantified without independent identity/truth or counterfactual execution; no claim of no effect",
+    "attribution": "observed Syft JSON relationship endpoints already lack artifact identity; exact project-root omission vs conversion root-reference mechanism remains unverified; do not assert upstream defect",
+    "source_case": "runs/full-system-01/M01/rep-02/syft-grype"
+  },
+  {
+    "id": "M01",
+    "repeat": 1,
+    "reference": "6f49f030b018ef29",
+    "raw_target_id": "6f49f030b018ef29",
+    "reference_defined": false,
+    "raw_artifact_exact_target_present": false,
+    "raw_relationship_n": 11,
+    "raw_relationship_types": {
+      "dependency-of": 11
+    },
+    "cdx_affected_dependency_nodes": [
+      {
+        "ref": "6f49f030b018ef29",
+        "dependsOn": [
+          "pkg:maven/org.apache.flink/flink-clients@%40project.version%40?package-id=a8cdb56d520e0a60",
+          "pkg:maven/org.apache.flink/flink-connector-datagen@%40project.version%40?package-id=f5f6b03983bc2d57",
+          "pkg:maven/org.apache.flink/flink-streaming-java@%40project.version%40?package-id=af3ae16a88b393df",
+          "pkg:maven/org.apache.flink/flink-table-api-java@%40project.version%40?package-id=a8e3c14641485767",
+          "pkg:maven/org.apache.flink/flink-table-planner-loader@%40project.version%40?package-id=f9f7896749911aa7",
+          "pkg:maven/org.apache.flink/flink-table-runtime@%40project.version%40?package-id=30153a601a7aafb5",
+          "pkg:maven/org.apache.flink/flink-walkthrough-common@%40project.version%40?package-id=0c28cd984c625a8c",
+          "pkg:maven/org.apache.logging.log4j/log4j-api@%40log4j.version%40?package-id=6b8f5a2bac1a3c21",
+          "pkg:maven/org.apache.logging.log4j/log4j-core@%40log4j.version%40?package-id=1ce4b7b9700da757",
+          "pkg:maven/org.apache.logging.log4j/log4j-slf4j2-impl@%40log4j.version%40?package-id=e76639ad981b83c4",
+          "pkg:maven/org.junit.jupiter/junit-jupiter@%40junit5.version%40?package-id=f8c9c25d848cc1d1"
+        ]
+      }
+    ],
+    "schema_valid": true,
+    "reference_integrity_valid": false,
+    "raw_artifact_rows": 535,
+    "cdx_component_rows": 723,
+    "grype_match_rows": 17,
+    "grype_matches_exact_missing_identity": 0,
+    "package_count_effect": "published package counts use actual artifacts/components, never dependency refs; absent refs are not inserted as detected packages",
+    "grype_impact": "observed CLI completed; missing-target vulnerability effect cannot be quantified without independent identity/truth or counterfactual execution; no claim of no effect",
+    "attribution": "observed Syft JSON relationship endpoints already lack artifact identity; exact project-root omission vs conversion root-reference mechanism remains unverified; do not assert upstream defect",
+    "source_case": "runs/full-system-01/M01/rep-01/syft-grype"
+  },
+  {
+    "id": "J02",
+    "repeat": 3,
+    "reference": "pkg:maven/org.apache.commons/commons-lang3@3.22.1-SNAPSHOT?package-id=3804818678982a94",
+    "raw_target_id": "3804818678982a94",
+    "reference_defined": false,
+    "raw_artifact_exact_target_present": false,
+    "raw_relationship_n": 7,
+    "raw_relationship_types": {
+      "dependency-of": 7
+    },
+    "cdx_affected_dependency_nodes": [
+      {
+        "ref": "pkg:maven/org.apache.commons/commons-lang3@3.22.1-SNAPSHOT?package-id=3804818678982a94",
+        "dependsOn": [
+          "pkg:maven/org.apache.commons/commons-text@1.15.0?package-id=664ddb926dc18c16",
+          "pkg:maven/org.easymock/easymock@5.6.0?package-id=df7a46ab4e5e5d78",
+          "pkg:maven/org.junit-pioneer/junit-pioneer?package-id=ac39e8205dea7d2d",
+          "pkg:maven/org.junit.jupiter/junit-jupiter?package-id=16f0c291adb1a482",
+          "pkg:maven/org.mockito/mockito-inline?package-id=2530400a58987da0",
+          "pkg:maven/org.openjdk.jmh/jmh-core?package-id=88ec20361fb7845d",
+          "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess?package-id=4a73c13dcf5c779b"
+        ]
+      }
+    ],
+    "schema_valid": true,
+    "reference_integrity_valid": false,
+    "raw_artifact_rows": 22,
+    "cdx_component_rows": 27,
+    "grype_match_rows": 0,
+    "grype_matches_exact_missing_identity": 0,
+    "package_count_effect": "published package counts use actual artifacts/components, never dependency refs; absent refs are not inserted as detected packages",
+    "grype_impact": "observed CLI completed; missing-target vulnerability effect cannot be quantified without independent identity/truth or counterfactual execution; no claim of no effect",
+    "attribution": "observed Syft JSON relationship endpoints already lack artifact identity; exact project-root omission vs conversion root-reference mechanism remains unverified; do not assert upstream defect",
+    "source_case": "runs/full-system-01/J02/rep-03/syft-grype"
+  },
+  {
+    "id": "J02",
+    "repeat": 2,
+    "reference": "pkg:maven/org.apache.commons/commons-lang3@3.22.1-SNAPSHOT?package-id=3804818678982a94",
+    "raw_target_id": "3804818678982a94",
+    "reference_defined": false,
+    "raw_artifact_exact_target_present": false,
+    "raw_relationship_n": 7,
+    "raw_relationship_types": {
+      "dependency-of": 7
+    },
+    "cdx_affected_dependency_nodes": [
+      {
+        "ref": "pkg:maven/org.apache.commons/commons-lang3@3.22.1-SNAPSHOT?package-id=3804818678982a94",
+        "dependsOn": [
+          "pkg:maven/org.apache.commons/commons-text@1.15.0?package-id=664ddb926dc18c16",
+          "pkg:maven/org.easymock/easymock@5.6.0?package-id=df7a46ab4e5e5d78",
+          "pkg:maven/org.junit-pioneer/junit-pioneer?package-id=ac39e8205dea7d2d",
+          "pkg:maven/org.junit.jupiter/junit-jupiter?package-id=16f0c291adb1a482",
+          "pkg:maven/org.mockito/mockito-inline?package-id=2530400a58987da0",
+          "pkg:maven/org.openjdk.jmh/jmh-core?package-id=88ec20361fb7845d",
+          "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess?package-id=4a73c13dcf5c779b"
+        ]
+      }
+    ],
+    "schema_valid": true,
+    "reference_integrity_valid": false,
+    "raw_artifact_rows": 22,
+    "cdx_component_rows": 27,
+    "grype_match_rows": 0,
+    "grype_matches_exact_missing_identity": 0,
+    "package_count_effect": "published package counts use actual artifacts/components, never dependency refs; absent refs are not inserted as detected packages",
+    "grype_impact": "observed CLI completed; missing-target vulnerability effect cannot be quantified without independent identity/truth or counterfactual execution; no claim of no effect",
+    "attribution": "observed Syft JSON relationship endpoints already lack artifact identity; exact project-root omission vs conversion root-reference mechanism remains unverified; do not assert upstream defect",
+    "source_case": "runs/full-system-01/J02/rep-02/syft-grype"
+  },
+  {
+    "id": "J02",
+    "repeat": 1,
+    "reference": "pkg:maven/org.apache.commons/commons-lang3@3.22.1-SNAPSHOT?package-id=3804818678982a94",
+    "raw_target_id": "3804818678982a94",
+    "reference_defined": false,
+    "raw_artifact_exact_target_present": false,
+    "raw_relationship_n": 7,
+    "raw_relationship_types": {
+      "dependency-of": 7
+    },
+    "cdx_affected_dependency_nodes": [
+      {
+        "ref": "pkg:maven/org.apache.commons/commons-lang3@3.22.1-SNAPSHOT?package-id=3804818678982a94",
+        "dependsOn": [
+          "pkg:maven/org.apache.commons/commons-text@1.15.0?package-id=664ddb926dc18c16",
+          "pkg:maven/org.easymock/easymock@5.6.0?package-id=df7a46ab4e5e5d78",
+          "pkg:maven/org.junit-pioneer/junit-pioneer?package-id=ac39e8205dea7d2d",
+          "pkg:maven/org.junit.jupiter/junit-jupiter?package-id=16f0c291adb1a482",
+          "pkg:maven/org.mockito/mockito-inline?package-id=2530400a58987da0",
+          "pkg:maven/org.openjdk.jmh/jmh-core?package-id=88ec20361fb7845d",
+          "pkg:maven/org.openjdk.jmh/jmh-generator-annprocess?package-id=4a73c13dcf5c779b"
+        ]
+      }
+    ],
+    "schema_valid": true,
+    "reference_integrity_valid": false,
+    "raw_artifact_rows": 22,
+    "cdx_component_rows": 27,
+    "grype_match_rows": 0,
+    "grype_matches_exact_missing_identity": 0,
+    "package_count_effect": "published package counts use actual artifacts/components, never dependency refs; absent refs are not inserted as detected packages",
+    "grype_impact": "observed CLI completed; missing-target vulnerability effect cannot be quantified without independent identity/truth or counterfactual execution; no claim of no effect",
+    "attribution": "observed Syft JSON relationship endpoints already lack artifact identity; exact project-root omission vs conversion root-reference mechanism remains unverified; do not assert upstream defect",
+    "source_case": "runs/full-system-01/J02/rep-01/syft-grype"
+  }
+]

@@ -1,0 +1,99 @@
+{
+  "id": "P03",
+  "representative_pair": {
+    "a": "runs/full-system-01/P03/rep-01/bomerang",
+    "b": "runs/full-system-01/P03/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "comparable": true,
+  "graph_name": {
+    "a": 0,
+    "b": 1,
+    "intersection": 0,
+    "a_only_count": 0,
+    "b_only_count": 1,
+    "a_only": [],
+    "b_only": [
+      [
+        "pypi",
+        "pytest-httpbin"
+      ]
+    ],
+    "common": [],
+    "jaccard": 0.0,
+    "not_accuracy": true
+  },
+  "graph_name_version_frozen": {
+    "a": 0,
+    "b": 1,
+    "intersection": 0,
+    "a_only_count": 0,
+    "b_only_count": 1,
+    "a_only": [],
+    "b_only": [
+      [
+        "pypi",
+        "pytest-httpbin",
+        "2.0.0"
+      ]
+    ],
+    "common": [],
+    "jaccard": 0.0,
+    "not_accuracy": true
+  },
+  "observed_all_layers_name": {
+    "a": 0,
+    "b": 1,
+    "intersection": 0,
+    "a_only_count": 0,
+    "b_only_count": 1,
+    "a_only": [],
+    "b_only": [
+      [
+        "pypi",
+        "pytest-httpbin"
+      ]
+    ],
+    "common": [],
+    "jaccard": 0.0,
+    "not_accuracy": true
+  },
+  "nonempty_reported_version_text": {
+    "a": 0,
+    "b": 1,
+    "intersection": 0,
+    "a_only_count": 0,
+    "b_only_count": 1,
+    "a_only": [],
+    "b_only": [
+      [
+        "pypi",
+        "pytest-httpbin",
+        "2.0.0"
+      ]
+    ],
+    "common": [],
+    "jaccard": 0.0,
+    "not_accuracy": true
+  },
+  "A_confirmed_version_vs_B_reported_text": {
+    "a": 0,
+    "b": 1,
+    "intersection": 0,
+    "a_only_count": 0,
+    "b_only_count": 1,
+    "a_only": [],
+    "b_only": [
+      [
+        "pypi",
+        "pytest-httpbin",
+        "2.0.0"
+      ]
+    ],
+    "common": [],
+    "jaccard": 0.0,
+    "not_accuracy": true
+  },
+  "bare_name_intersection": 0
+}

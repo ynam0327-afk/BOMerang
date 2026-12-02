@@ -1,0 +1,49 @@
+[
+  {
+    "type": "Python",
+    "repository_n": 5,
+    "A_states": {
+      "success": 3,
+      "partial_success": 2
+    },
+    "B_process_completed": 5,
+    "B_reference_flag_n": 0,
+    "paired_output_n": 5,
+    "paired_A_graph_name_sum": 121,
+    "paired_B_artifact_name_sum": 181,
+    "paired_common_name_sum": 64,
+    "unit": "sum of per-repository ecosystem/name counts, not global union or accuracy"
+  },
+  {
+    "type": "Java",
+    "repository_n": 5,
+    "A_states": {
+      "success": 3,
+      "partial_success": 1,
+      "failure": 1
+    },
+    "B_process_completed": 5,
+    "B_reference_flag_n": 1,
+    "paired_output_n": 4,
+    "paired_A_graph_name_sum": 46,
+    "paired_B_artifact_name_sum": 54,
+    "paired_common_name_sum": 46,
+    "unit": "sum of per-repository ecosystem/name counts, not global union or accuracy"
+  },
+  {
+    "type": "Java+Python",
+    "repository_n": 10,
+    "A_states": {
+      "failure": 6,
+      "partial_success": 2,
+      "success": 2
+    },
+    "B_process_completed": 10,
+    "B_reference_flag_n": 2,
+    "paired_output_n": 4,
+    "paired_A_graph_name_sum": 633,
+    "paired_B_artifact_name_sum": 746,
+    "paired_common_name_sum": 507,
+    "unit": "sum of per-repository ecosystem/name counts, not global union or accuracy"
+  }
+]

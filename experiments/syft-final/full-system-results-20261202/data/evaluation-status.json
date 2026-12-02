@@ -1,0 +1,65 @@
+[
+  {
+    "item": "Python dependency omission",
+    "current": "limited",
+    "evidence": "P02 lexical scope names15/version-keys16: both P/R/F1=1, omission=0; P03 static four direct names: both0/4, name Recall0/omission1",
+    "not_available": "whole Python closure omission/accuracy N/A",
+    "next": "per-module marker/extras/group/environment independent closure and exact version truth"
+  },
+  {
+    "item": "Java dependency omission",
+    "current": "N/A overall",
+    "evidence": "partial declarations and observed sets only; seven API-blocked inputs do not count as parser misses",
+    "not_available": "whole Java omission/Precision/Recall/F1 N/A",
+    "next": "independent parent/BOM/profile/scope/version/edge truth"
+  },
+  {
+    "item": "Full-system dependency accuracy",
+    "current": "N/A",
+    "evidence": "13 available pairs: per-repository names A800/B981/common617, observed sets not truth",
+    "not_available": "global Precision/Recall/F1/omission/version/edge accuracy",
+    "next": "complete independent evaluated scope plus operational coverage reported separately"
+  },
+  {
+    "item": "CVE accuracy",
+    "current": "N/A",
+    "evidence": "raw locations/IDs/aliases/statuses preserved; no independent vulnerability truth",
+    "not_available": "CVE Precision/Recall/F1",
+    "next": "version-verified affected/unaffected labels, aliases, database/query time, expert adjudication"
+  },
+  {
+    "item": "Processing time",
+    "current": "observational complete",
+    "evidence": "normal existing measurements; M04 n3 median200.864 seconds, standby rep2 excluded only from normal stats; M03 normal n0/M06 n2",
+    "not_available": "strict common-boundary speed advantage and production end-to-end latency N/A",
+    "next": "agree stage/network/cache/input-preparation boundaries before any separately authorized new measurements"
+  },
+  {
+    "item": "Requests missing dependencies",
+    "current": "observed gap confirmed; implementation remedy unimplemented",
+    "evidence": "static setup.py install_requires has four names; both archived pipeline outputs miss them",
+    "not_available": "full Requests omission rate N/A; classifier of all parser internals not established",
+    "next": "review integrated input-discovery/support contract; do not execute setup.py"
+  },
+  {
+    "item": "Pipenv Lock conflict",
+    "current": "cause recorded",
+    "evidence": "Pipfile.lock plus pylock.toml multiple_lock_files guard; graph0, lock observations85",
+    "not_available": "active installed truth and whole omission N/A",
+    "next": "agree explicit lock/group/environment selection; not automatically merge locks or modify policy"
+  },
+  {
+    "item": "API input limits",
+    "current": "measured service limit",
+    "evidence": "seven repository inputs/21 primary A attempts HTTP413; backend30MiB/3000 files/150MiB unpacked; Nginx20MiB is a separate configuration observation",
+    "not_available": "parser accuracy for blocked inputs and actual AWS success N/A",
+    "next": "separate service policy/UX and backend-only auxiliary evidence; never report bypass as upload success"
+  },
+  {
+    "item": "Syft SBOM reference integrity",
+    "current": "nine repeated observed reference failures; schema passed",
+    "evidence": "J02/M01/M02 each3 repeats have undefined refs; original relationship target artifact identities absent",
+    "not_available": "upstream root-cause attribution and Grype vulnerability effect N/A",
+    "next": "verify root/virtual-node identity and conversion contract, independent component/edge/vulnerability truth; no current rerun or correction"
+  }
+]

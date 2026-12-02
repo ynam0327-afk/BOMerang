@@ -1,0 +1,21 @@
+{
+  "checks_passed": 141,
+  "check_failures": 0,
+  "preserved_measured_cases": 121,
+  "artifact_files_verified": 13367,
+  "scoped_input_files_verified": 75735,
+  "figures": 8,
+  "public_share_files": 57,
+  "public_share_bytes": 1679900,
+  "raw_collection_candidates": 13488,
+  "raw_collection_candidate_bytes": 1991616198,
+  "new_measurements": 0,
+  "original_changes": 0,
+  "_review_context": {
+    "scope": "historical audit snapshot before final publication assembly",
+    "public_share_files_57_is_not_current_packet_count": true,
+    "original_65_candidate_manifest_sha256": "9d4b6f128115556c86677a3a2f9daa9b0c56636c47f0229de83b9fc0a26bccea",
+    "current_manifest": "SHARE-MANIFEST.json",
+    "scientific_result_values_changed": false
+  }
+}

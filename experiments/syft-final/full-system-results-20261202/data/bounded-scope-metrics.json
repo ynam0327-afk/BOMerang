@@ -1,0 +1,426 @@
+[
+  {
+    "id": "P02",
+    "tool": "bomerang",
+    "scope": "complete lexical named exact-pin declarations in root requirements.txt; all markers observed, editable self reference excluded; not installed/active/transitive truth",
+    "complete_for_this_scope": true,
+    "policy_status": "analysis-only explicitly bounded scope; no change to full-project evaluation policy",
+    "source_path": "inputs/scoped/P02/requirements.txt",
+    "source_sha256": "c6921c49b838f5ac3d3335ab000164fdd789c9364423b5241029be7d7a510b39",
+    "truth_evidence": [
+      {
+        "line": 9,
+        "ecosystem": "pypi",
+        "name": "chardet",
+        "version": "5.2.0",
+        "marker": null,
+        "evidence": "chardet==5.2.0"
+      },
+      {
+        "line": 12,
+        "ecosystem": "pypi",
+        "name": "mkdocs",
+        "version": "1.6.1",
+        "marker": null,
+        "evidence": "mkdocs==1.6.1"
+      },
+      {
+        "line": 13,
+        "ecosystem": "pypi",
+        "name": "mkautodoc",
+        "version": "0.2.0",
+        "marker": null,
+        "evidence": "mkautodoc==0.2.0"
+      },
+      {
+        "line": 14,
+        "ecosystem": "pypi",
+        "name": "mkdocs-material",
+        "version": "9.5.47",
+        "marker": null,
+        "evidence": "mkdocs-material==9.5.47"
+      },
+      {
+        "line": 17,
+        "ecosystem": "pypi",
+        "name": "build",
+        "version": "1.2.2.post1",
+        "marker": null,
+        "evidence": "build==1.2.2.post1"
+      },
+      {
+        "line": 18,
+        "ecosystem": "pypi",
+        "name": "twine",
+        "version": "6.0.1",
+        "marker": null,
+        "evidence": "twine==6.0.1"
+      },
+      {
+        "line": 21,
+        "ecosystem": "pypi",
+        "name": "coverage",
+        "version": "7.6.1",
+        "marker": null,
+        "evidence": "coverage[toml]==7.6.1"
+      },
+      {
+        "line": 22,
+        "ecosystem": "pypi",
+        "name": "cryptography",
+        "version": "44.0.0",
+        "marker": null,
+        "evidence": "cryptography==44.0.0"
+      },
+      {
+        "line": 23,
+        "ecosystem": "pypi",
+        "name": "mypy",
+        "version": "1.13.0",
+        "marker": null,
+        "evidence": "mypy==1.13.0"
+      },
+      {
+        "line": 24,
+        "ecosystem": "pypi",
+        "name": "pytest",
+        "version": "8.3.4",
+        "marker": null,
+        "evidence": "pytest==8.3.4"
+      },
+      {
+        "line": 25,
+        "ecosystem": "pypi",
+        "name": "ruff",
+        "version": "0.8.1",
+        "marker": null,
+        "evidence": "ruff==0.8.1"
+      },
+      {
+        "line": 26,
+        "ecosystem": "pypi",
+        "name": "trio",
+        "version": "0.27.0",
+        "marker": null,
+        "evidence": "trio==0.27.0"
+      },
+      {
+        "line": 27,
+        "ecosystem": "pypi",
+        "name": "trio-typing",
+        "version": "0.10.0",
+        "marker": null,
+        "evidence": "trio-typing==0.10.0"
+      },
+      {
+        "line": 28,
+        "ecosystem": "pypi",
+        "name": "trustme",
+        "version": "1.1.0",
+        "marker": "python_version < \"3.9\"",
+        "evidence": "trustme==1.1.0; python_version < '3.9'"
+      },
+      {
+        "line": 29,
+        "ecosystem": "pypi",
+        "name": "trustme",
+        "version": "1.2.0",
+        "marker": "python_version >= \"3.9\"",
+        "evidence": "trustme==1.2.0; python_version >= '3.9'"
+      },
+      {
+        "line": 30,
+        "ecosystem": "pypi",
+        "name": "uvicorn",
+        "version": "0.32.1",
+        "marker": null,
+        "evidence": "uvicorn==0.32.1"
+      }
+    ],
+    "excluded_source_lines": [
+      {
+        "line": 5,
+        "kind": "editable local project/extras; outside named-PyPI lexical scope"
+      }
+    ],
+    "prediction_source": "declaration layer",
+    "name": {
+      "truth_n": 15,
+      "prediction_n": 15,
+      "TP": 15,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "omission_rate": 0.0,
+      "missing": [],
+      "extra": []
+    },
+    "name_version": {
+      "truth_n": 16,
+      "prediction_n": 16,
+      "TP": 16,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "omission_rate": 0.0,
+      "missing": [],
+      "extra": []
+    }
+  },
+  {
+    "id": "P02",
+    "tool": "syft",
+    "scope": "complete lexical named exact-pin declarations in root requirements.txt; all markers observed, editable self reference excluded; not installed/active/transitive truth",
+    "complete_for_this_scope": true,
+    "policy_status": "analysis-only explicitly bounded scope; no change to full-project evaluation policy",
+    "source_path": "inputs/scoped/P02/requirements.txt",
+    "source_sha256": "c6921c49b838f5ac3d3335ab000164fdd789c9364423b5241029be7d7a510b39",
+    "truth_evidence": [
+      {
+        "line": 9,
+        "ecosystem": "pypi",
+        "name": "chardet",
+        "version": "5.2.0",
+        "marker": null,
+        "evidence": "chardet==5.2.0"
+      },
+      {
+        "line": 12,
+        "ecosystem": "pypi",
+        "name": "mkdocs",
+        "version": "1.6.1",
+        "marker": null,
+        "evidence": "mkdocs==1.6.1"
+      },
+      {
+        "line": 13,
+        "ecosystem": "pypi",
+        "name": "mkautodoc",
+        "version": "0.2.0",
+        "marker": null,
+        "evidence": "mkautodoc==0.2.0"
+      },
+      {
+        "line": 14,
+        "ecosystem": "pypi",
+        "name": "mkdocs-material",
+        "version": "9.5.47",
+        "marker": null,
+        "evidence": "mkdocs-material==9.5.47"
+      },
+      {
+        "line": 17,
+        "ecosystem": "pypi",
+        "name": "build",
+        "version": "1.2.2.post1",
+        "marker": null,
+        "evidence": "build==1.2.2.post1"
+      },
+      {
+        "line": 18,
+        "ecosystem": "pypi",
+        "name": "twine",
+        "version": "6.0.1",
+        "marker": null,
+        "evidence": "twine==6.0.1"
+      },
+      {
+        "line": 21,
+        "ecosystem": "pypi",
+        "name": "coverage",
+        "version": "7.6.1",
+        "marker": null,
+        "evidence": "coverage[toml]==7.6.1"
+      },
+      {
+        "line": 22,
+        "ecosystem": "pypi",
+        "name": "cryptography",
+        "version": "44.0.0",
+        "marker": null,
+        "evidence": "cryptography==44.0.0"
+      },
+      {
+        "line": 23,
+        "ecosystem": "pypi",
+        "name": "mypy",
+        "version": "1.13.0",
+        "marker": null,
+        "evidence": "mypy==1.13.0"
+      },
+      {
+        "line": 24,
+        "ecosystem": "pypi",
+        "name": "pytest",
+        "version": "8.3.4",
+        "marker": null,
+        "evidence": "pytest==8.3.4"
+      },
+      {
+        "line": 25,
+        "ecosystem": "pypi",
+        "name": "ruff",
+        "version": "0.8.1",
+        "marker": null,
+        "evidence": "ruff==0.8.1"
+      },
+      {
+        "line": 26,
+        "ecosystem": "pypi",
+        "name": "trio",
+        "version": "0.27.0",
+        "marker": null,
+        "evidence": "trio==0.27.0"
+      },
+      {
+        "line": 27,
+        "ecosystem": "pypi",
+        "name": "trio-typing",
+        "version": "0.10.0",
+        "marker": null,
+        "evidence": "trio-typing==0.10.0"
+      },
+      {
+        "line": 28,
+        "ecosystem": "pypi",
+        "name": "trustme",
+        "version": "1.1.0",
+        "marker": "python_version < \"3.9\"",
+        "evidence": "trustme==1.1.0; python_version < '3.9'"
+      },
+      {
+        "line": 29,
+        "ecosystem": "pypi",
+        "name": "trustme",
+        "version": "1.2.0",
+        "marker": "python_version >= \"3.9\"",
+        "evidence": "trustme==1.2.0; python_version >= '3.9'"
+      },
+      {
+        "line": 30,
+        "ecosystem": "pypi",
+        "name": "uvicorn",
+        "version": "0.32.1",
+        "marker": null,
+        "evidence": "uvicorn==0.32.1"
+      }
+    ],
+    "excluded_source_lines": [
+      {
+        "line": 5,
+        "kind": "editable local project/extras; outside named-PyPI lexical scope"
+      }
+    ],
+    "prediction_source": "artifact locations attributed exactly to root requirements.txt",
+    "name": {
+      "truth_n": 15,
+      "prediction_n": 15,
+      "TP": 15,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "omission_rate": 0.0,
+      "missing": [],
+      "extra": []
+    },
+    "name_version": {
+      "truth_n": 16,
+      "prediction_n": 16,
+      "TP": 16,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "omission_rate": 0.0,
+      "missing": [],
+      "extra": []
+    }
+  },
+  {
+    "id": "P03",
+    "tool": "bomerang",
+    "scope": "four complete static install_requires declarations in setup.py; name-presence recall only; predicted transitive/other scopes not independently labeled",
+    "source_path": "inputs/scoped/P03/setup.py",
+    "source_sha256": "b45df91c5c6c34e6a799e5a2cbec75eb8bfcead682aaddd10d5da4583f20bfc1",
+    "line": 61,
+    "truth_evidence": [
+      "charset_normalizer>=2,<4",
+      "idna>=2.5,<4",
+      "urllib3>=1.21.1,<3",
+      "certifi>=2017.4.17"
+    ],
+    "complete_for_direct_declaration_list": true,
+    "full_project_truth_complete": false,
+    "precision": null,
+    "F1": null,
+    "known_direct_names": 4,
+    "found_direct_names": 0,
+    "direct_name_recall": 0.0,
+    "direct_name_omission_rate": 1.0,
+    "missing": [
+      [
+        "pypi",
+        "certifi"
+      ],
+      [
+        "pypi",
+        "charset-normalizer"
+      ],
+      [
+        "pypi",
+        "idna"
+      ],
+      [
+        "pypi",
+        "urllib3"
+      ]
+    ]
+  },
+  {
+    "id": "P03",
+    "tool": "syft",
+    "scope": "four complete static install_requires declarations in setup.py; name-presence recall only; predicted transitive/other scopes not independently labeled",
+    "source_path": "inputs/scoped/P03/setup.py",
+    "source_sha256": "b45df91c5c6c34e6a799e5a2cbec75eb8bfcead682aaddd10d5da4583f20bfc1",
+    "line": 61,
+    "truth_evidence": [
+      "charset_normalizer>=2,<4",
+      "idna>=2.5,<4",
+      "urllib3>=1.21.1,<3",
+      "certifi>=2017.4.17"
+    ],
+    "complete_for_direct_declaration_list": true,
+    "full_project_truth_complete": false,
+    "precision": null,
+    "F1": null,
+    "known_direct_names": 4,
+    "found_direct_names": 0,
+    "direct_name_recall": 0.0,
+    "direct_name_omission_rate": 1.0,
+    "missing": [
+      [
+        "pypi",
+        "certifi"
+      ],
+      [
+        "pypi",
+        "charset-normalizer"
+      ],
+      [
+        "pypi",
+        "idna"
+      ],
+      [
+        "pypi",
+        "urllib3"
+      ]
+    ]
+  }
+]

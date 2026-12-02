@@ -1,0 +1,122 @@
+{
+  "P01": {
+    "a": "runs/full-system-01/P01/rep-01/bomerang",
+    "b": "runs/full-system-01/P01/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "P02": {
+    "a": "runs/full-system-01/P02/rep-01/bomerang",
+    "b": "runs/full-system-01/P02/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "P03": {
+    "a": "runs/full-system-01/P03/rep-01/bomerang",
+    "b": "runs/full-system-01/P03/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "P04": {
+    "a": "runs/full-system-01/P04/rep-01/bomerang",
+    "b": "runs/full-system-01/P04/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "P05": {
+    "a": "runs/full-system-01/P05/rep-01/bomerang",
+    "b": "runs/full-system-01/P05/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "J01": {
+    "a": "runs/full-system-01/J01/rep-01/bomerang",
+    "b": "runs/full-system-01/J01/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "J02": {
+    "a": "runs/full-system-01/J02/rep-01/bomerang",
+    "b": "runs/full-system-01/J02/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "J03": {
+    "a": "runs/full-system-01/J03/rep-01/bomerang",
+    "b": "runs/full-system-01/J03/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "J04": {
+    "a": "runs/full-system-01/J04/rep-01/bomerang",
+    "b": "runs/full-system-01/J04/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "J05": {
+    "a": null,
+    "b": "runs/full-system-01/J05/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "M01": {
+    "a": null,
+    "b": "runs/full-system-01/M01/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "M02": {
+    "a": null,
+    "b": "runs/full-system-01/M02/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "M03": {
+    "a": "runs/full-system-01/M03/rep-02/bomerang",
+    "b": "runs/full-system-01/M03/rep-02/syft-grype",
+    "repeat": 2,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "M04": {
+    "a": "runs/full-system-01/M04/rep-01/bomerang",
+    "b": "runs/full-system-01/M04/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "M05": {
+    "a": "runs/full-system-01/M05/rep-01/bomerang",
+    "b": "runs/full-system-01/M05/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "M06": {
+    "a": "runs/full-system-01/M06/rep-01/bomerang",
+    "b": "runs/full-system-01/M06/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "M07": {
+    "a": null,
+    "b": "runs/full-system-01/M07/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "M08": {
+    "a": null,
+    "b": "runs/full-system-01/M08/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "M09": {
+    "a": null,
+    "b": "runs/full-system-01/M09/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "M10": {
+    "a": null,
+    "b": "runs/full-system-01/M10/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "original_candidates": 65,
+  "original_candidate_bytes": 1836222,
+  "original_manifest_errors": [],
+  "credential_or_private_path_or_email_findings": 0,
+  "unnecessary_external_source_files": 0,
+  "frozen_repositories_checked": 20,
+  "frozen_sha_and_input_hashes_match": true,
+  "raw_source_objects_freshly_verified": 1209,
+  "raw_121_case_fields_reconciled": true,
+  "representative_package_sets_reconciled": 20,
+  "old_numeric_results_and_four_analysis_scripts_unchanged": true,
+  "raw_data_in_public_payload": false,
+  "remote_GitHub_team_access": "not_verified",
+  "local_Git_preparation_targets": "verified",
+  "new_experiments": 0,
+  "parser_or_policy_changes": 0,
+  "Git_writes": 0,
+  "raw_archives_created": 0,
+  "metadata_only_corrections": [
+    "historical audit snapshot annotation",
+    "root/access/reproduction clarification"
+  ],
+  "approval_required_before_publish": true,
+  "reviewed_candidate_files": 74,
+  "reviewed_relative_links_verified": 36,
+  "reviewed_copy_security_findings": 0,
+  "remote_permission_check": "not_verified"
+}

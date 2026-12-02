@@ -1,0 +1,50 @@
+[
+  {
+    "id": "M04",
+    "raw_package_name": "# To regenerate this file, run: ./gradlew ",
+    "raw_version": "dependencies --write-locks",
+    "purl": "pkg:maven/%23%20To%20regenerate%20this%20file%2C%20run/%20.%2Fgradlew%20@dependencies%20--write-locks",
+    "found_by": "java-gradle-lockfile-cataloger",
+    "source_file": "src/ad/gradle.lockfile",
+    "source_sha256": "5a4f6797bc6266aeff07d1340b029e5addd40ce5d93d0ce20feca850dad0dfcf",
+    "source_lines": [
+      {
+        "line": 4,
+        "text": "# To regenerate this file, run: ./gradlew :dependencies --write-locks"
+      }
+    ],
+    "interpretation": "comment-looking source text appears as package observation; candidate cataloger false positive for team review, not automatically deleted or included in a global FP rate"
+  },
+  {
+    "id": "M04",
+    "raw_package_name": "# To regenerate this file, run: ./gradlew ",
+    "raw_version": "dependencies --write-locks",
+    "purl": "pkg:maven/%23%20To%20regenerate%20this%20file%2C%20run/%20.%2Fgradlew%20@dependencies%20--write-locks",
+    "found_by": "java-gradle-lockfile-cataloger",
+    "source_file": "src/fraud-detection/gradle.lockfile",
+    "source_sha256": "974d7b796bfbc41f2e150058770cd9f07e4e5d0ea7892660da382bcb63b15b51",
+    "source_lines": [
+      {
+        "line": 4,
+        "text": "# To regenerate this file, run: ./gradlew :dependencies --write-locks"
+      }
+    ],
+    "interpretation": "comment-looking source text appears as package observation; candidate cataloger false positive for team review, not automatically deleted or included in a global FP rate"
+  },
+  {
+    "id": "M04",
+    "raw_package_name": "# To regenerate this file, run: ./gradlew ",
+    "raw_version": "dependencies --write-locks",
+    "purl": "pkg:maven/%23%20To%20regenerate%20this%20file%2C%20run/%20.%2Fgradlew%20@dependencies%20--write-locks",
+    "found_by": "java-gradle-lockfile-cataloger",
+    "source_file": "src/recommendation/gradle.lockfile",
+    "source_sha256": "69c0699db44c13b32bd64b4fe68763591db2400126af61436bccf4b574fe5d4e",
+    "source_lines": [
+      {
+        "line": 4,
+        "text": "# To regenerate this file, run: ./gradlew :dependencies --write-locks"
+      }
+    ],
+    "interpretation": "comment-looking source text appears as package observation; candidate cataloger false positive for team review, not automatically deleted or included in a global FP rate"
+  }
+]

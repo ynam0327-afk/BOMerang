@@ -1,0 +1,1835 @@
+[
+  {
+    "id": "P01",
+    "state": "success",
+    "assessed_parser_outputs": true,
+    "causes": {},
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "P01",
+      "files": 45,
+      "uncompressed_bytes": 692224,
+      "zip_bytes": 208659,
+      "nginx_20_mib_prediction": true,
+      "backend_30_mib_3000_files_150_mib_prediction": true
+    }
+  },
+  {
+    "id": "P02",
+    "state": "success",
+    "assessed_parser_outputs": true,
+    "causes": {
+      "unresolved_version": [
+        {
+          "case": "runs/full-system-01/P02/rep-01/bomerang",
+          "graph_records": 14,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        },
+        {
+          "case": "runs/full-system-01/P02/rep-02/bomerang",
+          "graph_records": 14,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        },
+        {
+          "case": "runs/full-system-01/P02/rep-03/bomerang",
+          "graph_records": 14,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "P02",
+      "files": 46,
+      "uncompressed_bytes": 364113,
+      "zip_bytes": 100062,
+      "nginx_20_mib_prediction": true,
+      "backend_30_mib_3000_files_150_mib_prediction": true
+    }
+  },
+  {
+    "id": "P03",
+    "state": "partial_success",
+    "assessed_parser_outputs": true,
+    "causes": {
+      "python_parser": [
+        {
+          "evidence": "inputs/scoped/P03/setup.py:61-66,98; graph/declaration empty in all repeats",
+          "interpretation": "setup.py install_requires literal list exists but integrated discovery output absent; no external execution performed"
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "P03",
+      "files": 61,
+      "uncompressed_bytes": 4551641,
+      "zip_bytes": 3668635,
+      "nginx_20_mib_prediction": true,
+      "backend_30_mib_3000_files_150_mib_prediction": true
+    }
+  },
+  {
+    "id": "P04",
+    "state": "success",
+    "assessed_parser_outputs": true,
+    "causes": {},
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "P04",
+      "files": 222,
+      "uncompressed_bytes": 3050401,
+      "zip_bytes": 1961277,
+      "nginx_20_mib_prediction": true,
+      "backend_30_mib_3000_files_150_mib_prediction": true
+    }
+  },
+  {
+    "id": "P05",
+    "state": "partial_success",
+    "assessed_parser_outputs": true,
+    "causes": {
+      "lock_conflict": [
+        {
+          "evidence": "all repeats consistency.declaration_errors multiple_lock_files",
+          "interpretation": "explicit selection required; not automatically a parser defect; lock observations retained"
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "P05",
+      "files": 628,
+      "uncompressed_bytes": 10790188,
+      "zip_bytes": 4486361,
+      "nginx_20_mib_prediction": true,
+      "backend_30_mib_3000_files_150_mib_prediction": true
+    }
+  },
+  {
+    "id": "J01",
+    "state": "success",
+    "assessed_parser_outputs": true,
+    "causes": {
+      "unresolved_version": [
+        {
+          "case": "runs/full-system-01/J01/rep-01/bomerang",
+          "graph_records": 41,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        },
+        {
+          "case": "runs/full-system-01/J01/rep-02/bomerang",
+          "graph_records": 41,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        },
+        {
+          "case": "runs/full-system-01/J01/rep-03/bomerang",
+          "graph_records": 41,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "J01",
+      "files": 113,
+      "uncompressed_bytes": 1298734,
+      "zip_bytes": 478694,
+      "nginx_20_mib_prediction": true,
+      "backend_30_mib_3000_files_150_mib_prediction": true
+    }
+  },
+  {
+    "id": "J02",
+    "state": "success",
+    "assessed_parser_outputs": true,
+    "causes": {
+      "unresolved_version": [
+        {
+          "case": "runs/full-system-01/J02/rep-01/bomerang",
+          "graph_records": 5,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        },
+        {
+          "case": "runs/full-system-01/J02/rep-02/bomerang",
+          "graph_records": 5,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        },
+        {
+          "case": "runs/full-system-01/J02/rep-03/bomerang",
+          "graph_records": 5,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "J02",
+      "files": 349,
+      "uncompressed_bytes": 5919607,
+      "zip_bytes": 1355382,
+      "nginx_20_mib_prediction": true,
+      "backend_30_mib_3000_files_150_mib_prediction": true
+    }
+  },
+  {
+    "id": "J03",
+    "state": "success",
+    "assessed_parser_outputs": true,
+    "causes": {
+      "unresolved_version": [
+        {
+          "case": "runs/full-system-01/J03/rep-01/bomerang",
+          "graph_records": 19,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        },
+        {
+          "case": "runs/full-system-01/J03/rep-02/bomerang",
+          "graph_records": 19,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        },
+        {
+          "case": "runs/full-system-01/J03/rep-03/bomerang",
+          "graph_records": 19,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "J03",
+      "files": 2052,
+      "uncompressed_bytes": 17968107,
+      "zip_bytes": 5328052,
+      "nginx_20_mib_prediction": true,
+      "backend_30_mib_3000_files_150_mib_prediction": true
+    }
+  },
+  {
+    "id": "J04",
+    "state": "partial_success",
+    "assessed_parser_outputs": true,
+    "causes": {
+      "java_parser": [
+        {
+          "evidence": "inputs/scoped/J04/retrofit/build.gradle:35-47; libs.* aliases and gradle/libs.versions.toml exist; all A graphs empty",
+          "interpretation": "observed Gradle version-catalog coverage gap; exact binary internal root cause not established"
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "J04",
+      "files": 965,
+      "uncompressed_bytes": 5845325,
+      "zip_bytes": 1680063,
+      "nginx_20_mib_prediction": true,
+      "backend_30_mib_3000_files_150_mib_prediction": true
+    }
+  },
+  {
+    "id": "J05",
+    "state": "failure",
+    "assessed_parser_outputs": false,
+    "causes": {
+      "api_input_limit": [
+        {
+          "case": "runs/full-system-01/J05/rep-01/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "압축 해제 크기 제한 초과"
+          }
+        },
+        {
+          "case": "runs/full-system-01/J05/rep-02/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "압축 해제 크기 제한 초과"
+          }
+        },
+        {
+          "case": "runs/full-system-01/J05/rep-03/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "압축 해제 크기 제한 초과"
+          }
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "J05",
+      "files": 3029,
+      "uncompressed_bytes": 21283697,
+      "zip_bytes": 6820684,
+      "nginx_20_mib_prediction": true,
+      "backend_30_mib_3000_files_150_mib_prediction": false
+    }
+  },
+  {
+    "id": "M01",
+    "state": "failure",
+    "assessed_parser_outputs": false,
+    "causes": {
+      "api_input_limit": [
+        {
+          "case": "runs/full-system-01/M01/rep-01/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "압축 해제 크기 제한 초과"
+          }
+        },
+        {
+          "case": "runs/full-system-01/M01/rep-02/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "압축 해제 크기 제한 초과"
+          }
+        },
+        {
+          "case": "runs/full-system-01/M01/rep-03/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "압축 해제 크기 제한 초과"
+          }
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "M01",
+      "files": 11775,
+      "uncompressed_bytes": 79025577,
+      "zip_bytes": 24220614,
+      "nginx_20_mib_prediction": false,
+      "backend_30_mib_3000_files_150_mib_prediction": false
+    }
+  },
+  {
+    "id": "M02",
+    "state": "failure",
+    "assessed_parser_outputs": false,
+    "causes": {
+      "api_input_limit": [
+        {
+          "case": "runs/full-system-01/M02/rep-01/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "압축 해제 크기 제한 초과"
+          }
+        },
+        {
+          "case": "runs/full-system-01/M02/rep-02/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "압축 해제 크기 제한 초과"
+          }
+        },
+        {
+          "case": "runs/full-system-01/M02/rep-03/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "압축 해제 크기 제한 초과"
+          }
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "M02",
+      "files": 10423,
+      "uncompressed_bytes": 79622431,
+      "zip_bytes": 25758405,
+      "nginx_20_mib_prediction": false,
+      "backend_30_mib_3000_files_150_mib_prediction": false
+    }
+  },
+  {
+    "id": "M03",
+    "state": "partial_success",
+    "assessed_parser_outputs": true,
+    "causes": {
+      "unresolved_version": [
+        {
+          "case": "runs/full-system-01/M03/rep-02/bomerang",
+          "graph_records": 18,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        },
+        {
+          "case": "runs/full-system-01/M03/rep-03/bomerang",
+          "graph_records": 18,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        }
+      ],
+      "osv_failure": [
+        {
+          "case": "runs/full-system-01/M03/rep-02/bomerang",
+          "failed_packages": 121
+        }
+      ],
+      "nvd_timeout": [
+        {
+          "case": "runs/full-system-01/M03/rep-01/bomerang",
+          "metadata": "runs/full-system-01/M03/rep-01/bomerang/http-responses/4624-384.json",
+          "host": "services.nvd.nist.gov",
+          "http_status": null,
+          "error_type": "TimeoutError",
+          "seconds": 15.872088999998596,
+          "request_utc": 1796198582.77348
+        },
+        {
+          "case": "runs/full-system-01/M03/rep-03/bomerang",
+          "metadata": "runs/full-system-01/M03/rep-03/bomerang/http-responses/41860-367.json",
+          "host": "services.nvd.nist.gov",
+          "http_status": null,
+          "error_type": "TimeoutError",
+          "seconds": 15.515894500000286,
+          "request_utc": 1796199126.1641552
+        }
+      ],
+      "backend_integration": [
+        {
+          "case": "runs/full-system-01/M03/rep-01/bomerang",
+          "evidence": "HTTP502 and source subprocess timeout at 600 seconds",
+          "type": "backend time budget / external lookup interaction, not import/module failure"
+        }
+      ],
+      "other": [
+        {
+          "evidence": "dependency_conflicts in observed graph records",
+          "interpretation": "multiple pins/incompatible direct pins across retained modules; module environment policy unresolved"
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [
+      {
+        "case": "runs/full-system-01/M03/rep-01/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-01/bomerang/http-responses/4624-384.json",
+        "host": "services.nvd.nist.gov",
+        "http_status": null,
+        "error_type": "TimeoutError",
+        "seconds": 15.872088999998596,
+        "request_utc": 1796198582.77348
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-212.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "ConnectionResetError",
+        "seconds": 2.604362399999445,
+        "request_utc": 1796198810.4441655
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-213.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.07343450000007579,
+        "request_utc": 1796198813.05064
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-214.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0009375999998155748,
+        "request_utc": 1796198813.1265025
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-215.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0008603000005678041,
+        "request_utc": 1796198813.129532
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-216.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0024140000004990725,
+        "request_utc": 1796198813.1318204
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-217.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005836999989696778,
+        "request_utc": 1796198813.1357691
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-218.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0007072000007610768,
+        "request_utc": 1796198813.1379719
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-219.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006969999994907994,
+        "request_utc": 1796198813.1399138
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-220.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0007263000006787479,
+        "request_utc": 1796198813.1421878
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-221.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.005876699999134871,
+        "request_utc": 1796198813.1446326
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-222.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006294000013440382,
+        "request_utc": 1796198813.152383
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-223.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0023087000008672476,
+        "request_utc": 1796198813.1544425
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-224.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0004888000003120396,
+        "request_utc": 1796198813.1580026
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-225.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005486999998538522,
+        "request_utc": 1796198813.1595805
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-226.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0007007000003795838,
+        "request_utc": 1796198813.161396
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-227.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.00041679999958432745,
+        "request_utc": 1796198813.163317
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-228.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0004208999998809304,
+        "request_utc": 1796198813.1648188
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-229.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005870000004506437,
+        "request_utc": 1796198813.1663284
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-230.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0010784999994939426,
+        "request_utc": 1796198813.169558
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-231.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0007771999989927281,
+        "request_utc": 1796198813.1726716
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-232.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005728999985876726,
+        "request_utc": 1796198813.1749995
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-233.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0008510999996360624,
+        "request_utc": 1796198813.1774657
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-234.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006281000005401438,
+        "request_utc": 1796198813.1796057
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-235.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005464000005304115,
+        "request_utc": 1796198813.181446
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-236.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005340999996406026,
+        "request_utc": 1796198813.1830144
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-237.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005225999993854202,
+        "request_utc": 1796198813.1845188
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-238.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0009480000007897615,
+        "request_utc": 1796198813.187128
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-239.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006548999990627635,
+        "request_utc": 1796198813.1897838
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-240.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006369999991875375,
+        "request_utc": 1796198813.1918318
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-241.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0008903999987524003,
+        "request_utc": 1796198813.1938598
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-242.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005934000000706874,
+        "request_utc": 1796198813.1961286
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-243.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0004995999988750555,
+        "request_utc": 1796198813.197921
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-244.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0004369999987829942,
+        "request_utc": 1796198813.199549
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-245.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006123999992269091,
+        "request_utc": 1796198813.2012548
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-246.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005433999995148042,
+        "request_utc": 1796198813.2030895
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-247.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005286000014166348,
+        "request_utc": 1796198813.2047355
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-248.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.002110999999786145,
+        "request_utc": 1796198813.2063973
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-249.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0012709000002359971,
+        "request_utc": 1796198813.2101655
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-250.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0024689999991096556,
+        "request_utc": 1796198813.21303
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-251.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0008412999995925929,
+        "request_utc": 1796198813.216818
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-252.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005731999990530312,
+        "request_utc": 1796198813.218788
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-253.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005570000012085075,
+        "request_utc": 1796198813.2206867
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-254.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005725999999413034,
+        "request_utc": 1796198813.2224402
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-255.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006090000006224727,
+        "request_utc": 1796198813.2242336
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-256.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0010633000001689652,
+        "request_utc": 1796198813.2260976
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-257.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.000638999999864609,
+        "request_utc": 1796198813.2287004
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-258.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005031000000599306,
+        "request_utc": 1796198813.230546
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-259.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.00043430000005173497,
+        "request_utc": 1796198813.2320628
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-260.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005257000011624768,
+        "request_utc": 1796198813.2335842
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-261.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005540000001929002,
+        "request_utc": 1796198813.2351856
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-262.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0004884000009042211,
+        "request_utc": 1796198813.236891
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-263.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005086000001028879,
+        "request_utc": 1796198813.2385452
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-264.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0017423000008420786,
+        "request_utc": 1796198813.2402618
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-265.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0007321000011870638,
+        "request_utc": 1796198813.2439187
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-266.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0007949000009830343,
+        "request_utc": 1796198813.2463658
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-267.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006152999994810671,
+        "request_utc": 1796198813.2489822
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-268.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005173999998078216,
+        "request_utc": 1796198813.2508872
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-269.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006632999993598787,
+        "request_utc": 1796198813.2527442
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-270.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0004042000000481494,
+        "request_utc": 1796198813.2545674
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-271.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0004975000010745134,
+        "request_utc": 1796198813.2559912
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-272.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.000532500000190339,
+        "request_utc": 1796198813.2576716
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-273.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0027893999995285412,
+        "request_utc": 1796198813.259437
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-274.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0007098999994923361,
+        "request_utc": 1796198813.26379
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-275.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.000782499999331776,
+        "request_utc": 1796198813.2660782
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-276.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0007076999991113553,
+        "request_utc": 1796198813.2684147
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-277.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005932000003667781,
+        "request_utc": 1796198813.2704954
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-278.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006882999987283256,
+        "request_utc": 1796198813.2722166
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-279.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005870999993931036,
+        "request_utc": 1796198813.2742803
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-280.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0008739999993849779,
+        "request_utc": 1796198813.2760653
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-281.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006015999988449039,
+        "request_utc": 1796198813.2783344
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-282.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.00047699999959149864,
+        "request_utc": 1796198813.2802036
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-283.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005657999990944518,
+        "request_utc": 1796198813.2817035
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-284.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005030000011174707,
+        "request_utc": 1796198813.2836432
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-285.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006677999990643002,
+        "request_utc": 1796198813.2853885
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-286.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006545000014739344,
+        "request_utc": 1796198813.2875447
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-287.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006809999995311955,
+        "request_utc": 1796198813.2897637
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-288.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0007390999999188352,
+        "request_utc": 1796198813.2918108
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-289.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0007870999997976469,
+        "request_utc": 1796198813.294107
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-290.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0007134999996196711,
+        "request_utc": 1796198813.2965343
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-291.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0007768999985273695,
+        "request_utc": 1796198813.2988284
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-292.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0009709999994811369,
+        "request_utc": 1796198813.3012044
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-293.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005899000007048016,
+        "request_utc": 1796198813.3042297
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-294.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006216000001586508,
+        "request_utc": 1796198813.3060944
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-295.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.00046800000018265564,
+        "request_utc": 1796198813.3077178
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-296.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0008560999995097518,
+        "request_utc": 1796198813.3094935
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-297.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0004571999998006504,
+        "request_utc": 1796198813.3116126
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-298.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.000481999999465188,
+        "request_utc": 1796198813.3132522
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-299.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005048999992141034,
+        "request_utc": 1796198813.314892
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-300.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005732999998144805,
+        "request_utc": 1796198813.3165822
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-301.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005445999995572492,
+        "request_utc": 1796198813.3183742
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-302.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0004688000008172821,
+        "request_utc": 1796198813.3201444
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-303.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005151999994268408,
+        "request_utc": 1796198813.321795
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-304.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0012925000010000076,
+        "request_utc": 1796198813.323506
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-305.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006338000002870103,
+        "request_utc": 1796198813.3260467
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-306.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0007674999997107079,
+        "request_utc": 1796198813.3283687
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-307.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.00044949999937671237,
+        "request_utc": 1796198813.3303227
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-308.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005629999996017432,
+        "request_utc": 1796198813.3319247
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-309.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005612000004475703,
+        "request_utc": 1796198813.3337827
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-310.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.002382200000283774,
+        "request_utc": 1796198813.3355656
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-311.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006577000003744615,
+        "request_utc": 1796198813.3392303
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-312.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.00044069999967177864,
+        "request_utc": 1796198813.340836
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-313.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005481000007421244,
+        "request_utc": 1796198813.3423095
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-314.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005294999991747318,
+        "request_utc": 1796198813.3441153
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-315.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005425999988801777,
+        "request_utc": 1796198813.3457818
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-316.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.00046159999874362256,
+        "request_utc": 1796198813.3474975
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-317.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005096000004414236,
+        "request_utc": 1796198813.3492181
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-318.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0013466000000335043,
+        "request_utc": 1796198813.3509688
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-319.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0004998000003979541,
+        "request_utc": 1796198813.3534818
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-320.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0004748999999719672,
+        "request_utc": 1796198813.3550751
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-321.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005199999995966209,
+        "request_utc": 1796198813.3566837
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-322.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.02283779999925173,
+        "request_utc": 1796198813.3584096
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-323.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.000552100000277278,
+        "request_utc": 1796198813.3826423
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-324.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006410000005416805,
+        "request_utc": 1796198813.384558
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-325.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0009102000003622379,
+        "request_utc": 1796198813.387952
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-326.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0004486999987420859,
+        "request_utc": 1796198813.390086
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-327.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0004991999994672369,
+        "request_utc": 1796198813.3916812
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-328.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0005063000007794471,
+        "request_utc": 1796198813.3932498
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-329.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0007588999997096835,
+        "request_utc": 1796198813.3949306
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-330.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0006309999989753123,
+        "request_utc": 1796198813.397949
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-331.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0004554999995889375,
+        "request_utc": 1796198813.3997273
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-02/bomerang/http-responses/11696-332.json",
+        "host": "api.osv.dev",
+        "http_status": null,
+        "error_type": "URLError",
+        "seconds": 0.0004912000003969297,
+        "request_utc": 1796198813.4012527
+      },
+      {
+        "case": "runs/full-system-01/M03/rep-03/bomerang",
+        "metadata": "runs/full-system-01/M03/rep-03/bomerang/http-responses/41860-367.json",
+        "host": "services.nvd.nist.gov",
+        "http_status": null,
+        "error_type": "TimeoutError",
+        "seconds": 15.515894500000286,
+        "request_utc": 1796199126.1641552
+      }
+    ],
+    "input_limits": {
+      "id": "M03",
+      "files": 341,
+      "uncompressed_bytes": 6051470,
+      "zip_bytes": 4610774,
+      "nginx_20_mib_prediction": true,
+      "backend_30_mib_3000_files_150_mib_prediction": true
+    }
+  },
+  {
+    "id": "M04",
+    "state": "success",
+    "assessed_parser_outputs": true,
+    "causes": {
+      "unresolved_version": [
+        {
+          "case": "runs/full-system-01/M04/rep-01/bomerang",
+          "graph_records": 25,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        },
+        {
+          "case": "runs/full-system-01/M04/rep-02/bomerang",
+          "graph_records": 25,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        },
+        {
+          "case": "runs/full-system-01/M04/rep-03/bomerang",
+          "graph_records": 25,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        },
+        {
+          "case": "runs/M04-clean-replacement-01/attempt-01/bomerang",
+          "graph_records": 25,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        }
+      ],
+      "other": [
+        {
+          "evidence": "dependency_conflicts in observed graph records",
+          "interpretation": "multiple pins/incompatible direct pins across retained modules; module environment policy unresolved"
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "M04",
+      "files": 634,
+      "uncompressed_bytes": 7060648,
+      "zip_bytes": 3235387,
+      "nginx_20_mib_prediction": true,
+      "backend_30_mib_3000_files_150_mib_prediction": true
+    }
+  },
+  {
+    "id": "M05",
+    "state": "success",
+    "assessed_parser_outputs": true,
+    "causes": {
+      "unresolved_version": [
+        {
+          "case": "runs/full-system-01/M05/rep-01/bomerang",
+          "graph_records": 74,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        },
+        {
+          "case": "runs/full-system-01/M05/rep-02/bomerang",
+          "graph_records": 74,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        },
+        {
+          "case": "runs/full-system-01/M05/rep-03/bomerang",
+          "graph_records": 74,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        }
+      ],
+      "other": [
+        {
+          "evidence": "dependency_conflicts in observed graph records",
+          "interpretation": "multiple pins/incompatible direct pins across retained modules; module environment policy unresolved"
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "M05",
+      "files": 1146,
+      "uncompressed_bytes": 8712858,
+      "zip_bytes": 3181238,
+      "nginx_20_mib_prediction": true,
+      "backend_30_mib_3000_files_150_mib_prediction": true
+    }
+  },
+  {
+    "id": "M06",
+    "state": "partial_success",
+    "assessed_parser_outputs": true,
+    "causes": {
+      "unresolved_version": [
+        {
+          "case": "runs/full-system-01/M06/rep-01/bomerang",
+          "graph_records": 44,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        },
+        {
+          "case": "runs/full-system-01/M06/rep-02/bomerang",
+          "graph_records": 44,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        },
+        {
+          "case": "runs/full-system-01/M06/rep-03/bomerang",
+          "graph_records": 44,
+          "policy": "resolve_maven=false; source uncertainty retained, not automatically parser failure"
+        }
+      ],
+      "nvd_timeout": [
+        {
+          "case": "runs/full-system-01/M06/rep-02/bomerang",
+          "metadata": "runs/full-system-01/M06/rep-02/bomerang/http-responses/29804-27.json",
+          "host": "services.nvd.nist.gov",
+          "http_status": null,
+          "error_type": "TimeoutError",
+          "seconds": 15.533474200001365,
+          "request_utc": 1796210720.607392
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [
+      {
+        "case": "runs/full-system-01/M06/rep-02/bomerang",
+        "metadata": "runs/full-system-01/M06/rep-02/bomerang/http-responses/29804-27.json",
+        "host": "services.nvd.nist.gov",
+        "http_status": null,
+        "error_type": "TimeoutError",
+        "seconds": 15.533474200001365,
+        "request_utc": 1796210720.607392
+      }
+    ],
+    "input_limits": {
+      "id": "M06",
+      "files": 580,
+      "uncompressed_bytes": 2166886,
+      "zip_bytes": 845199,
+      "nginx_20_mib_prediction": true,
+      "backend_30_mib_3000_files_150_mib_prediction": true
+    }
+  },
+  {
+    "id": "M07",
+    "state": "failure",
+    "assessed_parser_outputs": false,
+    "causes": {
+      "api_input_limit": [
+        {
+          "case": "runs/full-system-01/M07/rep-01/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "압축 해제 크기 제한 초과"
+          }
+        },
+        {
+          "case": "runs/full-system-01/M07/rep-02/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "압축 해제 크기 제한 초과"
+          }
+        },
+        {
+          "case": "runs/full-system-01/M07/rep-03/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "압축 해제 크기 제한 초과"
+          }
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "M07",
+      "files": 5587,
+      "uncompressed_bytes": 66752231,
+      "zip_bytes": 18997642,
+      "nginx_20_mib_prediction": true,
+      "backend_30_mib_3000_files_150_mib_prediction": false
+    }
+  },
+  {
+    "id": "M08",
+    "state": "failure",
+    "assessed_parser_outputs": false,
+    "causes": {
+      "api_input_limit": [
+        {
+          "case": "runs/full-system-01/M08/rep-01/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "30MB 이하 ZIP만 지원"
+          }
+        },
+        {
+          "case": "runs/full-system-01/M08/rep-02/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "30MB 이하 ZIP만 지원"
+          }
+        },
+        {
+          "case": "runs/full-system-01/M08/rep-03/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "30MB 이하 ZIP만 지원"
+          }
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "M08",
+      "files": 1722,
+      "uncompressed_bytes": 94719551,
+      "zip_bytes": 74396065,
+      "nginx_20_mib_prediction": false,
+      "backend_30_mib_3000_files_150_mib_prediction": false
+    }
+  },
+  {
+    "id": "M09",
+    "state": "failure",
+    "assessed_parser_outputs": false,
+    "causes": {
+      "api_input_limit": [
+        {
+          "case": "runs/full-system-01/M09/rep-01/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "30MB 이하 ZIP만 지원"
+          }
+        },
+        {
+          "case": "runs/full-system-01/M09/rep-02/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "30MB 이하 ZIP만 지원"
+          }
+        },
+        {
+          "case": "runs/full-system-01/M09/rep-03/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "30MB 이하 ZIP만 지원"
+          }
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "M09",
+      "files": 13898,
+      "uncompressed_bytes": 112654238,
+      "zip_bytes": 44272125,
+      "nginx_20_mib_prediction": false,
+      "backend_30_mib_3000_files_150_mib_prediction": false
+    }
+  },
+  {
+    "id": "M10",
+    "state": "failure",
+    "assessed_parser_outputs": false,
+    "causes": {
+      "api_input_limit": [
+        {
+          "case": "runs/full-system-01/M10/rep-01/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "30MB 이하 ZIP만 지원"
+          }
+        },
+        {
+          "case": "runs/full-system-01/M10/rep-02/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "30MB 이하 ZIP만 지원"
+          }
+        },
+        {
+          "case": "runs/full-system-01/M10/rep-03/bomerang",
+          "HTTP": 413,
+          "response": {
+            "detail": "30MB 이하 ZIP만 지원"
+          }
+        }
+      ]
+    },
+    "absent_evidence_is_not_proof_of_no_problem": true,
+    "external_failures": [],
+    "input_limits": {
+      "id": "M10",
+      "files": 22119,
+      "uncompressed_bytes": 468382275,
+      "zip_bytes": 286160590,
+      "nginx_20_mib_prediction": false,
+      "backend_30_mib_3000_files_150_mib_prediction": false
+    }
+  }
+]

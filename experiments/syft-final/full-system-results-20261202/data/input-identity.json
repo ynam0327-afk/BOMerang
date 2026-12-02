@@ -1,0 +1,182 @@
+[
+  {
+    "id": "P01",
+    "repository": "pallets/flask",
+    "commit": "2c1b30d0503cfb064f1cb252e6614a06915a362a",
+    "input_zip_sha256": "229826f95bcb2e7c44d8b28bd31144dd28c1bd7bf477f5911a08cc134b8df2cf",
+    "upstream_archive_sha256": "1ad3912b202fcbf4398d5cf395ea3ef0769d1a7c5d87208af9c003268c9abd50",
+    "scope_sha256": "16d2cb2de0fcaa71d804c2af54c0d0202fabb3a80bb28ceca36cc87acb912e0d",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/P01.json"
+  },
+  {
+    "id": "P02",
+    "repository": "encode/httpx",
+    "commit": "26d48e0634e6ee9cdc0533996db289ce4b430177",
+    "input_zip_sha256": "57b164f871b62deba0e72943231b53a06faf9b3c1680bde45f8f7ac77093db0c",
+    "upstream_archive_sha256": "0bbe6c1b73493a8a059f3de176a897b02f6531409d36cd92658b73443fc93a9c",
+    "scope_sha256": "a7f107471161131b40520592e70529a66e6be9a37fd118fa1fd52e1c6b209ea2",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/P02.json"
+  },
+  {
+    "id": "P03",
+    "repository": "psf/requests",
+    "commit": "0e322af87745eff34caffe4df68456ebc20d9068",
+    "input_zip_sha256": "883758a7d01d2fe50feb7882966f46be8309d93ee3f57e23c5a89488cad9c043",
+    "upstream_archive_sha256": "706ac73e0ff00779543dc4dceaf11127cc1d927c5bc551d74729107a70d9a311",
+    "scope_sha256": "5f8102a8f9f7d444c3002a45ff3952871ddd62db330b581b3049ea7064d56e33",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/P03.json"
+  },
+  {
+    "id": "P04",
+    "repository": "python-poetry/poetry",
+    "commit": "3cc663a738522c90dc2b50fcadc74e39ada4b73a",
+    "input_zip_sha256": "e3384e9224345fa528ca745ae0e228f45e7b798e5c3ae1289ad342f42254e81a",
+    "upstream_archive_sha256": "d74f6b1c3f33fae0a7f773844e78c687d7b8adbdc0a446eef0796c17178aad96",
+    "scope_sha256": "74fafaf27532a34178f70a298d09bb9db8588c53b7d56b886bbceb257a56f322",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/P04.json"
+  },
+  {
+    "id": "P05",
+    "repository": "pypa/pipenv",
+    "commit": "23a8219259c2915799fdf76da10a4c0ac75aed22",
+    "input_zip_sha256": "1811d179161ae8aa66e920f2caa3646c2ef32d178f8e87e4114c5df4c33e807f",
+    "upstream_archive_sha256": "3d817a63c673369d364ed9241a4f4512ec23c9a04effadabe3176d651fdf812c",
+    "scope_sha256": "f04e9336f3d6ef71f12cbe4c30aaf3d58361f101a8ffb20daa628727b923a479",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/P05.json"
+  },
+  {
+    "id": "J01",
+    "repository": "spring-projects/spring-petclinic",
+    "commit": "6b2ad3e46f086bcafdb102314a605e837f582e1e",
+    "input_zip_sha256": "4e9151f5bffbd7853fcfa9236b02282cbe45e6b0b273e533f6be0a3b8faa8379",
+    "upstream_archive_sha256": "c95fa4cea250e78fdfe64887b1cfea5ac19844f5b664a3b691b37282db00bed5",
+    "scope_sha256": "74b110a06d68f652eeea871782d082902f03870d9bd6228c537223d5c167f746",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/J01.json"
+  },
+  {
+    "id": "J02",
+    "repository": "apache/commons-lang",
+    "commit": "c36653f6e2f547d8eff95f4a44ccc655caba6c5a",
+    "input_zip_sha256": "df42f9ef6f1ac89a74b92a40d46cfaca9ac46e81bcebe635465547462d062122",
+    "upstream_archive_sha256": "2ea27dbfc708dd56b078527e5c4c51974e6a9fdc19400ccb000f8a8bb192acc5",
+    "scope_sha256": "58ff0bc3a245698cda04bd46a5053941c65c6ac2080b170fef14a5167eb3dda6",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/J02.json"
+  },
+  {
+    "id": "J03",
+    "repository": "google/guava",
+    "commit": "8430f19596cd4440de48e31d6c5f29f3966777ed",
+    "input_zip_sha256": "8a8b51a7a41dfb37bba0cd3eeb9b4a5ee0da6791e094b7394d9ac664989ae7ae",
+    "upstream_archive_sha256": "39e1344f520cc7515ee20510f8f069bc07e836a4e4a924ecdc924fd36e0e1154",
+    "scope_sha256": "3511a37c69c359731b55a357c3fa650ffd353fd696a6c3a6a6c73329dffac4f0",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/J03.json"
+  },
+  {
+    "id": "J04",
+    "repository": "square/retrofit",
+    "commit": "3e8c18a3aaf0fa3197fef7701cff9faa4e603056",
+    "input_zip_sha256": "cfe7d0770a14ad4a91ffdc5465deeb4d99ce59178cd4c5a2d38d5eaf7cbaf995",
+    "upstream_archive_sha256": "1e72140f5a83f425fdaa90658f305b4a48c27856eec5e8d96a3673df3366d3e8",
+    "scope_sha256": "377c2a7e5bc65879d7baba21e139a3a70fa0cb6e7db5ec0d31b1605743fcbf08",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/J04.json"
+  },
+  {
+    "id": "J05",
+    "repository": "spring-projects/spring-security",
+    "commit": "187895ce347cb342820b9f9eccbd594baad970d2",
+    "input_zip_sha256": "09e07a0193a23b3c06c3822e63cd335e2dc43fd471791f1e8d10f57778029a46",
+    "upstream_archive_sha256": "5047355473a8999194f5a1d04cd2a9f30c3ae406530d6eb5e32df38589455c8c",
+    "scope_sha256": "d15a800f3b7b9171c1f6ba9744cfe0960494a9885ec5dd16669a66d550569ad6",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/J05.json"
+  },
+  {
+    "id": "M01",
+    "repository": "apache/flink",
+    "commit": "bd85c7e3146d871ae498b5a73dbad88a871746ca",
+    "input_zip_sha256": "4346590deeac5e9b365d36294e3a50037896eb1aaeeb2a072f6f1086616a4a50",
+    "upstream_archive_sha256": "df15f07c77fd3520c5404462f9e8823bc33b2d60fdb0132803ef050ce505956c",
+    "scope_sha256": "6fb44929aae8671b17758d2f46acc87e1159b901f35307182b3073cd18d84b39",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/M01.json"
+  },
+  {
+    "id": "M02",
+    "repository": "apache/beam",
+    "commit": "5307bd5e7625edec09ec91aed16a4085a9139847",
+    "input_zip_sha256": "99436c679be37886a9ae36afaa16ab6cc21efc25621b0b8de6632c6afbb50292",
+    "upstream_archive_sha256": "7e282d782a3415cff66d04aee682f3146cade5dfa7bacdface25a6117880b477",
+    "scope_sha256": "039082953b51040f48ef3e6236ef050543d4debc9e4f5befe8c7edab3d7ccffd",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/M02.json"
+  },
+  {
+    "id": "M03",
+    "repository": "GoogleCloudPlatform/microservices-demo",
+    "commit": "c7cb6d5bfd6ea3aed768634ebbcb98cb7a523712",
+    "input_zip_sha256": "260e1b6554437198386ea7b9f3f985b18658349b455bd7d9c0f5fccf488bcad9",
+    "upstream_archive_sha256": "07de3097df909b179c7e2032f4aae711582ac6168528553721fb71ebbc281fc3",
+    "scope_sha256": "9bf9ce59615f8938a6a7b2b1c081b3d54abe72a2aa5d0d7d66b515c9acda9eb6",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/M03.json"
+  },
+  {
+    "id": "M04",
+    "repository": "open-telemetry/opentelemetry-demo",
+    "commit": "eae3e8691a3349dee133b8754ec9a47868769e98",
+    "input_zip_sha256": "57751a8156bad3f037ce524236c3ec5a700005eab5b8b4ee05c2dcd516d5bf9a",
+    "upstream_archive_sha256": "fcea1db4de63d0780a2e69f17c8d07e11fce18264c49627f90628e2bd974126c",
+    "scope_sha256": "c5508a0eafda440843dfbde35c85c7e41ecc599ac1f5a0c4db4c530902a21d95",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/M04.json"
+  },
+  {
+    "id": "M05",
+    "repository": "apache/sedona",
+    "commit": "3f2cad799b8740305b418b47a825ae23c2bd01be",
+    "input_zip_sha256": "a545adafa35708d26406e901088d5be242f835c448e69e9d214c14564ef764cc",
+    "upstream_archive_sha256": "56c79c58d96ffac8dcaf97d15a8cbfac2c817043075ddaef473246bad9447c5b",
+    "scope_sha256": "ab2b477c3645af546a92ac16b7091628d0f12b194b00943a1f3430da67738325",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/M05.json"
+  },
+  {
+    "id": "M06",
+    "repository": "apache/flink-statefun",
+    "commit": "accd75ea0109845c4b4c0ddd74021147af1439d4",
+    "input_zip_sha256": "6c9fda568e0cd5c2f5378d5c5119b334e7e08b11262d432aec3efd363530e1cc",
+    "upstream_archive_sha256": "789d0efc4e669ae6f6233c328165da977ff92e4b5423ead7e5546161cd5f63e3",
+    "scope_sha256": "f5bf56cb16fc90aa4a02f6e1824e1389883f17b8b888c2d0ceed2437f8ec4848",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/M06.json"
+  },
+  {
+    "id": "M07",
+    "repository": "apache/spark",
+    "commit": "91cf8294f8a454b2356a2dbf215b74c6713edb81",
+    "input_zip_sha256": "04f6ff02170bf088b764807448b672ba6316bcf0ba0733dde65d5586254dd18b",
+    "upstream_archive_sha256": "86e956c76c931f7e67f1d75561ab3f6c7202fd6e53604c181251abc7911c9960",
+    "scope_sha256": "4a8b1fabe51b26c39eafe43505932be597a8a93615b8e94b1787fedca4347a34",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/M07.json"
+  },
+  {
+    "id": "M08",
+    "repository": "feast-dev/feast",
+    "commit": "031a3b5ea758b985cf2448d79004eab63c7c05fc",
+    "input_zip_sha256": "2d28543cdc97dd47110db101aed839677169cfe1ad52bb8941612992277ffa5b",
+    "upstream_archive_sha256": "bc4ce6628286a25057cae3add677a36eafaa7d79be0116b45ad7db66673dc7d3",
+    "scope_sha256": "a7b4a7ff307fc54d2fe786d336b0da95ccd4282b4475c6eb75c695fa3ae7e75b",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/M08.json"
+  },
+  {
+    "id": "M09",
+    "repository": "datahub-project/datahub",
+    "commit": "fa30337081cf4ad4a0bc3159c765f8de74a738e9",
+    "input_zip_sha256": "00af182f3094a562e1d8960385ec53231ff3ecd54ceef7b1631e18b1d7dd242e",
+    "upstream_archive_sha256": "5b2baed714c76e72ce3b3c8b0cc6b0aaab2a855f7eb4cb627ccd104181af74ba",
+    "scope_sha256": "9d2da03c3b74f90f014b4cbd18dcd6d9b6b0e1bc612f31c69e566147a7c0283e",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/M09.json"
+  },
+  {
+    "id": "M10",
+    "repository": "open-metadata/OpenMetadata",
+    "commit": "a547f11699f4ab7e66ea27b27647529a78a77a97",
+    "input_zip_sha256": "a6a61f8e99f69623e6b61bbbf4487f6e2d90174339eacb4679940b32a8fdda14",
+    "upstream_archive_sha256": "02297361569aa898a29673d3d1132d8ba8a3b34751083b671ccc13284d79c00f",
+    "scope_sha256": "a257fe0f212e606529e4955c15fdd8c876e1911f7827b5c7b6a22b47172d7b70",
+    "scope_link": "https://github.com/ynam0327-afk/BOMerang/blob/f10dfd69ec93fd39e1bce022a250831edfa3b89e/experiments/syft-final/commands/scopes/M10.json"
+  }
+]

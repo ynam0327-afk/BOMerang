@@ -1,0 +1,17 @@
+{
+  "summary_JSON_numeric_review": "available with public packet and Python standard library; verify hashes and stated scope",
+  "raw_CVE_review": "requires separately approved delivery copies and manifest; not available from Git checkout alone",
+  "full_analyze_py_regeneration": "requires complete original EXPERIMENT_BASE, frozen/scoped inputs and original reports; proposed minimal safe archives alone do not satisfy it",
+  "full_system_reexecution": "not performed or authorized in this sharing stage",
+  "dependencies_recorded_in_packet": [
+    "Python 3.14.3 baseline",
+    "Matplotlib 3.11.2",
+    "numpy 2.5.5"
+  ],
+  "additional_dependency_lock_needed": [
+    "packaging version and import precedence for analysis vs plotting environment",
+    "Pillow and remaining plotting dependencies/wheel hashes"
+  ],
+  "original_source_inputs_not_shipped": true,
+  "source_sha_vs_delivery_sha_distinct": true
+}

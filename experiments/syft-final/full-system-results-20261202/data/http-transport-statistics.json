@@ -1,0 +1,502 @@
+[
+  {
+    "id": "P01",
+    "normal_n": 3,
+    "OSV_http_call_seconds_sum": {
+      "n": 3,
+      "median": 8.899274400002469,
+      "min": 8.551778200002445,
+      "max": 10.262612000000445,
+      "population_stddev": 0.7383461482558534
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 3,
+      "median": 6.9452184999991005,
+      "min": 6.513948299998447,
+      "max": 8.433222500001648,
+      "population_stddev": 0.8221762006495061
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    }
+  },
+  {
+    "id": "P02",
+    "normal_n": 3,
+    "OSV_http_call_seconds_sum": {
+      "n": 3,
+      "median": 71.8900937999988,
+      "min": 61.14910140000029,
+      "max": 72.59041859999888,
+      "population_stddev": 5.2362318070377505
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 3,
+      "median": 15.699949699997887,
+      "min": 15.315043000000514,
+      "max": 17.233593799999653,
+      "population_stddev": 0.8287242246938918
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 3,
+      "median": 77.71227119999276,
+      "min": 70.53751440000087,
+      "max": 111.12553080000544,
+      "population_stddev": 17.686498703574582
+    }
+  },
+  {
+    "id": "P03",
+    "normal_n": 3,
+    "OSV_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    }
+  },
+  {
+    "id": "P04",
+    "normal_n": 3,
+    "OSV_http_call_seconds_sum": {
+      "n": 3,
+      "median": 41.204503199998726,
+      "min": 36.664157900000646,
+      "max": 48.182854500008034,
+      "population_stddev": 4.737468776473806
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    }
+  },
+  {
+    "id": "P05",
+    "normal_n": 3,
+    "OSV_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    }
+  },
+  {
+    "id": "J01",
+    "normal_n": 3,
+    "OSV_http_call_seconds_sum": {
+      "n": 3,
+      "median": 2.1067868000009184,
+      "min": 1.940417100000559,
+      "max": 2.2836004000000685,
+      "population_stddev": 0.14012561968201656
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    }
+  },
+  {
+    "id": "J02",
+    "normal_n": 3,
+    "OSV_http_call_seconds_sum": {
+      "n": 3,
+      "median": 2.154070299999148,
+      "min": 1.7939714999993157,
+      "max": 2.862558800001352,
+      "population_stddev": 0.4439101408221081
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    }
+  },
+  {
+    "id": "J03",
+    "normal_n": 3,
+    "OSV_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    }
+  },
+  {
+    "id": "J04",
+    "normal_n": 3,
+    "OSV_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    }
+  },
+  {
+    "id": "J05",
+    "normal_n": 0,
+    "OSV_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    }
+  },
+  {
+    "id": "M01",
+    "normal_n": 0,
+    "OSV_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    }
+  },
+  {
+    "id": "M02",
+    "normal_n": 0,
+    "OSV_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    }
+  },
+  {
+    "id": "M03",
+    "normal_n": 0,
+    "OSV_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    }
+  },
+  {
+    "id": "M04",
+    "normal_n": 3,
+    "OSV_http_call_seconds_sum": {
+      "n": 3,
+      "median": 142.1724720000093,
+      "min": 140.61669289999918,
+      "max": 145.9256927999886,
+      "population_stddev": 2.228417348690756
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 3,
+      "median": 46.14404099998501,
+      "min": 46.121449099995516,
+      "max": 54.534394600006635,
+      "population_stddev": 3.9605863190175143
+    }
+  },
+  {
+    "id": "M05",
+    "normal_n": 3,
+    "OSV_http_call_seconds_sum": {
+      "n": 3,
+      "median": 64.02607890000581,
+      "min": 63.64147470000535,
+      "max": 68.4698499999904,
+      "population_stddev": 2.191098912956236
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 3,
+      "median": 1.565193399994314,
+      "min": 1.5375282000022708,
+      "max": 1.5876405999988492,
+      "population_stddev": 0.020495237148774163
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 3,
+      "median": 16.73544409998067,
+      "min": 15.642279499985307,
+      "max": 46.323190400016756,
+      "population_stddev": 14.212467271978934
+    }
+  },
+  {
+    "id": "M06",
+    "normal_n": 2,
+    "OSV_http_call_seconds_sum": {
+      "n": 2,
+      "median": 12.51810939999632,
+      "min": 6.981593699994846,
+      "max": 18.054625099997793,
+      "population_stddev": 5.536515700001473
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 2,
+      "median": 12.46217280000019,
+      "min": 12.324949300000299,
+      "max": 12.59939630000008,
+      "population_stddev": 0.13722349999989092
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 2,
+      "median": 0.0,
+      "min": 0,
+      "max": 0,
+      "population_stddev": 0.0
+    }
+  },
+  {
+    "id": "M07",
+    "normal_n": 0,
+    "OSV_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    }
+  },
+  {
+    "id": "M08",
+    "normal_n": 0,
+    "OSV_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    }
+  },
+  {
+    "id": "M09",
+    "normal_n": 0,
+    "OSV_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    }
+  },
+  {
+    "id": "M10",
+    "normal_n": 0,
+    "OSV_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    },
+    "NVD_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    },
+    "PyPI_http_call_seconds_sum": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null,
+      "population_stddev": null
+    }
+  }
+]

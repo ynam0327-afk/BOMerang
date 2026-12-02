@@ -1,0 +1,291 @@
+{
+  "id": "J02",
+  "representative_pair": {
+    "a": "runs/full-system-01/J02/rep-01/bomerang",
+    "b": "runs/full-system-01/J02/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "comparable": true,
+  "graph_name": {
+    "a": 7,
+    "b": 8,
+    "intersection": 7,
+    "a_only_count": 0,
+    "b_only_count": 1,
+    "a_only": [],
+    "b_only": [
+      [
+        "maven",
+        "org.apache.commons:commons-lang3"
+      ]
+    ],
+    "common": [
+      [
+        "maven",
+        "org.apache.commons:commons-text"
+      ],
+      [
+        "maven",
+        "org.easymock:easymock"
+      ],
+      [
+        "maven",
+        "org.junit-pioneer:junit-pioneer"
+      ],
+      [
+        "maven",
+        "org.junit.jupiter:junit-jupiter"
+      ],
+      [
+        "maven",
+        "org.mockito:mockito-inline"
+      ],
+      [
+        "maven",
+        "org.openjdk.jmh:jmh-core"
+      ],
+      [
+        "maven",
+        "org.openjdk.jmh:jmh-generator-annprocess"
+      ]
+    ],
+    "jaccard": 0.875,
+    "not_accuracy": true
+  },
+  "graph_name_version_frozen": {
+    "a": 7,
+    "b": 8,
+    "intersection": 2,
+    "a_only_count": 5,
+    "b_only_count": 6,
+    "a_only": [
+      [
+        "maven",
+        "org.junit-pioneer:junit-pioneer",
+        null
+      ],
+      [
+        "maven",
+        "org.junit.jupiter:junit-jupiter",
+        null
+      ],
+      [
+        "maven",
+        "org.mockito:mockito-inline",
+        null
+      ],
+      [
+        "maven",
+        "org.openjdk.jmh:jmh-core",
+        null
+      ],
+      [
+        "maven",
+        "org.openjdk.jmh:jmh-generator-annprocess",
+        null
+      ]
+    ],
+    "b_only": [
+      [
+        "maven",
+        "org.apache.commons:commons-lang3",
+        "3.22.1-SNAPSHOT"
+      ],
+      [
+        "maven",
+        "org.junit-pioneer:junit-pioneer",
+        "UNKNOWN"
+      ],
+      [
+        "maven",
+        "org.junit.jupiter:junit-jupiter",
+        "UNKNOWN"
+      ],
+      [
+        "maven",
+        "org.mockito:mockito-inline",
+        "UNKNOWN"
+      ],
+      [
+        "maven",
+        "org.openjdk.jmh:jmh-core",
+        "UNKNOWN"
+      ],
+      [
+        "maven",
+        "org.openjdk.jmh:jmh-generator-annprocess",
+        "UNKNOWN"
+      ]
+    ],
+    "common": [
+      [
+        "maven",
+        "org.apache.commons:commons-text",
+        "1.15.0"
+      ],
+      [
+        "maven",
+        "org.easymock:easymock",
+        "5.6.0"
+      ]
+    ],
+    "jaccard": 0.15384615384615385,
+    "not_accuracy": true
+  },
+  "observed_all_layers_name": {
+    "a": 7,
+    "b": 8,
+    "intersection": 7,
+    "a_only_count": 0,
+    "b_only_count": 1,
+    "a_only": [],
+    "b_only": [
+      [
+        "maven",
+        "org.apache.commons:commons-lang3"
+      ]
+    ],
+    "common": [
+      [
+        "maven",
+        "org.apache.commons:commons-text"
+      ],
+      [
+        "maven",
+        "org.easymock:easymock"
+      ],
+      [
+        "maven",
+        "org.junit-pioneer:junit-pioneer"
+      ],
+      [
+        "maven",
+        "org.junit.jupiter:junit-jupiter"
+      ],
+      [
+        "maven",
+        "org.mockito:mockito-inline"
+      ],
+      [
+        "maven",
+        "org.openjdk.jmh:jmh-core"
+      ],
+      [
+        "maven",
+        "org.openjdk.jmh:jmh-generator-annprocess"
+      ]
+    ],
+    "jaccard": 0.875,
+    "not_accuracy": true
+  },
+  "nonempty_reported_version_text": {
+    "a": 2,
+    "b": 8,
+    "intersection": 2,
+    "a_only_count": 0,
+    "b_only_count": 6,
+    "a_only": [],
+    "b_only": [
+      [
+        "maven",
+        "org.apache.commons:commons-lang3",
+        "3.22.1-SNAPSHOT"
+      ],
+      [
+        "maven",
+        "org.junit-pioneer:junit-pioneer",
+        "UNKNOWN"
+      ],
+      [
+        "maven",
+        "org.junit.jupiter:junit-jupiter",
+        "UNKNOWN"
+      ],
+      [
+        "maven",
+        "org.mockito:mockito-inline",
+        "UNKNOWN"
+      ],
+      [
+        "maven",
+        "org.openjdk.jmh:jmh-core",
+        "UNKNOWN"
+      ],
+      [
+        "maven",
+        "org.openjdk.jmh:jmh-generator-annprocess",
+        "UNKNOWN"
+      ]
+    ],
+    "common": [
+      [
+        "maven",
+        "org.apache.commons:commons-text",
+        "1.15.0"
+      ],
+      [
+        "maven",
+        "org.easymock:easymock",
+        "5.6.0"
+      ]
+    ],
+    "jaccard": 0.25,
+    "not_accuracy": true
+  },
+  "A_confirmed_version_vs_B_reported_text": {
+    "a": 2,
+    "b": 8,
+    "intersection": 2,
+    "a_only_count": 0,
+    "b_only_count": 6,
+    "a_only": [],
+    "b_only": [
+      [
+        "maven",
+        "org.apache.commons:commons-lang3",
+        "3.22.1-SNAPSHOT"
+      ],
+      [
+        "maven",
+        "org.junit-pioneer:junit-pioneer",
+        "UNKNOWN"
+      ],
+      [
+        "maven",
+        "org.junit.jupiter:junit-jupiter",
+        "UNKNOWN"
+      ],
+      [
+        "maven",
+        "org.mockito:mockito-inline",
+        "UNKNOWN"
+      ],
+      [
+        "maven",
+        "org.openjdk.jmh:jmh-core",
+        "UNKNOWN"
+      ],
+      [
+        "maven",
+        "org.openjdk.jmh:jmh-generator-annprocess",
+        "UNKNOWN"
+      ]
+    ],
+    "common": [
+      [
+        "maven",
+        "org.apache.commons:commons-text",
+        "1.15.0"
+      ],
+      [
+        "maven",
+        "org.easymock:easymock",
+        "5.6.0"
+      ]
+    ],
+    "jaccard": 0.25,
+    "not_accuracy": true
+  },
+  "bare_name_intersection": 7
+}

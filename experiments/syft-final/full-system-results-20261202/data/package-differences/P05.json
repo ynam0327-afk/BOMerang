@@ -1,0 +1,609 @@
+{
+  "id": "P05",
+  "representative_pair": {
+    "a": "runs/full-system-01/P05/rep-01/bomerang",
+    "b": "runs/full-system-01/P05/rep-01/syft-grype",
+    "repeat": 1,
+    "rule": "first available BOMerang normalized output and same B repeat; if A absent use B rep-01 without a pair"
+  },
+  "comparable": true,
+  "graph_name": {
+    "a": 0,
+    "b": 8,
+    "intersection": 0,
+    "a_only_count": 0,
+    "b_only_count": 8,
+    "a_only": [],
+    "b_only": [
+      [
+        "pypi",
+        "distlib"
+      ],
+      [
+        "pypi",
+        "filelock"
+      ],
+      [
+        "pypi",
+        "packaging"
+      ],
+      [
+        "pypi",
+        "platformdirs"
+      ],
+      [
+        "pypi",
+        "python-discovery"
+      ],
+      [
+        "pypi",
+        "pytz"
+      ],
+      [
+        "pypi",
+        "setuptools"
+      ],
+      [
+        "pypi",
+        "virtualenv"
+      ]
+    ],
+    "common": [],
+    "jaccard": 0.0,
+    "not_accuracy": true
+  },
+  "graph_name_version_frozen": {
+    "a": 0,
+    "b": 8,
+    "intersection": 0,
+    "a_only_count": 0,
+    "b_only_count": 8,
+    "a_only": [],
+    "b_only": [
+      [
+        "pypi",
+        "distlib",
+        "0.4.4"
+      ],
+      [
+        "pypi",
+        "filelock",
+        "4.2.4"
+      ],
+      [
+        "pypi",
+        "packaging",
+        "26.3"
+      ],
+      [
+        "pypi",
+        "platformdirs",
+        "4.14.0"
+      ],
+      [
+        "pypi",
+        "python-discovery",
+        "1.6.7"
+      ],
+      [
+        "pypi",
+        "pytz",
+        "2026.5"
+      ],
+      [
+        "pypi",
+        "setuptools",
+        "84.2.1"
+      ],
+      [
+        "pypi",
+        "virtualenv",
+        "21.15.1"
+      ]
+    ],
+    "common": [],
+    "jaccard": 0.0,
+    "not_accuracy": true
+  },
+  "observed_all_layers_name": {
+    "a": 95,
+    "b": 8,
+    "intersection": 8,
+    "a_only_count": 87,
+    "b_only_count": 0,
+    "a_only": [
+      [
+        "pypi",
+        "alabaster"
+      ],
+      [
+        "pypi",
+        "argcomplete"
+      ],
+      [
+        "pypi",
+        "atomicwrites"
+      ],
+      [
+        "pypi",
+        "babel"
+      ],
+      [
+        "pypi",
+        "backports-tarfile"
+      ],
+      [
+        "pypi",
+        "beautifulsoup4"
+      ],
+      [
+        "pypi",
+        "black"
+      ],
+      [
+        "pypi",
+        "bottle"
+      ],
+      [
+        "pypi",
+        "build"
+      ],
+      [
+        "pypi",
+        "certifi"
+      ],
+      [
+        "pypi",
+        "cffi"
+      ],
+      [
+        "pypi",
+        "cfgv"
+      ],
+      [
+        "pypi",
+        "charset-normalizer"
+      ],
+      [
+        "pypi",
+        "click"
+      ],
+      [
+        "pypi",
+        "coverage"
+      ],
+      [
+        "pypi",
+        "cryptography"
+      ],
+      [
+        "pypi",
+        "defusedxml"
+      ],
+      [
+        "pypi",
+        "docutils"
+      ],
+      [
+        "pypi",
+        "flake8"
+      ],
+      [
+        "pypi",
+        "gunicorn"
+      ],
+      [
+        "pypi",
+        "id"
+      ],
+      [
+        "pypi",
+        "identify"
+      ],
+      [
+        "pypi",
+        "idna"
+      ],
+      [
+        "pypi",
+        "imagesize"
+      ],
+      [
+        "pypi",
+        "importlib-metadata"
+      ],
+      [
+        "pypi",
+        "importlib-resources"
+      ],
+      [
+        "pypi",
+        "iniconfig"
+      ],
+      [
+        "pypi",
+        "invoke"
+      ],
+      [
+        "pypi",
+        "jaraco-classes"
+      ],
+      [
+        "pypi",
+        "jaraco-context"
+      ],
+      [
+        "pypi",
+        "jaraco-functools"
+      ],
+      [
+        "pypi",
+        "jeepney"
+      ],
+      [
+        "pypi",
+        "jinja2"
+      ],
+      [
+        "pypi",
+        "keyring"
+      ],
+      [
+        "pypi",
+        "legacy-cgi"
+      ],
+      [
+        "pypi",
+        "linkify-it-py"
+      ],
+      [
+        "pypi",
+        "markdown-it-py"
+      ],
+      [
+        "pypi",
+        "markupsafe"
+      ],
+      [
+        "pypi",
+        "mdit-py-plugins"
+      ],
+      [
+        "pypi",
+        "mdurl"
+      ],
+      [
+        "pypi",
+        "mock"
+      ],
+      [
+        "pypi",
+        "more-itertools"
+      ],
+      [
+        "pypi",
+        "myst-parser"
+      ],
+      [
+        "pypi",
+        "nh3"
+      ],
+      [
+        "pypi",
+        "nodeenv"
+      ],
+      [
+        "pypi",
+        "parse"
+      ],
+      [
+        "pypi",
+        "parver"
+      ],
+      [
+        "pypi",
+        "pip"
+      ],
+      [
+        "pypi",
+        "pluggy"
+      ],
+      [
+        "pypi",
+        "pre-commit"
+      ],
+      [
+        "pypi",
+        "pycparser"
+      ],
+      [
+        "pypi",
+        "pyenchant"
+      ],
+      [
+        "pypi",
+        "pygments"
+      ],
+      [
+        "pypi",
+        "pypiserver"
+      ],
+      [
+        "pypi",
+        "pyproject-hooks"
+      ],
+      [
+        "pypi",
+        "pytest"
+      ],
+      [
+        "pypi",
+        "pytest-cov"
+      ],
+      [
+        "pypi",
+        "pytest-rerunfailures"
+      ],
+      [
+        "pypi",
+        "pytest-timeout"
+      ],
+      [
+        "pypi",
+        "pytest-xdist"
+      ],
+      [
+        "pypi",
+        "pyyaml"
+      ],
+      [
+        "pypi",
+        "readme-renderer"
+      ],
+      [
+        "pypi",
+        "requests"
+      ],
+      [
+        "pypi",
+        "requests-toolbelt"
+      ],
+      [
+        "pypi",
+        "rfc3986"
+      ],
+      [
+        "pypi",
+        "rich"
+      ],
+      [
+        "pypi",
+        "roman-numerals"
+      ],
+      [
+        "pypi",
+        "safety"
+      ],
+      [
+        "pypi",
+        "secretstorage"
+      ],
+      [
+        "pypi",
+        "semver"
+      ],
+      [
+        "pypi",
+        "snowballstemmer"
+      ],
+      [
+        "pypi",
+        "sphinx"
+      ],
+      [
+        "pypi",
+        "sphinx-click"
+      ],
+      [
+        "pypi",
+        "sphinxcontrib-applehelp"
+      ],
+      [
+        "pypi",
+        "sphinxcontrib-devhelp"
+      ],
+      [
+        "pypi",
+        "sphinxcontrib-htmlhelp"
+      ],
+      [
+        "pypi",
+        "sphinxcontrib-jsmath"
+      ],
+      [
+        "pypi",
+        "sphinxcontrib-qthelp"
+      ],
+      [
+        "pypi",
+        "sphinxcontrib-serializinghtml"
+      ],
+      [
+        "pypi",
+        "sphinxcontrib-spelling"
+      ],
+      [
+        "pypi",
+        "stdeb"
+      ],
+      [
+        "pypi",
+        "towncrier"
+      ],
+      [
+        "pypi",
+        "twine"
+      ],
+      [
+        "pypi",
+        "typing-extensions"
+      ],
+      [
+        "pypi",
+        "urllib3"
+      ],
+      [
+        "pypi",
+        "waitress"
+      ],
+      [
+        "pypi",
+        "zipp"
+      ]
+    ],
+    "b_only": [],
+    "common": [
+      [
+        "pypi",
+        "distlib"
+      ],
+      [
+        "pypi",
+        "filelock"
+      ],
+      [
+        "pypi",
+        "packaging"
+      ],
+      [
+        "pypi",
+        "platformdirs"
+      ],
+      [
+        "pypi",
+        "python-discovery"
+      ],
+      [
+        "pypi",
+        "pytz"
+      ],
+      [
+        "pypi",
+        "setuptools"
+      ],
+      [
+        "pypi",
+        "virtualenv"
+      ]
+    ],
+    "jaccard": 0.08421052631578947,
+    "not_accuracy": true
+  },
+  "nonempty_reported_version_text": {
+    "a": 0,
+    "b": 8,
+    "intersection": 0,
+    "a_only_count": 0,
+    "b_only_count": 8,
+    "a_only": [],
+    "b_only": [
+      [
+        "pypi",
+        "distlib",
+        "0.4.4"
+      ],
+      [
+        "pypi",
+        "filelock",
+        "4.2.4"
+      ],
+      [
+        "pypi",
+        "packaging",
+        "26.3"
+      ],
+      [
+        "pypi",
+        "platformdirs",
+        "4.14.0"
+      ],
+      [
+        "pypi",
+        "python-discovery",
+        "1.6.7"
+      ],
+      [
+        "pypi",
+        "pytz",
+        "2026.5"
+      ],
+      [
+        "pypi",
+        "setuptools",
+        "84.2.1"
+      ],
+      [
+        "pypi",
+        "virtualenv",
+        "21.15.1"
+      ]
+    ],
+    "common": [],
+    "jaccard": 0.0,
+    "not_accuracy": true
+  },
+  "A_confirmed_version_vs_B_reported_text": {
+    "a": 0,
+    "b": 8,
+    "intersection": 0,
+    "a_only_count": 0,
+    "b_only_count": 8,
+    "a_only": [],
+    "b_only": [
+      [
+        "pypi",
+        "distlib",
+        "0.4.4"
+      ],
+      [
+        "pypi",
+        "filelock",
+        "4.2.4"
+      ],
+      [
+        "pypi",
+        "packaging",
+        "26.3"
+      ],
+      [
+        "pypi",
+        "platformdirs",
+        "4.14.0"
+      ],
+      [
+        "pypi",
+        "python-discovery",
+        "1.6.7"
+      ],
+      [
+        "pypi",
+        "pytz",
+        "2026.5"
+      ],
+      [
+        "pypi",
+        "setuptools",
+        "84.2.1"
+      ],
+      [
+        "pypi",
+        "virtualenv",
+        "21.15.1"
+      ]
+    ],
+    "common": [],
+    "jaccard": 0.0,
+    "not_accuracy": true
+  },
+  "bare_name_intersection": 0
+}
