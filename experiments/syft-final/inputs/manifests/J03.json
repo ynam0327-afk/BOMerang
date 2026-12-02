@@ -1,0 +1,93 @@
+{
+  "repository": "google/guava",
+  "commit": "8430f19596cd4440de48e31d6c5f29f3966777ed",
+  "files": [
+    {
+      "path": "android/guava-bom/pom.xml",
+      "bytes": 4700,
+      "sha256": "006c38e55b1aa23fd98f6d72c604100efe4e33cb87ef7685bad4cfc9f13213c0"
+    },
+    {
+      "path": "android/guava-testlib/pom.xml",
+      "bytes": 5246,
+      "sha256": "f482700b3dc8bc5dde5338c9289fb5cebdeb539014cef1daea2bf3099a558bd8"
+    },
+    {
+      "path": "android/guava-tests/pom.xml",
+      "bytes": 5069,
+      "sha256": "dac8bd3dd1d06075e825bf467a9a9da17a8b3e3998c8896e6a8f0709376fd15c"
+    },
+    {
+      "path": "android/guava/pom.xml",
+      "bytes": 10029,
+      "sha256": "3ac3380d8fb4e28a27360591eac09d845ed5fc13a867d1a9df0b36a31c0a86d5"
+    },
+    {
+      "path": "android/pom.xml",
+      "bytes": 31770,
+      "sha256": "6306ba965733a4ca2342e97d402a73ce045549a60b39b6f77a3a1f7b3b680a65"
+    },
+    {
+      "path": "futures/failureaccess/pom.xml",
+      "bytes": 7428,
+      "sha256": "ecea22a8c6d27ba7a69f0b36253231c57873579f6d800b515149303347d96c7c"
+    },
+    {
+      "path": "futures/listenablefuture1/pom.xml",
+      "bytes": 2148,
+      "sha256": "f0643c3f325f0dd9bf05acfb72cbb873b411a7d243eec26c50300e0b82781724"
+    },
+    {
+      "path": "futures/listenablefuture9999/pom.xml",
+      "bytes": 2200,
+      "sha256": "f2652a3d1bb86ec77fbfdaffb0388f0d56d98018c9857c7d0728a2cc41b95f6a"
+    },
+    {
+      "path": "guava-bom/pom.xml",
+      "bytes": 4868,
+      "sha256": "95d70d1511fd4371929d9d3e424ace91d973b4a3cae328781567808e9bd24f80"
+    },
+    {
+      "path": "guava-gwt/pom.xml",
+      "bytes": 18549,
+      "sha256": "64cec2fe9583cf8ae855fe98a174f1c4da56ae2cbccc096cff19f1284808eb5c"
+    },
+    {
+      "path": "guava-testlib/pom.xml",
+      "bytes": 5242,
+      "sha256": "15c9a08e4212231f0f54ec8c6f8207d21d8205b4dd5c7b6d8472b61a434fe8c2"
+    },
+    {
+      "path": "guava-tests/pom.xml",
+      "bytes": 5065,
+      "sha256": "141bdf83e27d73eaa3e1c8591c6622dcb018169516395fab066c2945ea7fb62c"
+    },
+    {
+      "path": "guava/pom.xml",
+      "bytes": 9795,
+      "sha256": "dd7405f49c47d6f02764ec250c11a7471149668d5368465c72591ec05d2bcadc"
+    },
+    {
+      "path": "integration-tests/gradle/build.gradle.kts",
+      "bytes": 8353,
+      "sha256": "7e3da9dd4a2e6eed91600adc8bf452a388f57e853c4f813a1bc53dad1f62309d"
+    },
+    {
+      "path": "integration-tests/gradle/settings.gradle.kts",
+      "bytes": 658,
+      "sha256": "469e6064f4a3b7cddb1e2f44172f0f08074fe9bfec90247eb481d90d1d4e2def"
+    },
+    {
+      "path": "pom.xml",
+      "bytes": 31499,
+      "sha256": "69def6551219031423f47dd3ef9405a124a7ffb5e1e3a7b0a94e320d281c7a0e"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  ]
+}

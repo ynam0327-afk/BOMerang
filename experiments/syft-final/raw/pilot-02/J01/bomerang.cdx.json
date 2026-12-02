@@ -1,0 +1,1653 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:df9a5582-12c4-435b-a9ee-b7841a721d88",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-02T05:36:32Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "BOMerang",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "J01",
+      "bom-ref": "urn:bomerang:project"
+    },
+    "properties": [
+      {
+        "name": "bomerang:source_file",
+        "value": "build.gradle"
+      },
+      {
+        "name": "bomerang:source_file",
+        "value": "pom.xml"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "bootstrap",
+      "bom-ref": "pkg:maven/org.webjars.npm/bootstrap@${webjarsBootstrapVersion}",
+      "version": "${webjarsBootstrapVersion}",
+      "group": "org.webjars.npm",
+      "purl": "pkg:maven/org.webjars.npm/bootstrap@${webjarsBootstrapVersion}",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "${webjarsBootstrapVersion}"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "build.gradle"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "runtime"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"runtime\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\build.gradle\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"${webjarsBootstrapVersion}\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "font-awesome",
+      "bom-ref": "pkg:maven/org.webjars.npm/font-awesome@${webjarsFontawesomeVersion}",
+      "version": "${webjarsFontawesomeVersion}",
+      "group": "org.webjars.npm",
+      "purl": "pkg:maven/org.webjars.npm/font-awesome@${webjarsFontawesomeVersion}",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "${webjarsFontawesomeVersion}"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "build.gradle"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "runtime"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"runtime\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\build.gradle\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"${webjarsFontawesomeVersion}\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "spring-boot-starter-actuator",
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-actuator@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "org.springframework.boot",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-actuator@unknown (managed)",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "compile"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"compile\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "spring-boot-starter-cache",
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-cache@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "org.springframework.boot",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-cache@unknown (managed)",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "compile"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"compile\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "spring-boot-starter-data-jpa",
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "org.springframework.boot",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa@unknown (managed)",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "compile"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"compile\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "spring-boot-starter-thymeleaf",
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-thymeleaf@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "org.springframework.boot",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-thymeleaf@unknown (managed)",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "compile"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"compile\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "spring-boot-starter-validation",
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-validation@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "org.springframework.boot",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-validation@unknown (managed)",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "compile"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"compile\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "spring-boot-starter-webmvc",
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "org.springframework.boot",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc@unknown (managed)",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "compile"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"compile\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "cache-api",
+      "bom-ref": "pkg:maven/javax.cache/cache-api@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "javax.cache",
+      "purl": "pkg:maven/javax.cache/cache-api@unknown (managed)",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "compile"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"compile\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jakarta.xml.bind-api",
+      "bom-ref": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "jakarta.xml.bind",
+      "purl": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@unknown (managed)",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "compile"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"compile\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "h2",
+      "bom-ref": "pkg:maven/com.h2database/h2@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "com.h2database",
+      "purl": "pkg:maven/com.h2database/h2@unknown (managed)",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "runtime"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"runtime\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "caffeine",
+      "bom-ref": "pkg:maven/com.github.ben-manes.caffeine/caffeine@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "com.github.ben-manes.caffeine",
+      "purl": "pkg:maven/com.github.ben-manes.caffeine/caffeine@unknown (managed)",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "runtime"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"runtime\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mysql-connector-j",
+      "bom-ref": "pkg:maven/com.mysql/mysql-connector-j@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "com.mysql",
+      "purl": "pkg:maven/com.mysql/mysql-connector-j@unknown (managed)",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "runtime"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"runtime\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "postgresql",
+      "bom-ref": "pkg:maven/org.postgresql/postgresql@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "org.postgresql",
+      "purl": "pkg:maven/org.postgresql/postgresql@unknown (managed)",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "runtime"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"runtime\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "webjars-locator-lite",
+      "bom-ref": "pkg:maven/org.webjars/webjars-locator-lite@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "org.webjars",
+      "purl": "pkg:maven/org.webjars/webjars-locator-lite@unknown (managed)",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "runtime"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"runtime\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "bootstrap",
+      "bom-ref": "pkg:maven/org.webjars.npm/bootstrap@5.3.9",
+      "version": "5.3.9",
+      "group": "org.webjars.npm",
+      "purl": "pkg:maven/org.webjars.npm/bootstrap@5.3.9",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "5.3.9"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "runtime"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"runtime\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "confirmed"
+        },
+        {
+          "name": "bomerang:version_evidence",
+          "value": "{\"kind\": \"declared_exact_after_pom_management\", \"source_file\": \"pom.xml\"}"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"5.3.9\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "font-awesome",
+      "bom-ref": "pkg:maven/org.webjars.npm/font-awesome@4.7.0",
+      "version": "4.7.0",
+      "group": "org.webjars.npm",
+      "purl": "pkg:maven/org.webjars.npm/font-awesome@4.7.0",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "4.7.0"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "runtime"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"runtime\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "confirmed"
+        },
+        {
+          "name": "bomerang:version_evidence",
+          "value": "{\"kind\": \"declared_exact_after_pom_management\", \"source_file\": \"pom.xml\"}"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"4.7.0\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "spring-boot-devtools",
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-devtools@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "org.springframework.boot",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-devtools@unknown (managed)",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "compile"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"compile\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "true"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[true]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "spring-boot-starter-data-jpa-test",
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa-test@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "org.springframework.boot",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa-test@unknown (managed)",
+      "scope": "optional",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "test"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"test\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "spring-boot-starter-webmvc-test",
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc-test@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "org.springframework.boot",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc-test@unknown (managed)",
+      "scope": "optional",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "test"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"test\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "spring-boot-testcontainers",
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-testcontainers@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "org.springframework.boot",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-testcontainers@unknown (managed)",
+      "scope": "optional",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "test"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"test\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "spring-boot-docker-compose",
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-docker-compose@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "org.springframework.boot",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-docker-compose@unknown (managed)",
+      "scope": "optional",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "test"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"test\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "testcontainers-junit-jupiter",
+      "bom-ref": "pkg:maven/org.testcontainers/testcontainers-junit-jupiter@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "org.testcontainers",
+      "purl": "pkg:maven/org.testcontainers/testcontainers-junit-jupiter@unknown (managed)",
+      "scope": "optional",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "test"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"test\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "testcontainers-mysql",
+      "bom-ref": "pkg:maven/org.testcontainers/testcontainers-mysql@unknown (managed)",
+      "version": "unknown (managed)",
+      "group": "org.testcontainers",
+      "purl": "pkg:maven/org.testcontainers/testcontainers-mysql@unknown (managed)",
+      "scope": "optional",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "bomerang:declared_version",
+          "value": "unknown (managed)"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "pom.xml"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "test"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"test\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:optional_values",
+          "value": "[false]"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "unresolved"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\J01\\\\pom.xml\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\"unknown (managed)\"]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "attempted_check_resolver_log"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/org.webjars.npm/bootstrap@${webjarsBootstrapVersion}",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.webjars.npm/font-awesome@${webjarsFontawesomeVersion}",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-actuator@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-cache@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-thymeleaf@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-validation@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/javax.cache/cache-api@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.h2database/h2@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.github.ben-manes.caffeine/caffeine@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.mysql/mysql-connector-j@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.postgresql/postgresql@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.webjars/webjars-locator-lite@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.webjars.npm/bootstrap@5.3.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.webjars.npm/font-awesome@4.7.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-devtools@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa-test@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc-test@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-testcontainers@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework.boot/spring-boot-docker-compose@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.testcontainers/testcontainers-junit-jupiter@unknown (managed)",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.testcontainers/testcontainers-mysql@unknown (managed)",
+      "dependsOn": []
+    }
+  ]
+}

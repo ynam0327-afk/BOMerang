@@ -1,0 +1,113 @@
+{
+  "repository": "apache/sedona",
+  "commit": "3f2cad799b8740305b418b47a825ae23c2bd01be",
+  "files": [
+    {
+      "path": "common/pom.xml",
+      "bytes": 11360,
+      "sha256": "dfc828ca48120cb1ae71d17b6d170b882f84c5ca524c1fe1d3059a14aeb1375d"
+    },
+    {
+      "path": "docker/requirements.txt",
+      "bytes": 309,
+      "sha256": "ecab530a994c36af9b292d8a7c3be8ea9a4d19695a9d225c5e81280856ca788b"
+    },
+    {
+      "path": "examples/flink-sql/pom.xml",
+      "bytes": 12693,
+      "sha256": "e4eb5b81884a73e3c0680a893d07c2464fd9e11b981e30ff946703cce298f461"
+    },
+    {
+      "path": "examples/java-spark-sql/pom.xml",
+      "bytes": 8912,
+      "sha256": "a46f10f947f5214eaf85526d39f82174e56b175bc91987740733c99e1155486d"
+    },
+    {
+      "path": "examples/spark-sql/pom.xml",
+      "bytes": 18513,
+      "sha256": "32715047d07b50f179e9d7d63a453675e43e808450ca00f952e76d55df5a1373"
+    },
+    {
+      "path": "flink-shaded/pom.xml",
+      "bytes": 7038,
+      "sha256": "d09bf6c2968fa947eff1f719a355837b6178a7d0c5aed7f99c9e07f6ef2964ac"
+    },
+    {
+      "path": "flink/pom.xml",
+      "bytes": 5930,
+      "sha256": "1dab0e84c19a74c7fc5a9247c38d1ba1203c2d30b93cf28284110609472205b1"
+    },
+    {
+      "path": "pom.xml",
+      "bytes": 37987,
+      "sha256": "b5f4e3fbbb08c32714ee9c0e420d986795c129db4be7d0d7de9c7dbffe23a09d"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 2465,
+      "sha256": "12b173543e66eb493dd5e51cbad76939e055d8fdfcd0814b2332aaede1d22f37"
+    },
+    {
+      "path": "python/pyproject.toml",
+      "bytes": 3214,
+      "sha256": "cf19a3720e2c9b84008dea4036daf11060254b370c4219e6ee848fbd03bbda1a"
+    },
+    {
+      "path": "shade-proto/pom.xml",
+      "bytes": 4217,
+      "sha256": "d248a0a1716a7ba24e2d738a86581be6c21d576b2bb50089d43f395c787d430a"
+    },
+    {
+      "path": "snowflake-tester/pom.xml",
+      "bytes": 2289,
+      "sha256": "8501074b739d338b3d5b12a1abea4cfe46f2a6c7037058fe2da2cd879d05ae33"
+    },
+    {
+      "path": "snowflake/pom.xml",
+      "bytes": 8892,
+      "sha256": "ce7877be8a4030e767c7482e862defe4c1adfdc9e7134ef23896b2b7ff8eaff6"
+    },
+    {
+      "path": "spark-shaded/pom.xml",
+      "bytes": 14465,
+      "sha256": "926b3f3f7bcb9bc22985dd4024a2d924d7782e8fcfd4e021f7ca445f1ff62838"
+    },
+    {
+      "path": "spark/common/pom.xml",
+      "bytes": 17666,
+      "sha256": "6da961b17b61c327896255a65871b7f1d8318d6a8f83d4682bfbf19523b63623"
+    },
+    {
+      "path": "spark/pom.xml",
+      "bytes": 5414,
+      "sha256": "95324fdcc7ed7c3bc9a01081b17352d052655b9b0f22e9c34ab74972033e3564"
+    },
+    {
+      "path": "spark/spark-3.5/pom.xml",
+      "bytes": 7034,
+      "sha256": "5d267b36f9d7d21a4b5171b0c561cf1360fa76118f9179d904c305407f0301c9"
+    },
+    {
+      "path": "spark/spark-4.0/pom.xml",
+      "bytes": 8201,
+      "sha256": "1d134edc9faa0d70ab9c83787fe813a3e9b1cf93d5f76803a90657ac6101e79d"
+    },
+    {
+      "path": "spark/spark-4.1/pom.xml",
+      "bytes": 8417,
+      "sha256": "03b134ae3451447a3c5f75e59a358dd486a550093f3926dda96885bb3cf57981"
+    },
+    {
+      "path": "spark/spark-4.2/pom.xml",
+      "bytes": 8559,
+      "sha256": "145569e37ec8d74b35885a1ae9e4497083ac43fc4436f04da67049bec537dfb8"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE",
+      "bytes": 13668,
+      "sha256": "89a02d338923d00e4e55b8a1cdbdd153c269b55becc074b475ab53d16f6ee1d7"
+    }
+  ]
+}

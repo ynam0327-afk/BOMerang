@@ -1,0 +1,1083 @@
+{
+  "repository": "datahub-project/datahub",
+  "commit": "fa30337081cf4ad4a0bc3159c765f8de74a738e9",
+  "files": [
+    {
+      "path": ".github/smart-testing/requirements.txt",
+      "bytes": 108,
+      "sha256": "92322acab85059ce490be14392aac50e05d9aed16549df5a4d0be85ba213ee7d"
+    },
+    {
+      "path": "build.gradle",
+      "bytes": 80793,
+      "sha256": "ff6100191ff4dfc2bed9b996638cd666c71da94f6d883861c196e92d5970c43d"
+    },
+    {
+      "path": "buildSrc/build.gradle",
+      "bytes": 2337,
+      "sha256": "510512419a42e73434678ba9a2c72a13e241c44c19b73dbdb76b3f5f496c8f8d"
+    },
+    {
+      "path": "buildSrc/settings.gradle",
+      "bytes": 1444,
+      "sha256": "7086c04334378713f46309611d40f6ef52eb80bf59f8bf99d607616e5cbcfc8b"
+    },
+    {
+      "path": "contrib/metadata-model-extensions/datahub-demo-dataset-governance-validator/build.gradle",
+      "bytes": 3624,
+      "sha256": "200a34706c574e32def1c61a884b1e2f5d2d470f89c44d6511ef379893e441f2"
+    },
+    {
+      "path": "contrib/metadata-model-extensions/datahub-demo-dataset-governance-validator/settings.gradle",
+      "bytes": 62,
+      "sha256": "ea97a5af3a90161f4cb03b5cef3ba91cf382010710e389cc22cce96ce0d2ec64"
+    },
+    {
+      "path": "datahub-actions/build.gradle",
+      "bytes": 6704,
+      "sha256": "73ada30858dff225eeaeb33be47dc694cde5b1b5f16d270b504abcc903aed9c8"
+    },
+    {
+      "path": "datahub-actions/pyproject.toml",
+      "bytes": 1440,
+      "sha256": "0de9d9685ecfe1924fdfcd5f976f3c4b9a169633a6d266ce1191349dcf159d6c"
+    },
+    {
+      "path": "datahub-actions/setup.cfg",
+      "bytes": 877,
+      "sha256": "4155699735bbe90840d6b97f5ee53a606b6a6a9d1c1e19b05d6879a5c3bc4f53"
+    },
+    {
+      "path": "datahub-actions/setup.py",
+      "bytes": 8071,
+      "sha256": "23826e31356500d6520ec5120a0c66f3069c37795d23133a89c6abb701994674"
+    },
+    {
+      "path": "datahub-agent-context/build.gradle",
+      "bytes": 4002,
+      "sha256": "9aa556e20293e2d06b0544b0921f2481d87733012283542e286dbc29f989ec84"
+    },
+    {
+      "path": "datahub-agent-context/examples/google_adk/requirements.txt",
+      "bytes": 358,
+      "sha256": "1b46c484e3a5ba1d85306f1360e47925065b09b1b5df9ba2eb56d2ced4d3f2e6"
+    },
+    {
+      "path": "datahub-agent-context/examples/langchain/requirements.txt",
+      "bytes": 396,
+      "sha256": "9cae43e857c658e6e9a37748ff03c481de585555971f3813ca23cda1a9bac123"
+    },
+    {
+      "path": "datahub-agent-context/pyproject.toml",
+      "bytes": 1489,
+      "sha256": "c86d5886a5884b344d401422a90225e3039c6e4ce256c69ce1ca81541d283cac"
+    },
+    {
+      "path": "datahub-agent-context/setup.cfg",
+      "bytes": 263,
+      "sha256": "8eeb772d50e2e5b3f7ce5d7f4d1a224397bd8da8a805bb6cd4f1ef146825b1d3"
+    },
+    {
+      "path": "datahub-agent-context/setup.py",
+      "bytes": 5219,
+      "sha256": "c842698689d6870772c207a73f47b7c5638982fcfb7d04a8497f1c3e5d1c9c92"
+    },
+    {
+      "path": "datahub-frontend/build.gradle",
+      "bytes": 4382,
+      "sha256": "05274e8c123e87d2368031f5e4ceb144486e85dca7eb8bd68b52bb5397b36a2c"
+    },
+    {
+      "path": "datahub-frontend/gradle.lockfile",
+      "bytes": 61340,
+      "sha256": "230ce80ca2b74fbd1174c5955d12807196c350750aee5d8cfdd18c67e918b3a6"
+    },
+    {
+      "path": "datahub-graphql-core/build.gradle",
+      "bytes": 4311,
+      "sha256": "c7f962af7671233c73d8e5095f5c6986023d1390eed50c45d4f20732999e56dc"
+    },
+    {
+      "path": "datahub-graphql-core/gradle.lockfile",
+      "bytes": 48594,
+      "sha256": "cde390751337576708032a143ee45d6b4769f326b99f833ae6ad3dfc410fc5d1"
+    },
+    {
+      "path": "datahub-upgrade/build.gradle",
+      "bytes": 24783,
+      "sha256": "a2c5d2d737e525140948c76a5aef68a489a4fefba4b2b7e318b28a8df939dc2a"
+    },
+    {
+      "path": "datahub-upgrade/gradle.lockfile",
+      "bytes": 127153,
+      "sha256": "4560b4b4d2e9b2a97cec022cc2639feb817de67dd3cf836788729ad5f4574492"
+    },
+    {
+      "path": "datahub-web-react/build.gradle",
+      "bytes": 15086,
+      "sha256": "88de53647038f862b946b2c2dd196ef0d70a9557330870a084fa93bc8b7f3b66"
+    },
+    {
+      "path": "datahub-web-react/gradle.lockfile",
+      "bytes": 301,
+      "sha256": "ebfada6669dcad0137b4742a8f0b3cb3181c42f73b0d5ba1ed5ae1b5d09a6e03"
+    },
+    {
+      "path": "docker/build.gradle",
+      "bytes": 53629,
+      "sha256": "fd5f3ec50a6dedbc2a5447180819a2af0f7bfb18a82e30e69657167d7317b03c"
+    },
+    {
+      "path": "docker/datahub-ai-service/requirements.in",
+      "bytes": 326,
+      "sha256": "97383846a4f2389a3deb252ec15cd9c68e67c84323535ec906cb19c975cfd182"
+    },
+    {
+      "path": "docker/datahub-gms-onnx/build.gradle",
+      "bytes": 1957,
+      "sha256": "434a26f4a6081353c6bd07240c7a67ad8240c73862d6f3b2ed24b3de0820db4e"
+    },
+    {
+      "path": "docker/datahub-gms-onnx/gradle.lockfile",
+      "bytes": 342,
+      "sha256": "7ec68dfd7852063a753c5668ee3c5b3f21399de4655a45e50bef2e6ede77ff2e"
+    },
+    {
+      "path": "docker/datahub-ingestion-base/build.gradle",
+      "bytes": 1339,
+      "sha256": "2c7df186c64613ee18198ae0d1b5ba0a8477fcbd9cdf108ce8647843f98295d2"
+    },
+    {
+      "path": "docker/datahub-ingestion-base/gradle.lockfile",
+      "bytes": 791,
+      "sha256": "3be9adaf4a46b1713aee534f4b362343d66392e9d3a4a02e726c8e380eaf4ddf"
+    },
+    {
+      "path": "docker/datahub-ingestion/build.gradle",
+      "bytes": 2466,
+      "sha256": "670ebfc315781ff88a3c12b5e5026f4716303a81625cd648326977f0a9226f73"
+    },
+    {
+      "path": "docker/datahub-ingestion/gradle.lockfile",
+      "bytes": 791,
+      "sha256": "3be9adaf4a46b1713aee534f4b362343d66392e9d3a4a02e726c8e380eaf4ddf"
+    },
+    {
+      "path": "docker/datahub-upgrade-onnx/build.gradle",
+      "bytes": 1988,
+      "sha256": "ad36b05a82ff2355b99fe4ec353a3f68e8d27fdc6d02042b2414ea69ff7ffdd9"
+    },
+    {
+      "path": "docker/datahub-upgrade-onnx/gradle.lockfile",
+      "bytes": 342,
+      "sha256": "7ec68dfd7852063a753c5668ee3c5b3f21399de4655a45e50bef2e6ede77ff2e"
+    },
+    {
+      "path": "docker/gradle.lockfile",
+      "bytes": 791,
+      "sha256": "3be9adaf4a46b1713aee534f4b362343d66392e9d3a4a02e726c8e380eaf4ddf"
+    },
+    {
+      "path": "docker/postgres/build.gradle",
+      "bytes": 1134,
+      "sha256": "25398afeddf57e9b8bd4744d8ab87ef23d987f85cc358737318bc73370f6458e"
+    },
+    {
+      "path": "docker/postgres/gradle.lockfile",
+      "bytes": 342,
+      "sha256": "7ec68dfd7852063a753c5668ee3c5b3f21399de4655a45e50bef2e6ede77ff2e"
+    },
+    {
+      "path": "docker/quickstart/requirements.txt",
+      "bytes": 47,
+      "sha256": "068a86dc85fadfb491d5c4c2cb2db07d5b70a6cc80dd94aa2a63bf5ddb269289"
+    },
+    {
+      "path": "docker/snippets/ingestion/constraints.txt",
+      "bytes": 7894,
+      "sha256": "7e403f5d3ce300c506c050353b81ebf0b487d083c74122b06a37761ed7f1ddea"
+    },
+    {
+      "path": "docs-website/build.gradle",
+      "bytes": 6293,
+      "sha256": "136793a70d670689c196db31849d0ba75ec25d1dadbafb075fc68a112264195f"
+    },
+    {
+      "path": "docs-website/requirements.txt",
+      "bytes": 206,
+      "sha256": "bcea6d4491ef1614526397bc381e09d01423d7928b8de4d88abf584be2db0424"
+    },
+    {
+      "path": "docs-website/sphinx/requirements.txt",
+      "bytes": 373,
+      "sha256": "14cfafa9c58343a299f3e7d5c70b5c03a4f48445de9fbd43d037225c89161d7b"
+    },
+    {
+      "path": "e2e-test/ui/playwright/build.gradle",
+      "bytes": 942,
+      "sha256": "279e9dcf1d0a2846fd38fe8f5499f1ff28d142cca9c5d1983a3a426bdb23779d"
+    },
+    {
+      "path": "entity-registry/build.gradle",
+      "bytes": 2430,
+      "sha256": "d3faee7ef219ae18915126ee2d75239980ac4caca3d92cd624e10097731ac8a0"
+    },
+    {
+      "path": "entity-registry/custom-test-model/build.gradle",
+      "bytes": 2075,
+      "sha256": "82945bc777dc159fa3dca4b9ec3a0cfea18f151434786f40b9180e824e91f95e"
+    },
+    {
+      "path": "entity-registry/custom-test-model/gradle.lockfile",
+      "bytes": 16432,
+      "sha256": "b210fc3ef215e1f1054b846abd179d19e4494afdc0ab31471d46ba524bf0d826"
+    },
+    {
+      "path": "entity-registry/gradle.lockfile",
+      "bytes": 41943,
+      "sha256": "78fb5a00a641a5729bc561519067aef418ecba983a811a48d7813f5172387be4"
+    },
+    {
+      "path": "ingestion-scheduler/build.gradle",
+      "bytes": 925,
+      "sha256": "5fbddbbfdcc4085f006770599170f408d54aa4fb78dd84cff69f44d730aa2526"
+    },
+    {
+      "path": "ingestion-scheduler/gradle.lockfile",
+      "bytes": 46194,
+      "sha256": "99068253b23f9531614738fa907a08ffcc12ece84b859655c35cc93d1bdac262"
+    },
+    {
+      "path": "li-utils/build.gradle",
+      "bytes": 1412,
+      "sha256": "6742dab796ac25c469bd50e3f02439886747d1ff5dd4d9142942e03badeacba9"
+    },
+    {
+      "path": "li-utils/gradle.lockfile",
+      "bytes": 17699,
+      "sha256": "afbf7a3547c51aee67659a6dd8ca3bb9ff3ccef69f18ab0daf2f3c107d15d13a"
+    },
+    {
+      "path": "metadata-auth/auth-api/build.gradle",
+      "bytes": 4262,
+      "sha256": "8756b0aa203ca55baf83a100793a9cc0550222f01563bbcaf140d2e6380b846d"
+    },
+    {
+      "path": "metadata-auth/auth-api/gradle.lockfile",
+      "bytes": 36960,
+      "sha256": "fbae94e1aa8f2fb4d862a793ddd43d1a564a1fffec1f69524ff6a455a31e5198"
+    },
+    {
+      "path": "metadata-dao-impl/kafka-producer/build.gradle",
+      "bytes": 1280,
+      "sha256": "46538405d68887835d5ddd3688e8725464411ca62b28d67633b628e9f3503754"
+    },
+    {
+      "path": "metadata-dao-impl/kafka-producer/gradle.lockfile",
+      "bytes": 46193,
+      "sha256": "22ec3e812e94d325481dab87f65056245ae4e6052e05b8cc726b0e362226d254"
+    },
+    {
+      "path": "metadata-events/mxe-avro/build.gradle",
+      "bytes": 957,
+      "sha256": "6524edf2c5b16718ef04d520f18447836931d354ef3f6559061b54b05c002042"
+    },
+    {
+      "path": "metadata-events/mxe-avro/gradle.lockfile",
+      "bytes": 3089,
+      "sha256": "5e25f58f4cd621d925b75b7ed0da9dad5ee284b242169d15a92b1850e2d65822"
+    },
+    {
+      "path": "metadata-events/mxe-registration/build.gradle",
+      "bytes": 1218,
+      "sha256": "f1e52428935dd73c14d3e24c3dc12bc719e143cab625642789f737248d70f898"
+    },
+    {
+      "path": "metadata-events/mxe-registration/gradle.lockfile",
+      "bytes": 17683,
+      "sha256": "ef8cb0e88d3923cbbfecf6681d6b1e89ae6cb1de80039456df4f6e2b7f61618b"
+    },
+    {
+      "path": "metadata-events/mxe-schemas/build.gradle",
+      "bytes": 1199,
+      "sha256": "e2f99193f46dcd3342710a0b4f986038c7974a2f905659f6fc109fc44546f4f1"
+    },
+    {
+      "path": "metadata-events/mxe-schemas/gradle.lockfile",
+      "bytes": 17008,
+      "sha256": "00ce25aab0d3908b3eb75dba382301126bb8d87c1867f1b90aba78ea80a13416"
+    },
+    {
+      "path": "metadata-events/mxe-utils-avro/build.gradle",
+      "bytes": 1331,
+      "sha256": "f66843f43299bae1f7a42a057646c2d272a93e54f2fa00bcd30815ee78f34fff"
+    },
+    {
+      "path": "metadata-events/mxe-utils-avro/gradle.lockfile",
+      "bytes": 18432,
+      "sha256": "4dbe5901f44ae920346ee410ca37e8f79f0c47ed6e037890c67e349db8943027"
+    },
+    {
+      "path": "metadata-ingestion-modules/airflow-plugin/build.gradle",
+      "bytes": 5029,
+      "sha256": "e2dc71ff4c11d7ef10fa369730cb83b677bbcb85353f7f1ef3be86dbde5df2a3"
+    },
+    {
+      "path": "metadata-ingestion-modules/airflow-plugin/pyproject.toml",
+      "bytes": 1511,
+      "sha256": "c24bccdf855e313c051517f0a0cd31f16595c64944d5da9b002f24b6177c685b"
+    },
+    {
+      "path": "metadata-ingestion-modules/airflow-plugin/setup.cfg",
+      "bytes": 1701,
+      "sha256": "5cfb8cbd83f081681a037e10f64d29a79230e737b9de42ddfcf2c4a9b8c2ebc3"
+    },
+    {
+      "path": "metadata-ingestion-modules/airflow-plugin/setup.py",
+      "bytes": 5451,
+      "sha256": "eb7364b19b3e11973cc9e50184396f0c31438c5bfb6db4e57ae385500e1a25ae"
+    },
+    {
+      "path": "metadata-ingestion-modules/dagster-plugin/build.gradle",
+      "bytes": 4001,
+      "sha256": "80737850d55dc7967ee18a7c452c054ff31700516544fcd4bd12bd4406707d5d"
+    },
+    {
+      "path": "metadata-ingestion-modules/dagster-plugin/pyproject.toml",
+      "bytes": 1511,
+      "sha256": "c24bccdf855e313c051517f0a0cd31f16595c64944d5da9b002f24b6177c685b"
+    },
+    {
+      "path": "metadata-ingestion-modules/dagster-plugin/setup.cfg",
+      "bytes": 1552,
+      "sha256": "a104e07020e840b016eae5f58f246318b120ac7f2adce8d318afaf7327d2c2db"
+    },
+    {
+      "path": "metadata-ingestion-modules/dagster-plugin/setup.py",
+      "bytes": 4004,
+      "sha256": "dd3c457020bd5cd9c49e2bcd5996c1ebf47dde055fb1f33f70f4f23b4011b98f"
+    },
+    {
+      "path": "metadata-ingestion-modules/gx-plugin/build.gradle",
+      "bytes": 5884,
+      "sha256": "df9a94e07d22441811384d6dbfaaee14b37d4d6dce6f4ab5757f5bbe40595798"
+    },
+    {
+      "path": "metadata-ingestion-modules/gx-plugin/pyproject.toml",
+      "bytes": 1614,
+      "sha256": "4832e0254fc9bd348e59dd7971e5e36c233eb069c0fe02ef5ef93741b054ce55"
+    },
+    {
+      "path": "metadata-ingestion-modules/gx-plugin/setup.cfg",
+      "bytes": 1738,
+      "sha256": "58c554436725a1f5c0703776e84a140026109c4d5c9657e2c09d916c4b7ffb52"
+    },
+    {
+      "path": "metadata-ingestion-modules/gx-plugin/setup.py",
+      "bytes": 6018,
+      "sha256": "2f48aa674bfa23c69607e796a2ac5d641c7977d46a9cb2439b222780f80ad6a0"
+    },
+    {
+      "path": "metadata-ingestion-modules/prefect-plugin/build.gradle",
+      "bytes": 4540,
+      "sha256": "b16c4af6c3fc0ae74ba2f567b7ca4e9e8772fa3dfeda7edc36fccf0c6145d3f2"
+    },
+    {
+      "path": "metadata-ingestion-modules/prefect-plugin/pyproject.toml",
+      "bytes": 1511,
+      "sha256": "c24bccdf855e313c051517f0a0cd31f16595c64944d5da9b002f24b6177c685b"
+    },
+    {
+      "path": "metadata-ingestion-modules/prefect-plugin/setup.cfg",
+      "bytes": 1448,
+      "sha256": "9e4c70c05fbe927f229a3283595a9743223579a947d19f7388273e24b5ec614f"
+    },
+    {
+      "path": "metadata-ingestion-modules/prefect-plugin/setup.py",
+      "bytes": 3451,
+      "sha256": "e259463c32229612f21ee489a5f9a19d7365600daee37e7130dd3d34a6b15e5c"
+    },
+    {
+      "path": "metadata-ingestion/build.gradle",
+      "bytes": 17567,
+      "sha256": "28933f2db04f6f32a5da6ec38f222582c0efe482dcf16597af571425451265c4"
+    },
+    {
+      "path": "metadata-ingestion/constraints.txt",
+      "bytes": 68557,
+      "sha256": "d95ac48c8e0889560e54c86bbceb19e25697bc9e8a9bd8cdd82837d875c960a2"
+    },
+    {
+      "path": "metadata-ingestion/examples/iceberg/requirements.txt",
+      "bytes": 95,
+      "sha256": "c69fb17543bc987e066a0a4d10fdfc1592f980a76d9a65aca8dd758d19ae87dc"
+    },
+    {
+      "path": "metadata-ingestion/examples/transforms/setup.py",
+      "bytes": 314,
+      "sha256": "8c677caa211fc7dd25b14169cd86371579417d4a48836750b234989f93ccdb36"
+    },
+    {
+      "path": "metadata-ingestion/pyproject.toml",
+      "bytes": 72864,
+      "sha256": "1c7741a03032fd6bfcc84d48cf649b9a715c381e5df58bdec0eece5fee608d71"
+    },
+    {
+      "path": "metadata-ingestion/setup.cfg",
+      "bytes": 4776,
+      "sha256": "3c04ba2061f9ac497995927e8238f2959e62e63425d6ce7743436d9e238c8934"
+    },
+    {
+      "path": "metadata-ingestion/setup.py",
+      "bytes": 74559,
+      "sha256": "418215326eeaf4f00b1d83d22417d9bfecf8a0beaf4f111be623e96e32971939"
+    },
+    {
+      "path": "metadata-ingestion/uv.lock",
+      "bytes": 2113530,
+      "sha256": "3650226a04ae0f3a7a1bc3aa605550b7264088afaf954e035466d7afe6073e5a"
+    },
+    {
+      "path": "metadata-integration/java/acryl-spark-lineage/build.gradle",
+      "bytes": 43090,
+      "sha256": "84d7508881b6a17c5ea9a8230e71096ff83e1114f216d05f914a1e7372735352"
+    },
+    {
+      "path": "metadata-integration/java/acryl-spark-lineage/gradle.lockfile",
+      "bytes": 47048,
+      "sha256": "09c7ce70a74c38b57d3974b4b80dbc86eae66fe84d2362572dcd223bf4843796"
+    },
+    {
+      "path": "metadata-integration/java/acryl-spark-lineage/spark-smoke-test/requirements.txt",
+      "bytes": 169,
+      "sha256": "400a5665c3166715a14eaade75feddab98aec284ca489a83b29045f85cbae153"
+    },
+    {
+      "path": "metadata-integration/java/acryl-spark-lineage/spark-smoke-test/test-spark-lineage/build.gradle",
+      "bytes": 733,
+      "sha256": "8390eb88fb9051b4586e8cb42d768a6ae7a7f7c125167d977423a95f5ba70a38"
+    },
+    {
+      "path": "metadata-integration/java/acryl-spark-lineage/spark-smoke-test/test-spark-lineage/settings.gradle",
+      "bytes": 367,
+      "sha256": "0f717a3353d66cc20c0e7f6c112b75e3548060653c40aa82596809f149d93716"
+    },
+    {
+      "path": "metadata-integration/java/custom-plugin-lib/build.gradle",
+      "bytes": 3939,
+      "sha256": "f892f7b683c84853b1244d32cfa0c5a56b74d9715b5a5faa296d62f3cf75a025"
+    },
+    {
+      "path": "metadata-integration/java/custom-plugin-lib/gradle.lockfile",
+      "bytes": 4108,
+      "sha256": "71d735fe4dbb5b7730b0a6f9459c4e381d7d466f488983df14bd1ef95a986e4a"
+    },
+    {
+      "path": "metadata-integration/java/datahub-client/build.gradle",
+      "bytes": 12323,
+      "sha256": "6d86081ccdea23a3be97596d3286c549e927d8ab43c5e1e423a42f5bb117efd3"
+    },
+    {
+      "path": "metadata-integration/java/datahub-client/gradle.lockfile",
+      "bytes": 20370,
+      "sha256": "e60ad5e2d89954f31b57fd70293facce277c623c4fb5a2412e977ebc8daa00f5"
+    },
+    {
+      "path": "metadata-integration/java/datahub-event/build.gradle",
+      "bytes": 1931,
+      "sha256": "94aad5528c564d4a043c2a1b849ded20e5486939cad4c54645d0c08da50658fa"
+    },
+    {
+      "path": "metadata-integration/java/datahub-event/gradle.lockfile",
+      "bytes": 6393,
+      "sha256": "d624a1d9591afd057999504de0a450a0c4a92dc9a28d4611ec5924dfe1b60af6"
+    },
+    {
+      "path": "metadata-integration/java/datahub-protobuf-example/build.gradle",
+      "bytes": 2376,
+      "sha256": "f41710dd208349a1b348cd09d43b120b384be574e437057c6906a9cb97a1fd90"
+    },
+    {
+      "path": "metadata-integration/java/datahub-protobuf-example/settings.gradle",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "metadata-integration/java/datahub-protobuf/build.gradle",
+      "bytes": 7122,
+      "sha256": "c5cec32c27f0ccac8a1d1b22e3c9bb0605d92cd0d4b448569ca9276db4410d0f"
+    },
+    {
+      "path": "metadata-integration/java/datahub-protobuf/gradle.lockfile",
+      "bytes": 5714,
+      "sha256": "8a5488a7a053d90ce0fd17ff918b7cb19b4d58d4c122cc520b3ec18f6dfd3a4c"
+    },
+    {
+      "path": "metadata-integration/java/datahub-schematron/cli/build.gradle",
+      "bytes": 3619,
+      "sha256": "8d9a6a4f48673fd301d4c1578b506e55a54a8e7deff8631baf4f957e2dde605e"
+    },
+    {
+      "path": "metadata-integration/java/datahub-schematron/cli/gradle.lockfile",
+      "bytes": 11587,
+      "sha256": "a922b7528260c90c331ba6fb83213b4662e37c2fe9b12b2b9b2bb9db8c96ccbd"
+    },
+    {
+      "path": "metadata-integration/java/datahub-schematron/lib/build.gradle",
+      "bytes": 4248,
+      "sha256": "89ea7d59883e85771026a760de74b76f84936dc4fbd239431d9066508e9c63c4"
+    },
+    {
+      "path": "metadata-integration/java/datahub-schematron/lib/gradle.lockfile",
+      "bytes": 5959,
+      "sha256": "6090e292cc663673159cc5549de8e2c4c7c286e5272c1516fb4f8e541707c717"
+    },
+    {
+      "path": "metadata-integration/java/examples/build.gradle",
+      "bytes": 1025,
+      "sha256": "acaa3bdeccf61f80c5eba392dc2226816d39e76f529e1ae6580f4c7e231c5ee1"
+    },
+    {
+      "path": "metadata-integration/java/examples/gradle.lockfile",
+      "bytes": 2970,
+      "sha256": "f0ecf75ffdaefccf8429823698f87fe66960d562ae403cff3294e7309362341b"
+    },
+    {
+      "path": "metadata-integration/java/openlineage-converter/build.gradle",
+      "bytes": 1535,
+      "sha256": "a8ca7414ac6d3ceb4a829c5212efceebf4510f079bbf01722b7cfc24b2acffde"
+    },
+    {
+      "path": "metadata-integration/java/openlineage-converter/gradle.lockfile",
+      "bytes": 6263,
+      "sha256": "44338d7334867c5cf00462e0a8a78540d51910a7a7a8ff75a07ab251b1db00b8"
+    },
+    {
+      "path": "metadata-io/build.gradle",
+      "bytes": 19317,
+      "sha256": "059e061726b5a69bec3c8624d7addf3387e3c24431f52a9613afbea92f5b9bca"
+    },
+    {
+      "path": "metadata-io/gradle.lockfile",
+      "bytes": 87233,
+      "sha256": "a0988169b428973bb4750b88ac0bff6d82f63a9cc79ecc60f03278a4e74d5fa4"
+    },
+    {
+      "path": "metadata-io/metadata-io-api/build.gradle",
+      "bytes": 842,
+      "sha256": "e06cbf3a9177d2ba9f538bc5f687ce52b265c5fd1b7c485dacbce9e82a92c4e3"
+    },
+    {
+      "path": "metadata-io/metadata-io-api/gradle.lockfile",
+      "bytes": 34769,
+      "sha256": "c3cdd61d6833bb3ba7aca2cbef413248a0cdc950e01fb909d0296b6c12b358a3"
+    },
+    {
+      "path": "metadata-jobs/common/build.gradle",
+      "bytes": 811,
+      "sha256": "9b9bae15cd2068e940d2f60c2f3b725e7e9b8e428e009a8bdba95e30d8140a4d"
+    },
+    {
+      "path": "metadata-jobs/common/gradle.lockfile",
+      "bytes": 61320,
+      "sha256": "730cc10bede39953aa1cdc0e58e5a22571b4c7904859ffdca47a55e1dd84ecd6"
+    },
+    {
+      "path": "metadata-jobs/mae-consumer-job/build.gradle",
+      "bytes": 3453,
+      "sha256": "2fa50051b4b5feeb55116c6f2be7e5538a6a64072cb7577d05da066b800c75bf"
+    },
+    {
+      "path": "metadata-jobs/mae-consumer-job/gradle.lockfile",
+      "bytes": 108084,
+      "sha256": "0b2fd53a2240d8d71efa2b4c614165be5b9efd22bf6a0ee495cee7fd904a551e"
+    },
+    {
+      "path": "metadata-jobs/mae-consumer/build.gradle",
+      "bytes": 3031,
+      "sha256": "f4cb47da19e5893469ddc63efbb94f92ca655fe95b5aa8fe186c71ba6d594a95"
+    },
+    {
+      "path": "metadata-jobs/mae-consumer/gradle.lockfile",
+      "bytes": 73457,
+      "sha256": "b3296bdebefd00659cef13a78d6d3c2eef368af9ca332c97666af2319d6dc506"
+    },
+    {
+      "path": "metadata-jobs/mce-consumer-job/build.gradle",
+      "bytes": 3963,
+      "sha256": "8f11e16c7983df2b227a46ade10560176914db7075cb0a7a0bdbbaa24aa9da66"
+    },
+    {
+      "path": "metadata-jobs/mce-consumer-job/gradle.lockfile",
+      "bytes": 108903,
+      "sha256": "ea19e9a9c2cac49ddbf43d9dcbb77f4ea2b1d424a9b36218a3d0e2c84d5d6156"
+    },
+    {
+      "path": "metadata-jobs/mce-consumer/build.gradle",
+      "bytes": 2332,
+      "sha256": "16abeb2cd7d89ee4183c879583a944ae7b78ca2e48d2932dfbdf0a1808beb712"
+    },
+    {
+      "path": "metadata-jobs/mce-consumer/gradle.lockfile",
+      "bytes": 72340,
+      "sha256": "a258913d0d1fe37fa77c487a399962dea87100c89ace632aac8326d57df46a6b"
+    },
+    {
+      "path": "metadata-jobs/pe-consumer/build.gradle",
+      "bytes": 1503,
+      "sha256": "c1b88c6e70ba0a28caa03336f2b6131d4d2bb785d575dece88c3d9671b6c0c46"
+    },
+    {
+      "path": "metadata-jobs/pe-consumer/gradle.lockfile",
+      "bytes": 70763,
+      "sha256": "e9aca1b47c076ae5bbd3beb2b9258f70206024e710035aa9d108fbe624d6c2b2"
+    },
+    {
+      "path": "metadata-models-custom/build.gradle",
+      "bytes": 2133,
+      "sha256": "25578aefb0bf3165757e6b851041c5ce9e43e1cbccad85f88b917250df4e0a70"
+    },
+    {
+      "path": "metadata-models-custom/gradle.lockfile",
+      "bytes": 17982,
+      "sha256": "5aa278e2b03bf40619a17b3df0eea257a8ccb6c4240695a1ead0c7fde3addc95"
+    },
+    {
+      "path": "metadata-models-validator/build.gradle",
+      "bytes": 511,
+      "sha256": "1b12b938bef19bbda9a422c8ac0c200798e5ca8b65945125678afae0956440d2"
+    },
+    {
+      "path": "metadata-models-validator/gradle.lockfile",
+      "bytes": 11171,
+      "sha256": "c5d18d629f94e56db5588704acfe68f52e1abcd229ce9bc4ae9c615459916e90"
+    },
+    {
+      "path": "metadata-models/build.gradle",
+      "bytes": 2948,
+      "sha256": "e4a686e122c273e124386a0232d0c09357cd6914475326de9cc338c59267a868"
+    },
+    {
+      "path": "metadata-models/gradle.lockfile",
+      "bytes": 19263,
+      "sha256": "eb76b7042de63261448175b13a2761cb8dabf82aa7255aa1a62475c3b6d90683"
+    },
+    {
+      "path": "metadata-operation-context/build.gradle",
+      "bytes": 1694,
+      "sha256": "7b03c3f70174f53eb2c02b3149017acd730c6d8d2b5f749cfbcbe16183b33564"
+    },
+    {
+      "path": "metadata-operation-context/gradle.lockfile",
+      "bytes": 38403,
+      "sha256": "d10b05286e403c9efddec1cf9ce4b69b77ad3590aacb38d83f89f3a72a9aba09"
+    },
+    {
+      "path": "metadata-service/auth-config/build.gradle",
+      "bytes": 408,
+      "sha256": "841aa201a7986f7e3023d7b4e310b6d8c0addbd03c7baeefb23444dc06adad8a"
+    },
+    {
+      "path": "metadata-service/auth-config/gradle.lockfile",
+      "bytes": 4487,
+      "sha256": "68ed61849d1106f7d834fa39185f6edfcacae3703bb381b65bf45235621f455c"
+    },
+    {
+      "path": "metadata-service/auth-filter/build.gradle",
+      "bytes": 856,
+      "sha256": "48dc31bff9cdc3c5e71cfa6d1b3eeb41e295ccf04d41d252f8e2705b1cf09599"
+    },
+    {
+      "path": "metadata-service/auth-filter/gradle.lockfile",
+      "bytes": 57317,
+      "sha256": "b3428c8e3e911075e65226f3723029b7b71545b73043ce8610585ac58be31bf2"
+    },
+    {
+      "path": "metadata-service/auth-impl/build.gradle",
+      "bytes": 1075,
+      "sha256": "cbbb1be4ba31ad00cba07de661cadeefb932921ea60b14d62113da3d102d58b2"
+    },
+    {
+      "path": "metadata-service/auth-impl/gradle.lockfile",
+      "bytes": 46022,
+      "sha256": "6604bbd4bd4111bf8938cbcf33ce25f339d4db02abb855c83ac516d4c1a69fd4"
+    },
+    {
+      "path": "metadata-service/auth-servlet-impl/build.gradle",
+      "bytes": 1022,
+      "sha256": "f8da776f3212422a2da29c4800edb796d1d5259a5495ef88d58e30f38e47571b"
+    },
+    {
+      "path": "metadata-service/auth-servlet-impl/gradle.lockfile",
+      "bytes": 57410,
+      "sha256": "c5ede85278dda4b5c26846bdee48e49fe8739e6592a4ce26a8614d62c0d686a3"
+    },
+    {
+      "path": "metadata-service/configuration/build.gradle",
+      "bytes": 9640,
+      "sha256": "fa7a969ce8887de53397d4ae7f53ad2f4a460097d07fcb0c9a5de80b23d55d86"
+    },
+    {
+      "path": "metadata-service/configuration/gradle.lockfile",
+      "bytes": 40701,
+      "sha256": "02f99d0add54ae53402fb0b75797bde4f31619a8978e95380f74d56bb8a0800b"
+    },
+    {
+      "path": "metadata-service/events-service/build.gradle",
+      "bytes": 528,
+      "sha256": "96d0bcf194276812b0547294a744312a756fd3fe1122fe679efccbf2f21b4df2"
+    },
+    {
+      "path": "metadata-service/events-service/gradle.lockfile",
+      "bytes": 36030,
+      "sha256": "89a9e832e11363bba68b6b201e4b5c70c30a81410fe338bb4cd3404437a90260"
+    },
+    {
+      "path": "metadata-service/factories/build.gradle",
+      "bytes": 5504,
+      "sha256": "3d59ee6e2c9d4f7c938f01261f14bfbb3264b3f3630ffa739298231bfc75848a"
+    },
+    {
+      "path": "metadata-service/factories/gradle.lockfile",
+      "bytes": 88473,
+      "sha256": "abe3d23fb5ece13b395c8d64e8b791172957e354cedcf744807399d07f3682fe"
+    },
+    {
+      "path": "metadata-service/gms-lite/build.gradle",
+      "bytes": 1649,
+      "sha256": "a84de8e1f3f59757110f2e5b068faac6daa32a82c46e62e251bff099a0319678"
+    },
+    {
+      "path": "metadata-service/graphql-servlet-impl/build.gradle",
+      "bytes": 1510,
+      "sha256": "0aa038f65db7aba834a3c54b4eca2a96ef0a6bac07222f2a7c9fd5d4f869e9de"
+    },
+    {
+      "path": "metadata-service/graphql-servlet-impl/gradle.lockfile",
+      "bytes": 55539,
+      "sha256": "2a5fe8b35294451335d0b85b025b10d55a1b4acca2d89058bfa82ca8a06a73ff"
+    },
+    {
+      "path": "metadata-service/iceberg-catalog/build.gradle",
+      "bytes": 3652,
+      "sha256": "7c8b32c4e1ab2465b75b12d195bd00435679cfc796bc967d7ba7bbefd975fade"
+    },
+    {
+      "path": "metadata-service/iceberg-catalog/gradle.lockfile",
+      "bytes": 53521,
+      "sha256": "8b32e516af3f9792707e71f079b0e022141233eb5ebf4b740d5947dd8253df4a"
+    },
+    {
+      "path": "metadata-service/iceberg-catalog/pyproject.toml",
+      "bytes": 1188,
+      "sha256": "79918917845035a7ad2b376f9a1f3199fee04446bb19c8e2ba44762ff662022a"
+    },
+    {
+      "path": "metadata-service/iceberg-catalog/requirements.txt",
+      "bytes": 232,
+      "sha256": "32a5da854ba76cab8933533cd1affb58ca946cd8a35ef811480a9784b903ea37"
+    },
+    {
+      "path": "metadata-service/openapi-analytics-servlet/build.gradle",
+      "bytes": 2463,
+      "sha256": "e7e9dc304d0a4acaba391a2d1ebe1594b937ac72abc2dad5876918c3614d47ea"
+    },
+    {
+      "path": "metadata-service/openapi-analytics-servlet/gradle.lockfile",
+      "bytes": 59742,
+      "sha256": "2bbc222c0b883b7d419a2b7d11829db1cc64a040b908696354588f0faf424c63"
+    },
+    {
+      "path": "metadata-service/openapi-entity-servlet/build.gradle",
+      "bytes": 4496,
+      "sha256": "8246cc32ff52f01a127fac5e45ac641ea282b0dfb51052a162d1a802ee044d86"
+    },
+    {
+      "path": "metadata-service/openapi-entity-servlet/generators/build.gradle",
+      "bytes": 185,
+      "sha256": "1688ae6a64efc96dda77a0f1537759ed3f3dd8389572e5d6a4521adca68796f9"
+    },
+    {
+      "path": "metadata-service/openapi-entity-servlet/generators/gradle.lockfile",
+      "bytes": 966,
+      "sha256": "1bf78807019c64d81efadb5c595c2baa37540e6f00a740c1a479b886b526f392"
+    },
+    {
+      "path": "metadata-service/openapi-entity-servlet/gradle.lockfile",
+      "bytes": 60802,
+      "sha256": "01b9ff23a0596cd548a6a87811f0dea044f94f4c006ffd3bc1a5820ba980f5a8"
+    },
+    {
+      "path": "metadata-service/openapi-servlet/build.gradle",
+      "bytes": 4587,
+      "sha256": "eb56c797dd2efe11141aa344abcea91b78dfbec6b3ff13a3ceeb0d806a773566"
+    },
+    {
+      "path": "metadata-service/openapi-servlet/gradle.lockfile",
+      "bytes": 63997,
+      "sha256": "1256959aa269c5a0ee1eae2e5b49777f000f4cd2fce3304c73802df37673db43"
+    },
+    {
+      "path": "metadata-service/openapi-servlet/models/build.gradle",
+      "bytes": 541,
+      "sha256": "4dbd5530c413146d8eff4da6fd608f112a855adaabcf8f9cc882fe3a1549ce94"
+    },
+    {
+      "path": "metadata-service/openapi-servlet/models/gradle.lockfile",
+      "bytes": 33585,
+      "sha256": "84cf3a6c126494427eb65a578713762492499e2590a96e0c2ecd51c0ea32b775"
+    },
+    {
+      "path": "metadata-service/opensearch-embedded/build.gradle",
+      "bytes": 5660,
+      "sha256": "718cd4b8d9f5386ca7d0283ee2ae4a71473c4cebe55a6148aab358affd9e3314"
+    },
+    {
+      "path": "metadata-service/opensearch-embedded/gradle.lockfile",
+      "bytes": 20808,
+      "sha256": "5db55b558534ad7d730b356b54347b9dbaa004a5ad9600c073940cc56918a56f"
+    },
+    {
+      "path": "metadata-service/plugin/build.gradle",
+      "bytes": 2117,
+      "sha256": "1fc77dd3ad0d2acd7e30e4da90261ea43b72718941129055fad98779e987cd2b"
+    },
+    {
+      "path": "metadata-service/plugin/gradle.lockfile",
+      "bytes": 34473,
+      "sha256": "7f0e0684e930c3bc20803897399cb16223f7485a9138de8730adb8df5f202e61"
+    },
+    {
+      "path": "metadata-service/plugin/src/test/sample-test-plugins/build.gradle",
+      "bytes": 708,
+      "sha256": "0fa75faa99fd5ac53a1be9c7902d8e5aa138f32dca80aa9cdff21835bd79a9ab"
+    },
+    {
+      "path": "metadata-service/plugin/src/test/sample-test-plugins/gradle.lockfile",
+      "bytes": 33432,
+      "sha256": "2e966b16cff1024c6470a73433aeedcb863872e88e99a4d063ef9f4ffb11cc5d"
+    },
+    {
+      "path": "metadata-service/rate-limit/build.gradle",
+      "bytes": 1137,
+      "sha256": "89366bb2d9cacc1e46de9ce6847b207f7278dc0fdd6fb14375216fd4be9e7697"
+    },
+    {
+      "path": "metadata-service/rate-limit/gradle.lockfile",
+      "bytes": 35262,
+      "sha256": "79f8324f0bad1b6815803854e4b60dfab4aabe16b2dcfdd3be1c5acd7dbfa91e"
+    },
+    {
+      "path": "metadata-service/restli-api/build.gradle",
+      "bytes": 560,
+      "sha256": "368eaf05c78987b7193ea21e692f9d101f56cc238e56f05d169b3ca7cce99f3b"
+    },
+    {
+      "path": "metadata-service/restli-api/gradle.lockfile",
+      "bytes": 24259,
+      "sha256": "5dbd6b70a2e684fc4502a869b194f7c6f93c0f07b5ebad30d7f2213a2952b4ba"
+    },
+    {
+      "path": "metadata-service/restli-client-api/build.gradle",
+      "bytes": 614,
+      "sha256": "656fae43bec7fa76aa32024348fc42608ff9f398c2aa8bdd808e48c521a0ca41"
+    },
+    {
+      "path": "metadata-service/restli-client-api/gradle.lockfile",
+      "bytes": 36042,
+      "sha256": "62475ac3a3798bd574a38e1102b1928399117635daf75fc9852e91b9b8eebc82"
+    },
+    {
+      "path": "metadata-service/restli-client/build.gradle",
+      "bytes": 914,
+      "sha256": "66853057a4928b1b03e470bbef3ee4fc66aeb5ff9ba54de3579bea323637c1be"
+    },
+    {
+      "path": "metadata-service/restli-client/gradle.lockfile",
+      "bytes": 45917,
+      "sha256": "915964f3846a632d884d377575f8ead64cde8e2e3af4a8ae2e2976afd83c74ae"
+    },
+    {
+      "path": "metadata-service/restli-servlet-impl/build.gradle",
+      "bytes": 2399,
+      "sha256": "c211f0b6bce410b95d5ef236e298103082a628946a7e462fcf0461f4fe7e45dc"
+    },
+    {
+      "path": "metadata-service/restli-servlet-impl/gradle.lockfile",
+      "bytes": 59606,
+      "sha256": "2260221247c5f915cbce7fe6c78955dbedcbc00439f99c6315b1b0ac3e18fd98"
+    },
+    {
+      "path": "metadata-service/schema-registry-api/build.gradle",
+      "bytes": 1953,
+      "sha256": "f248fbce0c2f83a4f780bb551f1b94737a7c224f5abf6b72d7ea00253cef2fbf"
+    },
+    {
+      "path": "metadata-service/schema-registry-api/gradle.lockfile",
+      "bytes": 4332,
+      "sha256": "bef41754c6dbf2e0c52190e6947116f600ed6ded39fd4846d4f8575e0b7a6987"
+    },
+    {
+      "path": "metadata-service/schema-registry-servlet/build.gradle",
+      "bytes": 1941,
+      "sha256": "2448c7c204e2842a475bf991ccb5267407c1113c839e58fffb8c81bae1067979"
+    },
+    {
+      "path": "metadata-service/schema-registry-servlet/gradle.lockfile",
+      "bytes": 63660,
+      "sha256": "27a107beeba6476c20ead730e879e0ec6f4869a7d3ee18fe7230f425f0066c5b"
+    },
+    {
+      "path": "metadata-service/services/build.gradle",
+      "bytes": 3322,
+      "sha256": "d3de5eec09006beecd9700fa31d7b6b61083fab41caf508d0d4ebe8f57838902"
+    },
+    {
+      "path": "metadata-service/services/gradle.lockfile",
+      "bytes": 46950,
+      "sha256": "37bd86fbd56f2874bf7c7d38cc11af5a46f04e835b5899cfe479a998d451cef3"
+    },
+    {
+      "path": "metadata-service/servlet/build.gradle",
+      "bytes": 833,
+      "sha256": "3700f2b509499c95176888e51a3264a20f629623c2da6e08f95b7445fb8114ad"
+    },
+    {
+      "path": "metadata-service/servlet/gradle.lockfile",
+      "bytes": 57190,
+      "sha256": "4040236734c83d682f1b07da3611b0a2e70b3642024f345e7f2d13649a637102"
+    },
+    {
+      "path": "metadata-service/war/build.gradle",
+      "bytes": 7707,
+      "sha256": "c1095956bde5ec4eb7ace2156e3e0cc9cc8d99583b4e8a29819d9246d06ded61"
+    },
+    {
+      "path": "metadata-service/war/gradle.lockfile",
+      "bytes": 128799,
+      "sha256": "00bef6f261310ab2f15d180abfcfd1493bcf6321ec516e549a13554cdae71ec4"
+    },
+    {
+      "path": "metadata-utils/build.gradle",
+      "bytes": 2580,
+      "sha256": "0b1e6a8d95f6d0f91ec1fd05dff41ac8b5e4c8469fb0ba37152da8d299527e3c"
+    },
+    {
+      "path": "metadata-utils/gradle.lockfile",
+      "bytes": 62954,
+      "sha256": "e6d7f6a5b0b99636a6783f82cae5900020905c08c4d1fdcb921cefbd1a48b5a6"
+    },
+    {
+      "path": "mock-entity-registry/build.gradle",
+      "bytes": 145,
+      "sha256": "6767b9f575d89de57080394072cf78844bd4dc0dd0e11b167832ac94681c88ef"
+    },
+    {
+      "path": "mock-entity-registry/gradle.lockfile",
+      "bytes": 5019,
+      "sha256": "eb196f1f2ee96ca421f2c84c40ab6dd210f6525d8defcbb3782e4be4fd5f7696"
+    },
+    {
+      "path": "packages/datahub-ai-service/build.gradle",
+      "bytes": 3701,
+      "sha256": "97d87bcd32157492711659d5205c3ea352c6748b8e943bc84212164cccbc255d"
+    },
+    {
+      "path": "packages/datahub-ai-service/pyproject.toml",
+      "bytes": 1805,
+      "sha256": "324420895376f59086b8cd3a5d38e7df46599ab672d4a940e406efa4dcb5cf0b"
+    },
+    {
+      "path": "packages/datahub-core-mcp-tools/build.gradle",
+      "bytes": 896,
+      "sha256": "88a6820e0240d8419f6300efaaeb1eed5c7bb8467c8db5b05ba0fc90ac263b44"
+    },
+    {
+      "path": "packages/datahub-core-mcp-tools/pyproject.toml",
+      "bytes": 1931,
+      "sha256": "a6709944331b2254996c9c56ada359bb12f7fecdd7461ad316a297fe59172d1b"
+    },
+    {
+      "path": "perf-test/authz-perf/pyproject.toml",
+      "bytes": 161,
+      "sha256": "8152a13609f86f2283ba3b7c350143e1e00104d76c358d7d6e538a402277218c"
+    },
+    {
+      "path": "perf-test/authz-perf/requirements.txt",
+      "bytes": 161,
+      "sha256": "c6c8364c1d07eed36b67a1de73c7d94e5a18c3bc2c7eff50437ed11a4dc58f2e"
+    },
+    {
+      "path": "perf-test/requirements.txt",
+      "bytes": 67,
+      "sha256": "642ccab30be004162045d8937aac8f1c5a036ec8838e1d7d31029b73c34ac98d"
+    },
+    {
+      "path": "python-build/build.gradle",
+      "bytes": 780,
+      "sha256": "e9ca14f40b3448b16fa36ea6f0077ab4b4f3c2d0cb996c3426085f8dfe2f759a"
+    },
+    {
+      "path": "scripts/dev/build.gradle",
+      "bytes": 1430,
+      "sha256": "129262d306f9e706a1defd582a60af82920321cade836bf361badf035531133f"
+    },
+    {
+      "path": "settings.gradle",
+      "bytes": 13507,
+      "sha256": "10f199644fbdede858bb9a427b54ef10c43017a68e5876774f85bd790a44b532"
+    },
+    {
+      "path": "smoke-test/build.gradle",
+      "bytes": 3423,
+      "sha256": "105ed79edfede306fb5674748d2ba89ba4315de1f0551893b693c100d6f8eaad"
+    },
+    {
+      "path": "smoke-test/pyproject.toml",
+      "bytes": 5116,
+      "sha256": "3af61c6572a97ac1c603fe46f9e2a1c48b4c99f3673c938e4fae59bec7e326b7"
+    },
+    {
+      "path": "smoke-test/requirements.txt",
+      "bytes": 1051,
+      "sha256": "cc7a9c0c50345100dff395d43fc3591fd5adae1176911392b1865955a4370aaf"
+    },
+    {
+      "path": "test-models/build.gradle",
+      "bytes": 433,
+      "sha256": "b56b79e5451ba7d9720475b901251578a087d9f2881427232b095eacbe61d4ea"
+    },
+    {
+      "path": "test-models/gradle.lockfile",
+      "bytes": 18017,
+      "sha256": "e675dcc234c724be2f775eef090e42b90c26ccc3243792b5ea47f06a26d4e3fd"
+    },
+    {
+      "path": "vendor/avroutil1-helper-all-fork/build.gradle",
+      "bytes": 1221,
+      "sha256": "de07a07d0cae88ce553223c0c83a1ae5e61503a933e5628762fad59de1c8fed4"
+    },
+    {
+      "path": "vendor/avroutil1-helper-all-fork/gradle.lockfile",
+      "bytes": 294,
+      "sha256": "32c18865f15ccad306d20447fee69d3e20022180985d3f5cdd4f564e3c363697"
+    },
+    {
+      "path": "wiring-coverage/build.gradle",
+      "bytes": 1032,
+      "sha256": "a9b3014702a0b20c7ea5cea02dc7256dd0688e133d6467ba654f02f997b50496"
+    },
+    {
+      "path": "wiring-coverage/gradle.lockfile",
+      "bytes": 4597,
+      "sha256": "f5736b5966359b8265456e341a2f948bd24bbb45e51559f407469857f9cd0dbc"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE",
+      "bytes": 11365,
+      "sha256": "f71347a6c0f4b9817938dcd7b0a0c2b871c1fb16e20ab49bb9e597aab4cdb319"
+    }
+  ]
+}

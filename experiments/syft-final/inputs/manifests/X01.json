@@ -1,0 +1,918 @@
+{
+  "repository": "apache/flink",
+  "commit": "bd85c7e3146d871ae498b5a73dbad88a871746ca",
+  "files": [
+    {
+      "path": "flink-annotations/pom.xml",
+      "bytes": 1297,
+      "sha256": "e491e6354ba64653d2a80c4e1438c41319880351aa60b6fb7c130bd1199dcd06"
+    },
+    {
+      "path": "flink-architecture-tests/flink-architecture-tests-base/pom.xml",
+      "bytes": 1507,
+      "sha256": "71f300e036cd1d83778f7ba32ddef344b1b33f4ecdeff51446b6d10b769b56e7"
+    },
+    {
+      "path": "flink-architecture-tests/flink-architecture-tests-production/pom.xml",
+      "bytes": 5031,
+      "sha256": "3c6dff9a885cb7926d247bd23d15fffe69a20b10c73bd8e5d90f89773a1d1d7d"
+    },
+    {
+      "path": "flink-architecture-tests/flink-architecture-tests-test/pom.xml",
+      "bytes": 2498,
+      "sha256": "71604a3d051c6d3e4a45356226765d4bd21258c9b1a49fa3591445dc31dc7382"
+    },
+    {
+      "path": "flink-architecture-tests/pom.xml",
+      "bytes": 5544,
+      "sha256": "17d4f1bfa83cb54485beaaae3017c4060178f29bebf6c4cb58885eaaf3e0f517"
+    },
+    {
+      "path": "flink-clients/pom.xml",
+      "bytes": 5397,
+      "sha256": "b8db7f104ef5989bae387ab2e451ccadf92c1ed0e37dbee12fb6a9b37d55297e"
+    },
+    {
+      "path": "flink-connectors/flink-connector-base/pom.xml",
+      "bytes": 3516,
+      "sha256": "601ccca4fa2321d5d83ad376ed21a3e54192191350c0e5f0f1b409a38a9be507"
+    },
+    {
+      "path": "flink-connectors/flink-connector-datagen-test/pom.xml",
+      "bytes": 4093,
+      "sha256": "107fa0a9a042ca2b47c8a9385a343a3683f233d5c5e32a21349b324110a28e30"
+    },
+    {
+      "path": "flink-connectors/flink-connector-datagen/pom.xml",
+      "bytes": 1887,
+      "sha256": "a4b799383fdeb3bdc7593dcccd43da43d6ac5de9141b74d8352ad730ae9f1c72"
+    },
+    {
+      "path": "flink-connectors/flink-connector-files/pom.xml",
+      "bytes": 4950,
+      "sha256": "831469b58b5673cc089b997ce0912af1ad11fc68d02ddf3b619279339dcc18e2"
+    },
+    {
+      "path": "flink-connectors/flink-file-sink-common/pom.xml",
+      "bytes": 2053,
+      "sha256": "a6c040b42d4768cc23a072fa7259521bcf69f8e0b49fdd5081e6c48d4c6336b1"
+    },
+    {
+      "path": "flink-connectors/flink-hadoop-compatibility/pom.xml",
+      "bytes": 6778,
+      "sha256": "3b6e72f069668faff96e3478ebac4a3e87a85ce05a7543ce83defa03b7e026d9"
+    },
+    {
+      "path": "flink-connectors/pom.xml",
+      "bytes": 2603,
+      "sha256": "6a2f7533013b516ce2b8a8aa39e00f610eb46216aeba0eddb90d8a3c86a266df"
+    },
+    {
+      "path": "flink-container/pom.xml",
+      "bytes": 2570,
+      "sha256": "5b103dcee7912af3391e4e9fc655ce51be6342bd17880c5e65586f7e4e24fd0c"
+    },
+    {
+      "path": "flink-core-api/pom.xml",
+      "bytes": 1833,
+      "sha256": "bd3ccc66c3dbf0040840541a7e1e0844310a5dfdad91e62aa89ba62ea4fd7ddd"
+    },
+    {
+      "path": "flink-core/pom.xml",
+      "bytes": 8486,
+      "sha256": "3e6ba20ec322ab8fa8859b4e7f04faf23b2b88e641798781502260bf223dff35"
+    },
+    {
+      "path": "flink-datastream-api/pom.xml",
+      "bytes": 1497,
+      "sha256": "ad671ac9d96fdcfbd02f0fdd6b293c947de025437e0e68db760b3477d56c591f"
+    },
+    {
+      "path": "flink-datastream/pom.xml",
+      "bytes": 2527,
+      "sha256": "f3af2fd0ac966baf1da8927d89e3d40a81f14942fb96f444cbeeefc3d8e1c6a6"
+    },
+    {
+      "path": "flink-dist-scala/pom.xml",
+      "bytes": 4139,
+      "sha256": "795ba3c89bb850b4875669757288c9a1487de7ee3191b6b89f2eb249f68fdbb5"
+    },
+    {
+      "path": "flink-dist/pom.xml",
+      "bytes": 23122,
+      "sha256": "e08feea8cd1321605577cac96093ad2c3349ac657f331fec5babd3e4ee2f67b5"
+    },
+    {
+      "path": "flink-docs/pom.xml",
+      "bytes": 10348,
+      "sha256": "8e0a61db3cb5bb5642599e63af8a64ec8ceabce2b8ae007e688c87d518f98b6e"
+    },
+    {
+      "path": "flink-dstl/flink-dstl-dfs/pom.xml",
+      "bytes": 2659,
+      "sha256": "868fbb011ad98b19a2db9a073425b45a6b6da71ca4544006101b9ba2980758ad"
+    },
+    {
+      "path": "flink-dstl/pom.xml",
+      "bytes": 1358,
+      "sha256": "2343c59cdbb28fc5a88c5728918dc211bbf3734a6748da8eb1cf571a8b9c095b"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-batch-sql-test/pom.xml",
+      "bytes": 2733,
+      "sha256": "dc88dee97a36d7bad5a36a30af93ff3df0f6f46956a5b3589595f8e1ff758054"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-cli-test/pom.xml",
+      "bytes": 2498,
+      "sha256": "9687d7e44b8f6e2ee5c56a07b91c616829fe9ec5dfc8c7a8d28caeb8c0752cc4"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-confluent-schema-registry/pom.xml",
+      "bytes": 4257,
+      "sha256": "4d2ea3ebc7f879ddda74e1cf2cb393a691a2b3a73c02e241d4265d544c90c681"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-datastream-allround-test/pom.xml",
+      "bytes": 3988,
+      "sha256": "ddb410bf047254809943415d1d9e01101efe0003294b4f8288034d21a1afdd32"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-distributed-cache-via-blob-test/pom.xml",
+      "bytes": 2631,
+      "sha256": "1c56060e3a01aec2fea845a3b1dab70abb9dba1453d16da04f6a8a4b760f094b"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-end-to-end-tests-common/pom.xml",
+      "bytes": 4985,
+      "sha256": "3d8103ea7be9aa1716d00ca9a7545e9c3e06e4ffe00eda44cd977db1e0be1499"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-end-to-end-tests-jdbc-driver/pom.xml",
+      "bytes": 2552,
+      "sha256": "00fda0fbb978678e75764ca5366e1e0b5f599b0f3fc4c0cda49a75b8e4d7821a"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-end-to-end-tests-restclient/pom.xml",
+      "bytes": 1783,
+      "sha256": "bf200fa43715b42ed1a1cbf6f195f317897fe5f5863f29d01afb5d242dc3355a"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-end-to-end-tests-scala/pom.xml",
+      "bytes": 6988,
+      "sha256": "8eccd0be617059e8612f2d868556852fc964a9ae574049b39544b7b4f87f8927"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-end-to-end-tests-sql/pom.xml",
+      "bytes": 10657,
+      "sha256": "627fb842723ddbc06b2b473b2210b9e9ba8cf5a7b0f8fc92ed60aafcc9cc31d1"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-end-to-end-tests-table-api/pom.xml",
+      "bytes": 4412,
+      "sha256": "aa3683f61eca9c97765fddac6d76dc0b4aab9f0f41123464962be341ab09d650"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-failure-enricher-test/pom.xml",
+      "bytes": 2932,
+      "sha256": "4c1136232f28fd28a0e88d7ba4248cfa980babec996e890462880c7803ebd0af"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-file-sink-test/pom.xml",
+      "bytes": 2381,
+      "sha256": "f48b30add070decfe155945b585ff599a704481b568c5f90dd07943dba25e77b"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-heavy-deployment-stress-test/pom.xml",
+      "bytes": 2633,
+      "sha256": "58f4533b8bad32651b5338ac07546aa37c2cef7c0ac8616778fbee87617925da"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-local-recovery-and-allocation-test/pom.xml",
+      "bytes": 2551,
+      "sha256": "c3222ba64c3dd660275fde65d0e62488d3918e719dafca48036c3d7df5932579"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-metrics-availability-test/pom.xml",
+      "bytes": 2010,
+      "sha256": "79ff4bee20a9ebf4dbfb1499bb0e272c8b757c520172f73a767292950c7a8d7e"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-metrics-reporter-prometheus-test/pom.xml",
+      "bytes": 2309,
+      "sha256": "4f762e95f511b5f47402bf1e2632285b0875c9ae436440351b8e9baa6a9a01e8"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-netty-shuffle-memory-control-test/pom.xml",
+      "bytes": 2341,
+      "sha256": "952f54c4a9c77c74ec509923b42d9faa39ffbda676c71ce18543f097cc337775"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-parent-child-classloading-test-lib-package/pom.xml",
+      "bytes": 2021,
+      "sha256": "69546858fd57686ccf22c87c57912dca5b4687218f3b0b4608ba9a2b51f3cba6"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-parent-child-classloading-test-program/pom.xml",
+      "bytes": 2508,
+      "sha256": "9dda6d2fa53118cd6a076885aac088a83fdccbeaff8181bf2095a01d5065457b"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-plugins-test/another-dummy-fs/pom.xml",
+      "bytes": 2330,
+      "sha256": "86255005f7c5c55b3629296f389fe3648a618fe88aa561290729b750ced8ed83"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-plugins-test/dummy-fs/pom.xml",
+      "bytes": 2306,
+      "sha256": "01aff9b433f375801745b1ad446d33e5a2a5eaa9023ed47f8580e05ba781e83b"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-plugins-test/pom.xml",
+      "bytes": 1809,
+      "sha256": "7b6c768639d161897e5850bed2012ba29104afa5159d6d9405a16db741553e15"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-python-test/pom.xml",
+      "bytes": 2809,
+      "sha256": "21145d4e797beff5b95e61e347062563f30b8a618b6dd8d22b3c3c1ca96446b1"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-quickstart-test-dummy-dependency/pom.xml",
+      "bytes": 1362,
+      "sha256": "282600082969769e5b9535ab63755c64c87b44a47b84f7553854ef7dd6cc0812"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-quickstart-test/pom.xml",
+      "bytes": 2420,
+      "sha256": "7182accac2fcbdcbf5e7bdbdc5ba196b4d9daf9002cd6e8c53e742bc0fa7279c"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-rocksdb-state-memory-control-test/pom.xml",
+      "bytes": 2680,
+      "sha256": "43fef981ba613dd77548440225d3358eea2e52aaf49d216178e9a3ab6f981f5e"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-sql-client-test/pom.xml",
+      "bytes": 3684,
+      "sha256": "6fbe4a899e90caa88b5e2181087fd69f8206d398c56cb6e999446b5aaf5ae141"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-sql-gateway-test/pom.xml",
+      "bytes": 8716,
+      "sha256": "235509b45aa61db64b6fb32d782ae47c5494ba1654d0a3358d71480945c1c917"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-state-evolution-test/pom.xml",
+      "bytes": 3529,
+      "sha256": "3c477e97858e31fedf4e3f867c80bf849987fecb7cf10dccc08970f962d7706d"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-stream-sql-test/pom.xml",
+      "bytes": 2527,
+      "sha256": "eac662265b31677b8f9db1b42fb071a4b905ffd1d1c11cd5dc7b3b3e7a73f788"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-stream-state-ttl-test/pom.xml",
+      "bytes": 2637,
+      "sha256": "bdea61a40aba83f770e7b1296d4bf6b85fa1e40d0ee8059d9fec8ef3a915ca85"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-stream-stateful-job-upgrade-test/pom.xml",
+      "bytes": 2510,
+      "sha256": "72683c8d658175501120c976d3f460f769fa5d9b02fc9414fcece85fee782d4a"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-tpcds-test/pom.xml",
+      "bytes": 3323,
+      "sha256": "ffbda3e627dcc4c3c0e9e1eeaa6d65aadb2389cb1bc28af2e8f56fd45028d4f1"
+    },
+    {
+      "path": "flink-end-to-end-tests/flink-tpch-test/pom.xml",
+      "bytes": 2333,
+      "sha256": "4933f17847ba3e35608521dd920fec74aea347c752db45e579d2471014e672c7"
+    },
+    {
+      "path": "flink-end-to-end-tests/pom.xml",
+      "bytes": 6079,
+      "sha256": "4676cbf87fb8ed598384e5561eeeca1aa63e405dbe80b0e6cdc9975e892b871b"
+    },
+    {
+      "path": "flink-examples/flink-examples-build-helper/flink-examples-streaming-state-machine/pom.xml",
+      "bytes": 3777,
+      "sha256": "f61059549a50b463943d13706634e248c6915b10218e8381e7787569c0e5d220"
+    },
+    {
+      "path": "flink-examples/flink-examples-build-helper/pom.xml",
+      "bytes": 1512,
+      "sha256": "bd607d36fee6bde06bbf7fdf14d56301bc4ec2206c9984df6f7bda27e2e93e59"
+    },
+    {
+      "path": "flink-examples/flink-examples-streaming/pom.xml",
+      "bytes": 13794,
+      "sha256": "5fbcef6d55b317b62ca8fa15d8f7846ae6c602609ad4c71a833d1427b47870af"
+    },
+    {
+      "path": "flink-examples/flink-examples-table/pom.xml",
+      "bytes": 12311,
+      "sha256": "46f1c386a98d716a105e32543b2a417e355e14c0531c4437de4b6545d083c465"
+    },
+    {
+      "path": "flink-examples/pom.xml",
+      "bytes": 3232,
+      "sha256": "d0386e36f358aab6a6eff9e0ff71f878efbc3620ead0ca16c97e894a64149775"
+    },
+    {
+      "path": "flink-external-resources/flink-external-resource-gpu/pom.xml",
+      "bytes": 1731,
+      "sha256": "db302f810d2d08299280e1448988a3cc9ba0e2f22d753830dfe6eda2c3c54c16"
+    },
+    {
+      "path": "flink-external-resources/pom.xml",
+      "bytes": 1386,
+      "sha256": "8cfc9a048df8cbe0d543d9bde08f78db83c09a5ac9e3311881ffa5700fd5ac58"
+    },
+    {
+      "path": "flink-filesystems/flink-azure-fs-hadoop/pom.xml",
+      "bytes": 6397,
+      "sha256": "338d2056bb734d7bed4b5049901e3ce390cdb8cce47050a1f14cf96952f660fa"
+    },
+    {
+      "path": "flink-filesystems/flink-fs-hadoop-shaded/pom.xml",
+      "bytes": 11001,
+      "sha256": "d92d684b2818239d6b2546b480475ddb30cc1273fea4d1619e0dfdd32797084f"
+    },
+    {
+      "path": "flink-filesystems/flink-gs-fs-hadoop/pom.xml",
+      "bytes": 9497,
+      "sha256": "dc39796c19d0ccf281f3924e78f6996851399828028266dd90c944d74866e25e"
+    },
+    {
+      "path": "flink-filesystems/flink-hadoop-fs/pom.xml",
+      "bytes": 5831,
+      "sha256": "fb77377d8cd6ea29b285f2ef36b65fdbdea1cb8695b7aebf75b528fe2c0a186b"
+    },
+    {
+      "path": "flink-filesystems/flink-oss-fs-hadoop/pom.xml",
+      "bytes": 6195,
+      "sha256": "7557af235664ed4583e65f0ef64b565bfd2680e4dc6b28cc965a483a6c8d42a2"
+    },
+    {
+      "path": "flink-filesystems/flink-s3-fs-base/pom.xml",
+      "bytes": 9392,
+      "sha256": "73398720065ae56059411a51d289fb05372a46d90a09eef9d096bc5a1e0821e0"
+    },
+    {
+      "path": "flink-filesystems/flink-s3-fs-hadoop/pom.xml",
+      "bytes": 9279,
+      "sha256": "6dcdea97acda456d9b0c908b70cbd80e8f531d965b5f84e4d68cc9f494347a0a"
+    },
+    {
+      "path": "flink-filesystems/flink-s3-fs-native/pom.xml",
+      "bytes": 9730,
+      "sha256": "b66dec838f04c35dface6589e216a979f0404624d64e37cd235ece1cf6b1f0ef"
+    },
+    {
+      "path": "flink-filesystems/flink-s3-fs-presto/pom.xml",
+      "bytes": 21814,
+      "sha256": "c7cab2547452c60a8f55cb1f2566afd3f917005a8645310d8709e17f124f7446"
+    },
+    {
+      "path": "flink-filesystems/pom.xml",
+      "bytes": 2771,
+      "sha256": "2574ff1b5c11532674ec7564238c07070876a61f462c3a81973bdceb743269c7"
+    },
+    {
+      "path": "flink-formats/flink-avro-confluent-registry/pom.xml",
+      "bytes": 5320,
+      "sha256": "96bac1c095d0d9595a20f55647ae97fa0703fc8e460411fcdddf765651c58f16"
+    },
+    {
+      "path": "flink-formats/flink-avro/pom.xml",
+      "bytes": 9622,
+      "sha256": "7e6ae4c5cd23050c33e2cd3d3b909d876412bbfc12e27aca99ed2ee0ecab98a0"
+    },
+    {
+      "path": "flink-formats/flink-compress/pom.xml",
+      "bytes": 3937,
+      "sha256": "4f3155e394a7fb634393390fe207746c7f30101c49d7db9e71e8cc4366f2bd62"
+    },
+    {
+      "path": "flink-formats/flink-csv/pom.xml",
+      "bytes": 4904,
+      "sha256": "971ca59633a3314405425e939ae50f01188e0fd25b6ba6de953a0bb688b4b55f"
+    },
+    {
+      "path": "flink-formats/flink-format-common/pom.xml",
+      "bytes": 1683,
+      "sha256": "9a8d05bd4d8f38eca72d078df52a702ea09c3939d6dc66982472d3ad21e52306"
+    },
+    {
+      "path": "flink-formats/flink-hadoop-bulk/pom.xml",
+      "bytes": 5795,
+      "sha256": "a09aa8b6a26973ea373be6d409671d44301032fec38086bdb0c974c3c71b29ce"
+    },
+    {
+      "path": "flink-formats/flink-json/pom.xml",
+      "bytes": 5126,
+      "sha256": "fbeec231ce3f00a280f8cfeda55b5fdb5fdc853145232354870c1b62a8ad35e6"
+    },
+    {
+      "path": "flink-formats/flink-orc-nohive/pom.xml",
+      "bytes": 4243,
+      "sha256": "82d06aff7a952e021a9fab25756ca624b9d3195b9dc84ad565bbbf119716ff67"
+    },
+    {
+      "path": "flink-formats/flink-orc/pom.xml",
+      "bytes": 7378,
+      "sha256": "478c7843e018aec57b6646a639a9c556fc4da7b202cdca6be4fd8c6b16452f12"
+    },
+    {
+      "path": "flink-formats/flink-parquet/pom.xml",
+      "bytes": 10029,
+      "sha256": "42dc30b2336cf16c620503857971006bcf21d331134a594ed8247873e4b7ed6e"
+    },
+    {
+      "path": "flink-formats/flink-protobuf/pom.xml",
+      "bytes": 4019,
+      "sha256": "dd7ebac33e0ee35d4cacda08f4a6dcfa469b113a47538507bc62510c3d0ce7af"
+    },
+    {
+      "path": "flink-formats/flink-sequence-file/pom.xml",
+      "bytes": 4244,
+      "sha256": "97c0855c1fbf311f4e41bab3a400aa37c0f3ff0a035f3e8e73562fdb8e8e161a"
+    },
+    {
+      "path": "flink-formats/flink-sql-avro-confluent-registry/pom.xml",
+      "bytes": 6572,
+      "sha256": "dd6d35bd477f2380455dd6322ce0720647c91efee8f59f7b56ee9903c13975f9"
+    },
+    {
+      "path": "flink-formats/flink-sql-avro/pom.xml",
+      "bytes": 5156,
+      "sha256": "3eefbd86f53b6f47df011da8e7263efb0132b7d2124fbdc9805f97deaa43c71e"
+    },
+    {
+      "path": "flink-formats/flink-sql-csv/pom.xml",
+      "bytes": 2199,
+      "sha256": "6dea795a7ae2491b11152976c15781294f4e2199e7de324dcf0a6357efa5b4c3"
+    },
+    {
+      "path": "flink-formats/flink-sql-json/pom.xml",
+      "bytes": 2203,
+      "sha256": "fabe1254bf2264b1cfa82a4c783e10239b3c03061452553b9f70a24dfaab6922"
+    },
+    {
+      "path": "flink-formats/flink-sql-orc/pom.xml",
+      "bytes": 3116,
+      "sha256": "f9a2fac123d1c9a80334dafa9bf778896303ded5d6c190df22eb14989070fc85"
+    },
+    {
+      "path": "flink-formats/flink-sql-parquet/pom.xml",
+      "bytes": 4026,
+      "sha256": "43493f90bef6b0aa045b5604f585439b69ba7d35f2e4d5203145952099a28da0"
+    },
+    {
+      "path": "flink-formats/flink-sql-protobuf/pom.xml",
+      "bytes": 2451,
+      "sha256": "e4ecd51c19fbe4bf8cf48661c6a72335d42156ba5cebf42b883d38182e354061"
+    },
+    {
+      "path": "flink-formats/pom.xml",
+      "bytes": 2829,
+      "sha256": "cc684fb581b01c7274d2148eb84c020c4e91f98b7273a4d606bf8e90a86ff2d6"
+    },
+    {
+      "path": "flink-fs-tests/pom.xml",
+      "bytes": 8012,
+      "sha256": "bd8064bd9a7d790a0cf5fc584c59cb5d48192a295effff781f06a9facb3dea89"
+    },
+    {
+      "path": "flink-kubernetes/pom.xml",
+      "bytes": 10202,
+      "sha256": "bc6022770e3e7bb5cdee929554db686d53542cde9da2bd6b40e8114feffb84c8"
+    },
+    {
+      "path": "flink-libraries/flink-cep/pom.xml",
+      "bytes": 6492,
+      "sha256": "e18f9aec0fd8f3199e28e8c6e975b2ac3a8a17b294030a7eda0257d713320143"
+    },
+    {
+      "path": "flink-libraries/flink-state-processing-api/pom.xml",
+      "bytes": 5370,
+      "sha256": "5bc9c04199cede96a737614ecd764352afe7a862ae315c6a8ce6972b3b31b27a"
+    },
+    {
+      "path": "flink-libraries/pom.xml",
+      "bytes": 2016,
+      "sha256": "64c9dcb30358f110e44c7426abe3c7ca5356f06ad053774a6fcdefc2b5d9dceb"
+    },
+    {
+      "path": "flink-metrics/flink-metrics-core/pom.xml",
+      "bytes": 2202,
+      "sha256": "8a0f46c78b213ac71290a89ff5b4ca5c84753e506a952407a8671d9caa0a5616"
+    },
+    {
+      "path": "flink-metrics/flink-metrics-datadog/pom.xml",
+      "bytes": 3307,
+      "sha256": "7e194552e6ff8539b65b8c40eebbfd400e602053548f96cfdbf978ea3579aae7"
+    },
+    {
+      "path": "flink-metrics/flink-metrics-dropwizard/pom.xml",
+      "bytes": 2386,
+      "sha256": "73e672a60b6057c2f4c36d652deb430c61371ca8aefabeb87539d444a0301f1f"
+    },
+    {
+      "path": "flink-metrics/flink-metrics-graphite/pom.xml",
+      "bytes": 3416,
+      "sha256": "806ab7c894291460111471cc3e62a3565388a5c104bae661643aae2c53f616b0"
+    },
+    {
+      "path": "flink-metrics/flink-metrics-influxdb/pom.xml",
+      "bytes": 3386,
+      "sha256": "51368c787ae8147e7c6b1bd875cbaa7da863e1cfd331b4f2506ac068aca893df"
+    },
+    {
+      "path": "flink-metrics/flink-metrics-jmx/pom.xml",
+      "bytes": 2566,
+      "sha256": "5f23ff6a6172b2973642afc6861bff16e7e487f5d1792359860abe39b57d38f2"
+    },
+    {
+      "path": "flink-metrics/flink-metrics-otel/pom.xml",
+      "bytes": 5537,
+      "sha256": "13c9eeee9b42cf40206a2eb64e80ad85711e398775faba23971f3fa05b422863"
+    },
+    {
+      "path": "flink-metrics/flink-metrics-prometheus/pom.xml",
+      "bytes": 3649,
+      "sha256": "2b0ddcc0ea5ea8d1bc16518e15f9212de375edb0a9cd874c7254c07b7fcdeb87"
+    },
+    {
+      "path": "flink-metrics/flink-metrics-slf4j/pom.xml",
+      "bytes": 2214,
+      "sha256": "02d4f7a12a506cbd7c5dc783f0412efc6712b26a768f592261778fc0436b9342"
+    },
+    {
+      "path": "flink-metrics/flink-metrics-statsd/pom.xml",
+      "bytes": 2215,
+      "sha256": "9fe9231e5ac548ba8b376c3ada698aaa70fca457321a6bd489ee33ef50dcdecf"
+    },
+    {
+      "path": "flink-metrics/pom.xml",
+      "bytes": 2269,
+      "sha256": "08edb4828fef07192f04cbd1f953b24a610014caaa622286650cac42a5018016"
+    },
+    {
+      "path": "flink-models/flink-model-openai/pom.xml",
+      "bytes": 7782,
+      "sha256": "19fee8f731dc15e0a301db658a6267bb01f44a24c9911651e391f98e2476eec4"
+    },
+    {
+      "path": "flink-models/flink-model-triton/pom.xml",
+      "bytes": 7127,
+      "sha256": "ae82760f5166b94371b3d82bb5e8fad871e7ed72997b3174ee14a1feb1f8f7b8"
+    },
+    {
+      "path": "flink-models/pom.xml",
+      "bytes": 1556,
+      "sha256": "371fd0a9f60847847960d2148160fed5db685a4c4ce70b88c7baeb39bcac4cad"
+    },
+    {
+      "path": "flink-python/apache-flink-libraries/setup.cfg",
+      "bytes": 1028,
+      "sha256": "cb34d7612ac1a1ad9f8abea6cdff3378e637756e0df41bdd9e2df70b62efac25"
+    },
+    {
+      "path": "flink-python/apache-flink-libraries/setup.py",
+      "bytes": 10211,
+      "sha256": "1605fd3a4035238b67ce6a3862609ba91a922a1e2c01783cda95641565053d12"
+    },
+    {
+      "path": "flink-python/docs/pyproject.toml",
+      "bytes": 1259,
+      "sha256": "85348b28e8de171feb08339c870dc52b7256526cb32a1c1a9e030b4d6f58f08d"
+    },
+    {
+      "path": "flink-python/docs/uv.lock",
+      "bytes": 90856,
+      "sha256": "7b46efc39314defa8d46bf6fcfbdd34a3ade1630488c53d74880ed7a9485e547"
+    },
+    {
+      "path": "flink-python/pom.xml",
+      "bytes": 30510,
+      "sha256": "f65a3108fdb266354d53eb141fda7ae25808b7205665966b9c8a41f8ca31d6e5"
+    },
+    {
+      "path": "flink-python/pyproject.toml",
+      "bytes": 2490,
+      "sha256": "7f00f4832f8f5319a3a99395212c968757f55ec2eb3a07c562131d18809d1755"
+    },
+    {
+      "path": "flink-python/setup.cfg",
+      "bytes": 1028,
+      "sha256": "cb34d7612ac1a1ad9f8abea6cdff3378e637756e0df41bdd9e2df70b62efac25"
+    },
+    {
+      "path": "flink-python/setup.py",
+      "bytes": 16572,
+      "sha256": "ada3e8972265b190ebaa7b0f4125b53e1894577e70f68a4103606d12a9fb7a80"
+    },
+    {
+      "path": "flink-quickstart/flink-quickstart-java/pom.xml",
+      "bytes": 1708,
+      "sha256": "c2310148dc47c69e89fd2d4f802160f04af96ff97cd5c14297a5951a4dfd4f17"
+    },
+    {
+      "path": "flink-quickstart/flink-quickstart-java/src/main/resources/archetype-resources/pom.xml",
+      "bytes": 6962,
+      "sha256": "090c1335f2572a7102d53811595f179f9def730309a64e0d1250370e7cd4ed35"
+    },
+    {
+      "path": "flink-quickstart/pom.xml",
+      "bytes": 2842,
+      "sha256": "c144c04d54ffc8cb15b24d7e52640970e3c360e85cac2e14041a7c20093d1fe6"
+    },
+    {
+      "path": "flink-rpc/flink-rpc-akka-loader/pom.xml",
+      "bytes": 5025,
+      "sha256": "8a568328c540eeb149240b7e9ac6950f586075d28c4ac8c759360913809e0cc1"
+    },
+    {
+      "path": "flink-rpc/flink-rpc-akka/pom.xml",
+      "bytes": 7083,
+      "sha256": "21267180b1266104d0f55d84493bbb05697819604dac441b33b722d471477da1"
+    },
+    {
+      "path": "flink-rpc/flink-rpc-core/pom.xml",
+      "bytes": 1623,
+      "sha256": "b7c045d34329fdaa1be6bef3ef18f0c9f30e6c80c3cb6c5a4985d961b0b2c98a"
+    },
+    {
+      "path": "flink-rpc/pom.xml",
+      "bytes": 1416,
+      "sha256": "882421112df8be01ee2ef20c3dc8a6cf6d6849207c14504ed2f01942f6ebb63e"
+    },
+    {
+      "path": "flink-runtime-web/pom.xml",
+      "bytes": 10656,
+      "sha256": "4031412bf4235bd756749780af83a8d41dc87efa98f9be5723ddd0ad35855642"
+    },
+    {
+      "path": "flink-runtime/pom.xml",
+      "bytes": 14663,
+      "sha256": "a045dde6c808ed0c1ae0b6b31935cfd1d3c9e93001e5992a37f3b180e1660531"
+    },
+    {
+      "path": "flink-state-backends/flink-statebackend-changelog/pom.xml",
+      "bytes": 3659,
+      "sha256": "9d92f03227e279ca7e7ead2f5fe7f096d60625f02ac79357e461efcedfd49d1a"
+    },
+    {
+      "path": "flink-state-backends/flink-statebackend-common/pom.xml",
+      "bytes": 2918,
+      "sha256": "5f026e18994e0569d1322529fe4c885f4b90f988ebedb9a722e05cae25e9f1a5"
+    },
+    {
+      "path": "flink-state-backends/flink-statebackend-forst/pom.xml",
+      "bytes": 2627,
+      "sha256": "60f850cfb7f8f9b0e365dcb5cf589f93f8279675bc7b59ddeb8271c543e7a324"
+    },
+    {
+      "path": "flink-state-backends/flink-statebackend-heap-spillable/pom.xml",
+      "bytes": 1944,
+      "sha256": "2884fcbb531c116843dded00604e0f0ce154576b603bc46e18fe0c2e9a216464"
+    },
+    {
+      "path": "flink-state-backends/flink-statebackend-rocksdb/pom.xml",
+      "bytes": 3670,
+      "sha256": "9eaec347253fcf3c62a72ed6f3be7c13afc2da1694c561d65c4a65660764c87c"
+    },
+    {
+      "path": "flink-state-backends/pom.xml",
+      "bytes": 1592,
+      "sha256": "f42852df2bf2bf44fe6411babe59bd829ae47b4deea9236997205b012257f4cc"
+    },
+    {
+      "path": "flink-streaming-java/pom.xml",
+      "bytes": 5453,
+      "sha256": "a658b2d29cb8ce4391ef6d3343b819b73cb13acb5ec8f6918cdec13aee959626"
+    },
+    {
+      "path": "flink-table/flink-sql-client/pom.xml",
+      "bytes": 8667,
+      "sha256": "c873ffacdee4e5f7dbf1df3b059e2593e9537fd812c86054db634d0af0a74a96"
+    },
+    {
+      "path": "flink-table/flink-sql-gateway-api/pom.xml",
+      "bytes": 3407,
+      "sha256": "6c827b12814a13ef8a560000e2eae4764c12764ac94f60734a297f09c45f0966"
+    },
+    {
+      "path": "flink-table/flink-sql-gateway/pom.xml",
+      "bytes": 8281,
+      "sha256": "5188fd9c6a462ddc5ec8858cb15a1db67b917029d2099e89f97b3e57279f213f"
+    },
+    {
+      "path": "flink-table/flink-sql-jdbc-driver-bundle/pom.xml",
+      "bytes": 4709,
+      "sha256": "a9cb35fead778ae4b664b47a5fa3f367c9e2a37b9411401c040ec9e5096602b8"
+    },
+    {
+      "path": "flink-table/flink-sql-jdbc-driver/pom.xml",
+      "bytes": 3523,
+      "sha256": "4e2775a7c9f5dadf33c749625e96092f12fee15c7cfba58c434309755e415f36"
+    },
+    {
+      "path": "flink-table/flink-sql-parser/pom.xml",
+      "bytes": 11261,
+      "sha256": "0e8ded909fa99f5a178610667588aa7f3203aa17d26e111d59c4f7d5d7025a34"
+    },
+    {
+      "path": "flink-table/flink-table-api-bridge-base/pom.xml",
+      "bytes": 1816,
+      "sha256": "a6a3748e199d2fb12a1d00ee38fed03b19e49071e247594f48f964b8df4fcfee"
+    },
+    {
+      "path": "flink-table/flink-table-api-java-bridge/pom.xml",
+      "bytes": 2987,
+      "sha256": "74df766516d2d6de3cc884a380ec6f69b264342375b3f553c080fce72c7f2b22"
+    },
+    {
+      "path": "flink-table/flink-table-api-java-uber/pom.xml",
+      "bytes": 4238,
+      "sha256": "5d710a4d8d627888df585acaa25c71e4969e49881a52ef721981d200559b1684"
+    },
+    {
+      "path": "flink-table/flink-table-api-java/pom.xml",
+      "bytes": 2722,
+      "sha256": "a99be9d86808ed85d504019f3933bfd0af24f2e373b99755f4357bfd7f7ce834"
+    },
+    {
+      "path": "flink-table/flink-table-api-scala-bridge/pom.xml",
+      "bytes": 4743,
+      "sha256": "097a6ffcab4012dd2e6a2eb7e8751dd875c3d9b7e4702e1b6adf9312afb3554c"
+    },
+    {
+      "path": "flink-table/flink-table-api-scala/pom.xml",
+      "bytes": 7607,
+      "sha256": "6c839b68e6f776ed7b324ae930cd047a8734ec5e909a808fc966f57c5ed046c6"
+    },
+    {
+      "path": "flink-table/flink-table-calcite-bridge/pom.xml",
+      "bytes": 7231,
+      "sha256": "317b8c2df66176048e68c7aada45dce3da0e541fd7fb558b4b7f0a9423bec316"
+    },
+    {
+      "path": "flink-table/flink-table-code-splitter/pom.xml",
+      "bytes": 3668,
+      "sha256": "fd5ff4fa26b36018636a778262ec5ffdae97f78b17981a7d4efbfde15c28e826"
+    },
+    {
+      "path": "flink-table/flink-table-common/pom.xml",
+      "bytes": 3263,
+      "sha256": "3ea22410f610d33979230f111f1981454fad7c7961291718f03133a146ee67f2"
+    },
+    {
+      "path": "flink-table/flink-table-planner-loader-bundle/pom.xml",
+      "bytes": 3938,
+      "sha256": "e65b5a0986b1204c2915bc12b7aeb568d7162674e51f016ab78c0328ee335a87"
+    },
+    {
+      "path": "flink-table/flink-table-planner-loader/pom.xml",
+      "bytes": 5320,
+      "sha256": "c9e629395d5fadeb81f55c7df3bfe583b2a0c13d08fc17f4f6ade8d015f56283"
+    },
+    {
+      "path": "flink-table/flink-table-planner/pom.xml",
+      "bytes": 17439,
+      "sha256": "11bd353ea7e6f421d196a5af57be5f0bbeb350ffa8e87ed32beadbd9947319d2"
+    },
+    {
+      "path": "flink-table/flink-table-runtime/pom.xml",
+      "bytes": 7313,
+      "sha256": "eb198660f232984691df40917a68b75ec4ae8fcee7c0dff5c378820de9d7e485"
+    },
+    {
+      "path": "flink-table/flink-table-test-utils/pom.xml",
+      "bytes": 4212,
+      "sha256": "6e4d7bad5f1207c0ee396d4502c57feea26a811cd11b941a811a511c3b43e346"
+    },
+    {
+      "path": "flink-table/flink-table-type-utils/pom.xml",
+      "bytes": 3317,
+      "sha256": "fda50f0ffae50238772a6e97becf296f5bf42087699700893aaf9725df2fa2cb"
+    },
+    {
+      "path": "flink-table/pom.xml",
+      "bytes": 3152,
+      "sha256": "fe2554f6bdbbc74b038657c6e6b61483af20e3e914fe036b3d84676c7eb6d7fe"
+    },
+    {
+      "path": "flink-test-utils-parent/flink-clients-test-utils/pom.xml",
+      "bytes": 3928,
+      "sha256": "6bd34bd4e5c8462ab3bf8f0fe313a780cdbb08dd4f00110a448d76293a27b74d"
+    },
+    {
+      "path": "flink-test-utils-parent/flink-connector-test-utils/pom.xml",
+      "bytes": 3059,
+      "sha256": "d8204e29e4610455fbbed978fddcaede63b02d92b2ec7168595caa00645a15a1"
+    },
+    {
+      "path": "flink-test-utils-parent/flink-migration-test-utils/pom.xml",
+      "bytes": 2508,
+      "sha256": "2939c3ade74d7a62a757d9d414764c9c2655ef03b0125a136e6c2856a95f1c7a"
+    },
+    {
+      "path": "flink-test-utils-parent/flink-table-filesystem-test-utils/pom.xml",
+      "bytes": 3974,
+      "sha256": "ad95b55d069388d3db2308672cf9e52b58d3e7f5ef322061b84ef6fc6963b141"
+    },
+    {
+      "path": "flink-test-utils-parent/flink-test-utils-connector/pom.xml",
+      "bytes": 2037,
+      "sha256": "80fb51e51d00d7a8bca90730e0cbc044bb29e1472bacc9efbf749c5bb095f0bb"
+    },
+    {
+      "path": "flink-test-utils-parent/flink-test-utils-junit/pom.xml",
+      "bytes": 2353,
+      "sha256": "e7076fade3a7f665250f37893b82ddd9de8764ca0b31817a1107701b0df18db5"
+    },
+    {
+      "path": "flink-test-utils-parent/flink-test-utils/pom.xml",
+      "bytes": 5943,
+      "sha256": "3875afa9f58d89b951c6523bc5e45995351b6da1fe9a8911f38fc9d871b9c43c"
+    },
+    {
+      "path": "flink-test-utils-parent/pom.xml",
+      "bytes": 1647,
+      "sha256": "1e60ab78f72e4116ada370659bb9100fd735cdf9adb267ce30ee495d50114835"
+    },
+    {
+      "path": "flink-tests-java17/pom.xml",
+      "bytes": 3407,
+      "sha256": "8ea34732c53dcc99d0112fa58a4de8fa033e74ef74277c13b0289fbb1b9629e1"
+    },
+    {
+      "path": "flink-tests/pom.xml",
+      "bytes": 23375,
+      "sha256": "4797b5026defb9f93bd53836b5c902076d6379b293705d37bce234210e163895"
+    },
+    {
+      "path": "flink-walkthroughs/flink-walkthrough-common/pom.xml",
+      "bytes": 1735,
+      "sha256": "4b7e0ca625130c4e455196aad71e08252254cc0d589fb4e8346372d0c267bf45"
+    },
+    {
+      "path": "flink-walkthroughs/flink-walkthrough-datastream-java/pom.xml",
+      "bytes": 1412,
+      "sha256": "c22bdb8cc7f926354fe317a992123fd25bf6b7ad371ba5e5998bd1d7b82156b4"
+    },
+    {
+      "path": "flink-walkthroughs/flink-walkthrough-datastream-java/src/main/resources/archetype-resources/pom.xml",
+      "bytes": 7113,
+      "sha256": "eee22a3cd54afdb7d35036fecc5cf8b5ede3730f7ae7236f2a38fd226c4cb3b8"
+    },
+    {
+      "path": "flink-walkthroughs/flink-walkthrough-table-java/pom.xml",
+      "bytes": 1402,
+      "sha256": "efed228319eedcfacb874b488512928c671e2b7ca69b497683d6185c256240e2"
+    },
+    {
+      "path": "flink-walkthroughs/flink-walkthrough-table-java/src/main/resources/archetype-resources/pom.xml",
+      "bytes": 7040,
+      "sha256": "fbdea7d23996c27b03daba5ca124dc2e981e13aa53fa909456af18b899cb3c0e"
+    },
+    {
+      "path": "flink-walkthroughs/pom.xml",
+      "bytes": 2856,
+      "sha256": "addf96ceb5d19cf7d237278bb793157d83fabf60a1a0b7a2f98b7d5c14ad70e4"
+    },
+    {
+      "path": "flink-yarn-tests/pom.xml",
+      "bytes": 10702,
+      "sha256": "2f0bc33c82707037bb52c8593e46db02ccfef268c61ec0b8f171cf1dc14a4be6"
+    },
+    {
+      "path": "flink-yarn/pom.xml",
+      "bytes": 8827,
+      "sha256": "c4ee60b60f470f54152006393ed389434422d630993f7088a9533bb69212a436"
+    },
+    {
+      "path": "pom.xml",
+      "bytes": 86347,
+      "sha256": "9609e923a6b6dc7b34524825479f680721320dfec92775c0d0a85d63bc544c30"
+    },
+    {
+      "path": "tools/ci/flink-ci-tools/pom.xml",
+      "bytes": 2316,
+      "sha256": "f08b823870ede246cc62ab60771c3142363a892fe1ee1b0ad20ffb6228ba40da"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  ]
+}

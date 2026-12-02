@@ -1,0 +1,111 @@
+{
+  "captured_kst": "2026-12-02T14:31:53.075482+09:00",
+  "bomerang_commit": "2d5aee09ea464931b02fdcf344d3c68eac68682b",
+  "upstream_main": "b666beffeee7e91841171eef5525dde79fc09f64",
+  "integration_identity": "root integrated_parser + cyclonedx_converter; FastAPI/AWS separate integration not supplied",
+  "os": "Windows-11-10.0.26300-SP0",
+  "architecture": "AMD64",
+  "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "logical_cpus": 22,
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "tools": {
+    "syft": {
+      "argv": [
+        "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+        "version"
+      ],
+      "exit_code": 0,
+      "stdout": "Application:   syft\nVersion:       1.55.0\nBuildDate:     2026-10-19T18:54:46Z\nGitCommit:     f15c3343e29dfb20cf6d82c820e7090b49808c96\nGitDescription: v1.55.0\nPlatform:      windows/amd64\nGoVersion:     go1.26.8\nCompiler:      gc\nSchemaVersion: 16.1.11\n",
+      "stderr": "",
+      "executable_sha256": "8f9da8a74ca785b3a2b660a0f2503c17ceaa5eebb880fd1cd4395376929bee64"
+    },
+    "grype": {
+      "argv": [
+        "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Grype_Microsoft.Winget.Source_8wekyb3d8bbwe\\grype.EXE",
+        "version"
+      ],
+      "exit_code": 0,
+      "stdout": "Application:         grype\nVersion:             0.121.3\nBuildDate:           2026-11-09T15:11:52Z\nGitCommit:           cd1f23eb50dfb52647090158f453c7359172591f\nGitDescription:      v0.121.3\nPlatform:            windows/amd64\nGoVersion:           go1.27.3\nCompiler:            gc\nSyft Version:        v1.57.1\nSupported DB Schema: 6\n",
+      "stderr": "",
+      "executable_sha256": "05e7faff2354b7e125ad4bd481a4a9ac967325c49f5331dfcffac7e98a3e262d"
+    },
+    "java": {
+      "argv": [
+        "${HOST_EXECUTABLE_OR_PATH}",
+        "-version"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "openjdk version \"25.0.3\" 2026-04-21 LTS\r\nOpenJDK Runtime Environment Zulu25.34+17-CA (build 25.0.3+9-LTS)\r\nOpenJDK 64-Bit Server VM Zulu25.34+17-CA (build 25.0.3+9-LTS, mixed mode, sharing)\r\n",
+      "executable_sha256": "af172c55112ca8561e9dc635e792bff80913adafb03b99155ac097b565c6456a"
+    },
+    "mvn": {
+      "available": false
+    },
+    "gradle": {
+      "available": false
+    }
+  },
+  "source_hashes": {
+    "integrated_parser.py": "81f4f11707633647baec2dd04dbd33c42afd7f822e00ca0929d40bbec057deca",
+    "cyclonedx_converter.py": "19a2e6e063d742cb97f91b9fc183a63ebab950d061145b0d31725ee6ef332f74",
+    "python-parser/dependency_node.py": "ec100102c76d555104e3a27156c29fd81de750f30732c0cda5a7c883bc4f137d",
+    "python-parser/lock_parser.py": "292adbb4fdb1deceb38ce550b87f8f93a51289b272b9feb2e388a1c8d54bd0ed",
+    "python-parser/pylock_parser.py": "4a097fe4d51dd18dc82347800a3b5abb76b03230c534dafa7dac757a4cceb555",
+    "python-parser/pypi_client.py": "66de54b845e850b0240942489a2a44f3f98ef5332282d00dd97ab5b78ec28de6",
+    "python-parser/python_parser.py": "d7240574f669a2488a8bb1974b874eb84ddf5e48ce756241f2fa8760f1645ed0",
+    "python-parser/requirement_parser.py": "9b8256c997a45dc9f95469a24f5c5f164eb95925409c5dd47a58468def2afd71",
+    "python-parser/toml_parser.py": "714167f5d39de68ee2a9bde6caa02fa5f0e261cd7bdfa63d1ac91da2ecc090ff",
+    "src/main/java/com/bomerang/bridge/MavenComparisonServer.java": "5c47acbf0244eec39d62112658c08d2943730ba9bdf6b181db43dc19da92e673",
+    "src/main/java/com/bomerang/DependencyAnalyzer.java": "72d38021535470933baf9d251ebd9b118e9019e08e558d6a3ac99bdeab533755",
+    "src/main/java/com/bomerang/DependencyNode.java": "e8de212a89fd18300cb8cf57c32b9eed41ef6766a43b7985ba168f2112be3da0",
+    "src/main/java/com/bomerang/DependencyNodeTest.java": "02e6948b9f52829de263441d99f3e6c04393afaeae22dfc8d2963b0a34eab6a2",
+    "src/main/java/com/bomerang/DependencyParser.java": "d3635e0c56f1a4e57fdcdcd7feca9449dff9c3cff074890f6af361446efb787a",
+    "src/main/java/com/bomerang/GradleManagedVersions.java": "60e55942445e4826d43da04c544ebb4dfae132ec7d0fbe3a92f87e2ec224b996",
+    "src/main/java/com/bomerang/GradleParser.java": "0ba246a709e98e2e02f359b3f4199e7530a879182b8bb7e76e5ba8a61ee50a4b",
+    "src/main/java/com/bomerang/JsonDependencyExporter.java": "d950fc4dccb52557f8b7f2045feca5ae60ae3703f98a297868049ae71a71de3d",
+    "src/main/java/com/bomerang/Main.java": "eeb65a548002eda0d8efdf73a114637182a95295ab55863ec8b9878611afb854",
+    "src/main/java/com/bomerang/MavenDependencyResolver.java": "549bf29441d5a7e330ff62d5fc06a62b7f13cca2d3af038ca9ae550555b4c756",
+    "src/main/java/com/bomerang/MavenParser.java": "1519f3520c195ce3c3e08650beaf6726104bb053475ffdc15a306eef9f272303",
+    "src/main/java/com/bomerang/MavenRepositoryClient.java": "b96284d836f18705789086e6ab7217c6a79f17cd8d8feaca476aa1db488d0ffe",
+    "src/main/java/com/bomerang/MavenVersionSelector.java": "8421e7fa48822981e2e8367486d116067680da8e94eff511d3c2ddad3e5908eb",
+    "src/main/java/com/bomerang/OsvApiClient.java": "fdfd3a84e288f9b96e32bfcda33be4f456403c93b83cb838b442b146a5a13889",
+    "src/main/java/com/bomerang/ParserFactory.java": "f5da810901a424a3956b3c9933960b03b476e5339a8ec5f53e0cda0f3efaf509",
+    "src/test/java/com/bomerang/DependencyNodeTest.java": "02e6948b9f52829de263441d99f3e6c04393afaeae22dfc8d2963b0a34eab6a2",
+    "src/test/java/com/bomerang/GradleParserTest.java": "3b4f0454e61dc0edf729d4b4a2ce75dbc586cbdfddf359c4d090da4e42448c04",
+    "src/test/java/com/bomerang/MavenParserTest.java": "45db0d6852d1b18379d0b34ea385cd0786ddb7081744831c2beee5afd4db6a54"
+  },
+  "java_classes_hashes": {
+    "target/classes/com/bomerang/bridge/MavenComparisonServer.class": "a33476628623837af91f526ecca826944a0758bcbd3ef573f3d13038634b304a",
+    "target/classes/com/bomerang/DependencyAnalyzer.class": "bd5109b50af8c9ce100765813502173e258db043a8e04f91819d92a08492c5fa",
+    "target/classes/com/bomerang/DependencyNode.class": "7a43eea6f4147c10ebe572f3cfa3035f4341d652c2ed51026a210fda3492fd8e",
+    "target/classes/com/bomerang/DependencyNodeTest.class": "285ab2f5a545540b2c17831d6ed8864883ed523dd130afa5e0f6c39e896782ca",
+    "target/classes/com/bomerang/DependencyParser.class": "8dccd574401d259561a7d4f1ee63b7de1d4711bef42d91a741f4b36e273c7d09",
+    "target/classes/com/bomerang/GradleParser.class": "b7834cb13ec662737208013abb56e9568a3472c858048d4cc5ada247a931d1e3",
+    "target/classes/com/bomerang/JsonDependencyExporter$Entry.class": "5128154f248b2bcc206d12dd1d08596d7910a1e5bf629fbe336dd20bfa9923d5",
+    "target/classes/com/bomerang/JsonDependencyExporter$Visit.class": "2c67488aace49f4de3b3dbd945edf535af1a90b74ebe93a81dfc7a76dad60d67",
+    "target/classes/com/bomerang/JsonDependencyExporter.class": "80e396e528f1020b1fe0c19da7784a9cca1543d58d3a3e67f783b1c34e028dba",
+    "target/classes/com/bomerang/Main.class": "7e5bd4e2378b05ad93bc9db9d3b3ac4fe314abc6856f144fe250873cdae24641",
+    "target/classes/com/bomerang/MavenDependencyResolver$Model.class": "d4820db6e153d96977c0be38e6f334dbc0d14200084b5316124918bb2049d521",
+    "target/classes/com/bomerang/MavenDependencyResolver.class": "d8ed3a28decf33204b8e6549cdecf21fa7c897a259e563599a4225cc23c2c51a",
+    "target/classes/com/bomerang/MavenParser.class": "56e87b4e3671d89d87f5375c9cc2c200e31640c147f65d071839025c351d16ab",
+    "target/classes/com/bomerang/MavenRepositoryClient.class": "ebfea6b30ce03aec2a0d6caddd1f89e63e935920d7d52520aa4d0c16e5353109",
+    "target/classes/com/bomerang/MavenVersionSelector$Metadata.class": "0db4aa66dfffd47d155380e9b7ebac5c32ada3309415ecd15783504729d44c3b",
+    "target/classes/com/bomerang/MavenVersionSelector.class": "50586edf79084ec0a9966bd3bb2377d38429c468775dc05052575bdd6aeb79a5",
+    "target/classes/com/bomerang/OsvApiClient.class": "f0204d51cd2cb8f102f686a8135c5702d09de4e5f320ac90fc4f617745bb1789",
+    "target/classes/com/bomerang/ParserFactory.class": "e08525211281167cd6efa33c0b781a2a53bb2d3f000f25f01dd0e429b1abca11"
+  },
+  "db_policy": "no DB update; status only",
+  "grype_db_status": {
+    "argv": [
+      "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Grype_Microsoft.Winget.Source_8wekyb3d8bbwe\\grype.EXE",
+      "db",
+      "status",
+      "-o",
+      "json"
+    ],
+    "exit_code": 1,
+    "stdout": "{\n \"schemaVersion\": \"v6.1.10\",\n \"from\": \"https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-11-10T00:20:15Z_1794291680.tar.zst?checksum=sha256%3Af536af5882d8e03ad3e3ea5b32b3fc1965d55321ddab67ad7a5d7aeec3725190\",\n \"built\": \"2026-11-10T06:21:20Z\",\n \"path\": \"${USER_HOME}\\\\AppData\\\\Local\\\\cache\\\\grype\\\\db\\\\6\\\\vulnerability.db\",\n \"valid\": false,\n \"error\": \"the vulnerability database was built 3 weeks ago (max allowed age is 5 days)\"\n}\n",
+    "stderr": "[0003] ERROR the vulnerability database was built 3 weeks ago (max allowed age is 5 days)\n"
+  }
+}

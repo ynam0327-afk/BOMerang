@@ -1,0 +1,642 @@
+{
+  "id": "J01",
+  "commit": "6b2ad3e46f086bcafdb102314a605e837f582e1e",
+  "root": "experiments/syft-final/inputs/scoped/pilot-01/J01",
+  "excluded_directory_names": [
+    ".git",
+    ".pytest_cache",
+    ".venv",
+    "__pycache__",
+    "build",
+    "dist",
+    "docs",
+    "examples",
+    "fixtures",
+    "node_modules",
+    "out",
+    "target",
+    "test",
+    "tests",
+    "vendor",
+    "vendored",
+    "venv"
+  ],
+  "files": [
+    {
+      "path": ".devcontainer/devcontainer-lock.json",
+      "bytes": 1278,
+      "sha256": "5196351250a70fa2d3cab4569ced0fd3488e55fc6086cc1ec056343b284774ff"
+    },
+    {
+      "path": ".devcontainer/devcontainer.json",
+      "bytes": 628,
+      "sha256": "2668755662523cb41b0b52563441df2092d05cbe9a414cd85d6fe600fb171101"
+    },
+    {
+      "path": ".devcontainer/Dockerfile",
+      "bytes": 646,
+      "sha256": "31d1298127ded0c387ce1eab50245788d82709c568af62f313357e286f170a7c"
+    },
+    {
+      "path": ".editorconfig",
+      "bytes": 344,
+      "sha256": "a9a457ecb098f2f27c2b76bd6a7b0eeb5575aaf3939c125af3500c347754809d"
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 145,
+      "sha256": "bf25544e3fccf82fe3cf2cafbd744ff2302619c24001fdf566ba813392618ee8"
+    },
+    {
+      "path": ".github/dco.yml",
+      "bytes": 25,
+      "sha256": "1d4549a574f33e1c0bc12dcd9173f1995d5668424c131a9ce3a22cfce7d8a76e"
+    },
+    {
+      "path": ".github/workflows/deploy-and-test-cluster.yml",
+      "bytes": 682,
+      "sha256": "123c834bd27fadf53ec57ac072a3b1312af064b3bf9dbae34b14d1f06d0f35f9"
+    },
+    {
+      "path": ".github/workflows/gradle-build.yml",
+      "bytes": 853,
+      "sha256": "9818a5829678f9a9f2b9a55352bf27541ea4f0f23e637932e48b7e0febb6aa26"
+    },
+    {
+      "path": ".github/workflows/maven-build.yml",
+      "bytes": 781,
+      "sha256": "aa011213f8f01e4f4fc238f3c67a56aea4552562a9b9b70171d4fddd2599edc9"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 631,
+      "sha256": "c399be2828c69998bcaecefa12b6127c7f08665fe6616bff9d49cef457a2696b"
+    },
+    {
+      "path": ".gitpod.yml",
+      "bytes": 287,
+      "sha256": "692845ab44f63292899862498c3a52df9cb7c1b8fea6f31cb75814227e98d0b1"
+    },
+    {
+      "path": ".gradle/9.9.3/checksums/checksums.lock",
+      "bytes": 17,
+      "sha256": "66fcc5b58f10dfc7fc90f0e6b7d3a2786baccf1897e11f5be1c065bf44b5ec3e"
+    },
+    {
+      "path": ".gradle/9.9.3/checksums/md5-checksums.bin",
+      "bytes": 27097,
+      "sha256": "dceefed603c01f17e2d5a22b083d3071c2f4426866fcdeec1f8899913dfca42b"
+    },
+    {
+      "path": ".gradle/9.9.3/checksums/sha1-checksums.bin",
+      "bytes": 37559,
+      "sha256": "f7865fcecc95f0f80386cc351d02da5e81bebce380c2852a0e8c9729705ef160"
+    },
+    {
+      "path": ".gradle/9.9.3/fileChanges/last-build.bin",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": ".gradle/9.9.3/fileHashes/fileHashes.bin",
+      "bytes": 18547,
+      "sha256": "dc15a9d2809e0b8dc8ad340954ba33605a7d15dde3f45819245b658a1d93e982"
+    },
+    {
+      "path": ".gradle/9.9.3/fileHashes/fileHashes.lock",
+      "bytes": 17,
+      "sha256": "a7cb65cb80fb351a3894f51b8400de65c86a39c79f53496669b5cceaa1ed98ca"
+    },
+    {
+      "path": ".gradle/9.9.3/gc.properties",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".gradle/buildOutputCleanup/buildOutputCleanup.lock",
+      "bytes": 17,
+      "sha256": "0a08da06f8abc79090f8d20594fce2f61c0ffebb5633153572c668632d777b1c"
+    },
+    {
+      "path": ".gradle/buildOutputCleanup/cache.properties",
+      "bytes": 53,
+      "sha256": "ae626683a3589f394d722183a2315817c4797b2c3265a31a69dca2ed4737218f"
+    },
+    {
+      "path": ".gradle/vcs-1/gc.properties",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".mvn/wrapper/maven-wrapper.properties",
+      "bytes": 168,
+      "sha256": "5253b98e621741c98d3f73647973dcc44b22511c96af73971ce6d88f12fb84c7"
+    },
+    {
+      "path": "build.gradle",
+      "bytes": 4242,
+      "sha256": "f9bb7edd406ffdf9efcc5b978f34c71ddeb32c0dc195b7a98ceba17626d2aa58"
+    },
+    {
+      "path": "docker-compose.yml",
+      "bytes": 490,
+      "sha256": "437efcc0637e3fc72101fc292aa55f71213d9ff36f7af00ddc0197fecd548633"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.jar",
+      "bytes": 49154,
+      "sha256": "621008afc4f5d59357fcf06ffa644dd5aade5e091bdc363742710445f73cdaf8"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "bytes": 281,
+      "sha256": "167684dd5d3408df3a4c62192d50c29f89bb2544cda2c783cfa9713d8a8fd80a"
+    },
+    {
+      "path": "gradle.properties",
+      "bytes": 261,
+      "sha256": "3c3aaa9919f5b9f46e047b68017e88a0ce5894756a646d14c1b02e0b93538a29"
+    },
+    {
+      "path": "gradlew",
+      "bytes": 8656,
+      "sha256": "a5a5c199ba02189ae8c46a334223371a20599d9c298ef65e7540ede4a3f72d59"
+    },
+    {
+      "path": "gradlew.bat",
+      "bytes": 4888,
+      "sha256": "f17917f8dbe61182b149273ee78090fec1197442c3f38276af907bfa5190db16"
+    },
+    {
+      "path": "k8s/db.yml",
+      "bytes": 1458,
+      "sha256": "6897937059e8e88e467b4b09b6879ac332aae95e23ffffec656f34ba2b053da1"
+    },
+    {
+      "path": "k8s/petclinic.yml",
+      "bytes": 1358,
+      "sha256": "4068a7432bc61b2b3769d5e905e7ce37a79c7d73b4bc6e43199a1423bf3394bb"
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 11360,
+      "sha256": "56dfc19e0dc836e30177332f73e8e6fbc297941acf3d906eec6eaaa46c2c452a"
+    },
+    {
+      "path": "mvnw",
+      "bytes": 11791,
+      "sha256": "c31b9938f5f17e2608f068c50bb5ada01465c1d8039f7e729d6e2b70126d31d4"
+    },
+    {
+      "path": "mvnw.cmd",
+      "bytes": 8482,
+      "sha256": "5dddbc06b22e26410b82aa17181510058d58319ded13e1822d6d784196582f1a"
+    },
+    {
+      "path": "pom.xml",
+      "bytes": 15170,
+      "sha256": "42f37b3bd06f0c9bcce21aae6b6e573532a183367749745c3771fe581c81b87f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10549,
+      "sha256": "db5e6edf2d5a7c51c52c11082c4ebaefc501aa38475e0b932d8b84572b6364f1"
+    },
+    {
+      "path": "settings.gradle",
+      "bytes": 38,
+      "sha256": "f6468724ac5adae1f9e17c61eac5f20f849c6af43c8e2a94222d6e59ce6abce1"
+    },
+    {
+      "path": "src/checkstyle/nohttp-checkstyle-suppressions.xml",
+      "bytes": 519,
+      "sha256": "f6ab89308ad878c68ef8c0f52777833f01a10afdd11d701e8e520be5ecc4effb"
+    },
+    {
+      "path": "src/checkstyle/nohttp-checkstyle.xml",
+      "bytes": 412,
+      "sha256": "c2d2e71ea2f598085dd25140e6820a3131b1d55d5544fe6a43ce5d4184e91045"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+      "bytes": 1344,
+      "sha256": "2c8f47a328f8bc4ad0ed887890dcf731469ec8f1032b5420d173c7aa5a352600"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+      "bytes": 1367,
+      "sha256": "6695dafa9b8d4cc67c0cf9305b17b897c58103ca33c12dd0f9375edcfe815b32"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/model/package-info.java",
+      "bytes": 755,
+      "sha256": "60ad8255055c10e2af03b3b456527ba28f8def8d520037eb7230f647a634b387"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+      "bytes": 1431,
+      "sha256": "a872c368cd5b09a7cb8a3f42e1baff1f6b0adc7cfc5bccf5f426374292ba4244"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "bytes": 4828,
+      "sha256": "a5273cbccaf4993c92cc204c4481d52ebc611b731862f078b203b2a7eefa5f8a"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "bytes": 6600,
+      "sha256": "611115841f671065ca2796fbb096102d56ce6aafd20bfe9a264f0a6968cca3ff"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+      "bytes": 2298,
+      "sha256": "654cc5a38b2806748116caf4fbd6a99010a35605db32a12707078c34ccec2cd9"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/package-info.java",
+      "bytes": 675,
+      "sha256": "ef81fe2aec55635182295f564699812c334c9a6ccf85b0bae1fe7e38d487c05a"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "bytes": 2186,
+      "sha256": "ec77c2d70ae043c6eb441e47ebc93a3d848d8ae9729068e8f4e997aedfa0bbd7"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "bytes": 6584,
+      "sha256": "1a8a8097ff334b85d3a62c4df79ec52c2dbee8777925970e140081cff7e7c25e"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+      "bytes": 951,
+      "sha256": "9e64329633ce98a96f18cecf7426338d57b753fd24b7b47f7af483467a3df92e"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java",
+      "bytes": 1987,
+      "sha256": "af232944dba211094ee5f6b5b3e2bc9696e46ba8f40cad0e5bf7e0b283aacac7"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java",
+      "bytes": 1208,
+      "sha256": "696705e51ab5835ac28630397de2d3f3541d3f419f19461e11755a9aac2afa04"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java",
+      "bytes": 1988,
+      "sha256": "1cee4c2a57afd7edb3521fa7a19c4b643f23c2f5b91406ecd638319c6cce9f7f"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+      "bytes": 1760,
+      "sha256": "587191bc74fbbb696e90114366db6988cd6f07c25cd2e991c038d6bda52df123"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "bytes": 3789,
+      "sha256": "b7c8f9cb7b2b2b5827d85787d1f18c95762a0213760013cef9d0a9e1c2c0f8d8"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/package-info.java",
+      "bytes": 669,
+      "sha256": "517071851080c7b62c81842b14d0abf5a8cbc2b270fecd00b19ef580c9e29d59"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/PetClinicApplication.java",
+      "bytes": 1144,
+      "sha256": "9d99b4b59cc6e185e9a27964b24ede04180ca34211a7e19f968249ee3dac9df3"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+      "bytes": 2659,
+      "sha256": "13c0992f4eb6b52e58f1f23a86c9f7c3c933e843e968ae620b3f31837d78a337"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java",
+      "bytes": 2014,
+      "sha256": "1375dfc554a1efa859d2e54cf6fe82724aecea8b46d0c2ab06aabd1aa14ef9da"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+      "bytes": 1204,
+      "sha256": "d7c003dc6357596eefa345eff63ecf3909a50238e030e3c93f09426e537ba517"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/system/package-info.java",
+      "bytes": 676,
+      "sha256": "0abef93e8f17f46c984af46d98e7e5308dea22b4bce4cca6c7776d6773aa968a"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java",
+      "bytes": 2316,
+      "sha256": "1b60f6a1fb3f45db25f21630ecfab82368dfe2358d10f33bb5b361a49fd03aa8"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+      "bytes": 898,
+      "sha256": "cfdffa794c8ec7a0c634a7d39d39f9abc1dd2ddc4b4d7a591b341136015a6f66"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/vet/package-info.java",
+      "bytes": 673,
+      "sha256": "a30b355dc2cfabd423e1c9171331288f5e343d8746ad8d12363e9d3f87816fc3"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+      "bytes": 998,
+      "sha256": "0fa07bcb3b7b4ddb380a278d98dcfe03bec5e3a1e42b9f08c555d75a6be256d0"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "bytes": 2190,
+      "sha256": "8548e47aaf310b276d5cc9f58976756339b16a02ac47944f778260f2ed121b78"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "bytes": 2774,
+      "sha256": "8fb67351a3d4b28c220a870178cb72998ef6dfaa303dd65f2e8c242eb2ddbbfa"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/vet/VetRepository.java",
+      "bytes": 1994,
+      "sha256": "732888e66084f9f94dd79c181e29dbbe2c752959c10ebf82b0940700f61c0dde"
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/vet/Vets.java",
+      "bytes": 1215,
+      "sha256": "8a9b86de5dd337047eacd492f03526974d82e3765e0a628341a190ffb1bb1707"
+    },
+    {
+      "path": "src/main/resources/application-mysql.properties",
+      "bytes": 299,
+      "sha256": "a9c49d859a6df2d2c0d3ebc9cfbef7b633593ad2610f162f5a09466b73a08123"
+    },
+    {
+      "path": "src/main/resources/application-postgres.properties",
+      "bytes": 319,
+      "sha256": "8ce709f68cabbd711d47856a73ec03a42f8fd1035aa6f4a96ae240ca768af4c5"
+    },
+    {
+      "path": "src/main/resources/application.properties",
+      "bytes": 981,
+      "sha256": "67c1e7e0a0443d290301449110005ab75d223add305ed9c06897437df686de0e"
+    },
+    {
+      "path": "src/main/resources/banner.txt",
+      "bytes": 709,
+      "sha256": "a1f737eeeb0a9b3dc9d6f9e0b991c9a1dced6db109d7309e7b7cb90f687f48e3"
+    },
+    {
+      "path": "src/main/resources/db/h2/data.sql",
+      "bytes": 3118,
+      "sha256": "c2e67030c7e79b5dab10d6452d56ea3a234ebaf859dc1c0a8e724731df07a09f"
+    },
+    {
+      "path": "src/main/resources/db/h2/schema.sql",
+      "bytes": 2146,
+      "sha256": "4ff59b25496040ae131160fb110a4207ff05ccab8e6695aa1ca79d963972e73c"
+    },
+    {
+      "path": "src/main/resources/db/mysql/data.sql",
+      "bytes": 3200,
+      "sha256": "de5983e3f63069e89fdd5bfc4294b2a8458e1883f23b2cdb44abb216f26d0aee"
+    },
+    {
+      "path": "src/main/resources/db/mysql/petclinic_db_setup_mysql.txt",
+      "bytes": 1690,
+      "sha256": "90ec2a23f78709c4e909dad0fac260acc6b54907cddd59fca24d1de9c6e532fc"
+    },
+    {
+      "path": "src/main/resources/db/mysql/schema.sql",
+      "bytes": 1573,
+      "sha256": "f09e50bf4e8cec8a32df3aef0e00b815d89481fc386fad82f8ca1493caf0fa9c"
+    },
+    {
+      "path": "src/main/resources/db/mysql/user.sql",
+      "bytes": 277,
+      "sha256": "a0eb9310bd5a01dd47b622538d1d808a217a4a22478cd91bb6fee83c994c8002"
+    },
+    {
+      "path": "src/main/resources/db/postgres/data.sql",
+      "bytes": 6422,
+      "sha256": "2d9e8bbf98d5267a15adb141342a67c5efef1e08de580fc7efa98c6d97b763a4"
+    },
+    {
+      "path": "src/main/resources/db/postgres/petclinic_db_setup_postgres.txt",
+      "bytes": 857,
+      "sha256": "19fb0228e4ca8c07d89f123204e7def18dcda519ff74819d0251dbcdbd958b29"
+    },
+    {
+      "path": "src/main/resources/db/postgres/schema.sql",
+      "bytes": 1699,
+      "sha256": "c6e4b61e9ffabf2d89e2237738ac8a3a8b766030bd0a1b235e3f7b4be63221d0"
+    },
+    {
+      "path": "src/main/resources/messages/messages.properties",
+      "bytes": 1232,
+      "sha256": "a42ec599fdd39375aa6ba848f4560f2c6366b09fa360631c9ab69051eb88328a"
+    },
+    {
+      "path": "src/main/resources/messages/messages_de.properties",
+      "bytes": 1445,
+      "sha256": "7e10b49119c957ece586f6da1f2eb778d42bbde85423536be8da590b4e8a177b"
+    },
+    {
+      "path": "src/main/resources/messages/messages_en.properties",
+      "bytes": 110,
+      "sha256": "9a73ca97a971bcb58cf5819b00454e63c7339331d93f9ee4662162a838ad413b"
+    },
+    {
+      "path": "src/main/resources/messages/messages_es.properties",
+      "bytes": 1431,
+      "sha256": "2150d5da4b9e486eb9907d4226e7ef4c06274cd99aa3e464860eac267fd36c9b"
+    },
+    {
+      "path": "src/main/resources/messages/messages_fa.properties",
+      "bytes": 1687,
+      "sha256": "c80a395eee9cc7147b48fb4705401f57dbff6cfaf46da15050016c450d436ae6"
+    },
+    {
+      "path": "src/main/resources/messages/messages_hi.properties",
+      "bytes": 4164,
+      "sha256": "4aca6c8603333662d9a9507d9d40f922718157b43a1ec9df49ee885f1ec7b440"
+    },
+    {
+      "path": "src/main/resources/messages/messages_ja.properties",
+      "bytes": 1602,
+      "sha256": "f375a79014b4289571ef85ed290903bb08229afae77d55af452d0e45bd719b1b"
+    },
+    {
+      "path": "src/main/resources/messages/messages_ko.properties",
+      "bytes": 1493,
+      "sha256": "7e8d64e2de5fed35b413c2215eff23dcac797e93a56efbe30b0b9fa51fb10bf0"
+    },
+    {
+      "path": "src/main/resources/messages/messages_pt.properties",
+      "bytes": 1474,
+      "sha256": "f372835f966a8793d1b6553b04e50f92dcd19ea013dd8d0633dc680dd5ff2fe3"
+    },
+    {
+      "path": "src/main/resources/messages/messages_ru.properties",
+      "bytes": 2032,
+      "sha256": "4fcb4afd2d30138996c019608c30f670b961647466dc9c37f173a899cc7d1d39"
+    },
+    {
+      "path": "src/main/resources/messages/messages_tr.properties",
+      "bytes": 1318,
+      "sha256": "f73d06f2fc12d159b3b9fed831b3437f8b0245fb22f97e509df571b4f4cde103"
+    },
+    {
+      "path": "src/main/resources/static/resources/css/petclinic.css",
+      "bytes": 279245,
+      "sha256": "4ac1fb7be7efdf50549449d08629f7ae379cc8a0b84f955bd048bc9f129569df"
+    },
+    {
+      "path": "src/main/resources/static/resources/fonts/montserrat-webfont.eot",
+      "bytes": 20979,
+      "sha256": "29e202a22d1ee04e74893ebd3adf4103d09b191477077d10a7785915e7b62ee4"
+    },
+    {
+      "path": "src/main/resources/static/resources/fonts/montserrat-webfont.svg",
+      "bytes": 84634,
+      "sha256": "b0f7c984e112956977df1ca3833838150b2fe786732411df9693cd9ec5a9f91c"
+    },
+    {
+      "path": "src/main/resources/static/resources/fonts/montserrat-webfont.ttf",
+      "bytes": 42692,
+      "sha256": "de07c23f54404d0a3be116a48378b27ee588a63999f6e14e3276d807ec422e59"
+    },
+    {
+      "path": "src/main/resources/static/resources/fonts/montserrat-webfont.woff",
+      "bytes": 24240,
+      "sha256": "effdf66928d36c8e909bd6ab7a976f1cc52647655d9c507cccbaed7c5fac4d4d"
+    },
+    {
+      "path": "src/main/resources/static/resources/fonts/varela_round-webfont.eot",
+      "bytes": 28963,
+      "sha256": "a5a520a5875692ae39c2f99dcef268181bf53711636a450e9d4112c222ad4668"
+    },
+    {
+      "path": "src/main/resources/static/resources/fonts/varela_round-webfont.svg",
+      "bytes": 370273,
+      "sha256": "79c3ac674e684446998f4dbfb72f5eea37a2d5a3d98504e47de478c7298f725f"
+    },
+    {
+      "path": "src/main/resources/static/resources/fonts/varela_round-webfont.ttf",
+      "bytes": 63044,
+      "sha256": "43ae2535586cf9167c65c0a75143cf3e0e07e4eedb8d3de9adaaa003fec640c5"
+    },
+    {
+      "path": "src/main/resources/static/resources/fonts/varela_round-webfont.woff",
+      "bytes": 32712,
+      "sha256": "65bafcfe682d2c1e13579ab9b44a72d4d4c7d13cfc114123051124e6f3907f33"
+    },
+    {
+      "path": "src/main/resources/static/resources/images/favicon.png",
+      "bytes": 528,
+      "sha256": "0bc3f6a4f2d564abab734219d24f2c33662c2fff62d3e0e484b0a0fe7d4e0b6c"
+    },
+    {
+      "path": "src/main/resources/static/resources/images/pets.png",
+      "bytes": 67721,
+      "sha256": "b6c2e3df2f52fc3b31373cf8951778e41545591df0a8be0eca92e4f574769aef"
+    },
+    {
+      "path": "src/main/resources/static/resources/images/spring-logo-dataflow-mobile.png",
+      "bytes": 3705,
+      "sha256": "298ad70d96d8acfd8e5084b756e03dfdc882579482222c44a62a6fa268effdbb"
+    },
+    {
+      "path": "src/main/resources/static/resources/images/spring-logo-dataflow.png",
+      "bytes": 6888,
+      "sha256": "377d7fec1dd74c6990393d4c5638376d1ba0419e5160675774e6a326fbd0eb9c"
+    },
+    {
+      "path": "src/main/resources/static/resources/images/spring-logo.svg",
+      "bytes": 7935,
+      "sha256": "00069072121a38646c0823eb053d62b7cae6eb07cd879402a042ce4ed0f30e21"
+    },
+    {
+      "path": "src/main/resources/templates/error.html",
+      "bytes": 776,
+      "sha256": "4803734326c42e1ba07b0f1b8e5471fbb919821188984f0abd6b28d02e7dea53"
+    },
+    {
+      "path": "src/main/resources/templates/fragments/inputField.html",
+      "bytes": 1091,
+      "sha256": "5c6a3aca6d40db30508890d3e4833a0d0505d8deb36a751bc8eb554206ec9ad7"
+    },
+    {
+      "path": "src/main/resources/templates/fragments/layout.html",
+      "bytes": 3211,
+      "sha256": "ed52e1986bad09c16367bdf97e5bafb6ca55f6754c7a24eab14d718b4cc44bd3"
+    },
+    {
+      "path": "src/main/resources/templates/fragments/selectField.html",
+      "bytes": 980,
+      "sha256": "bae17ba02ad58fbf59139cff8346c62352d56c4f977a06c414c8fdeec4a3eb98"
+    },
+    {
+      "path": "src/main/resources/templates/owners/createOrUpdateOwnerForm.html",
+      "bytes": 1073,
+      "sha256": "a4672fd8918978eb6cbc975a202c948f7b1d525b596c7cb54fa7f637a3803c7f"
+    },
+    {
+      "path": "src/main/resources/templates/owners/findOwners.html",
+      "bytes": 1150,
+      "sha256": "8e18cd0058ac41b8746aa21e6084f3e39b7c0a774defa918cfdc25513bf05c83"
+    },
+    {
+      "path": "src/main/resources/templates/owners/ownerDetails.html",
+      "bytes": 2917,
+      "sha256": "7a7556390c6c22deafd0f336f9919776569ae23f9f896befc3a99f8757ef415a"
+    },
+    {
+      "path": "src/main/resources/templates/owners/ownersList.html",
+      "bytes": 2423,
+      "sha256": "0592b5f3bd373b806e9bc7149f5d9667403f1b47cdb38d454cbffabdde82b6a0"
+    },
+    {
+      "path": "src/main/resources/templates/pets/createOrUpdatePetForm.html",
+      "bytes": 1230,
+      "sha256": "b1af6097ef7275d1a59aa32e50835dc134702eb51a67aa0ed62e68b73deed268"
+    },
+    {
+      "path": "src/main/resources/templates/pets/createOrUpdateVisitForm.html",
+      "bytes": 1788,
+      "sha256": "7c225e4ff3b1acf9bef865ca0c33b098f7c2581fba3923a4c02f6f42df0a7553"
+    },
+    {
+      "path": "src/main/resources/templates/vets/vetList.html",
+      "bytes": 2192,
+      "sha256": "f3d365c7fbb347f829732f3d7d52b28a3256f026438e320b32da6df54d381ebb"
+    },
+    {
+      "path": "src/main/resources/templates/welcome.html",
+      "bytes": 375,
+      "sha256": "5c210fb0a3b5c32b1a2986beed3e4ca279df08b92e369ccc15cc65eda96d55ea"
+    },
+    {
+      "path": "src/main/scss/header.scss",
+      "bytes": 1386,
+      "sha256": "d821032e01174e208f52eacc9a15987a63bc01eac3e0f1ed2682244ac30e5745"
+    },
+    {
+      "path": "src/main/scss/petclinic.scss",
+      "bytes": 4403,
+      "sha256": "df8919d8604ea40035ef07bb0b47d617692b06d4be38b12b6796e71856de2294"
+    },
+    {
+      "path": "src/main/scss/responsive.scss",
+      "bytes": 678,
+      "sha256": "45c953ffce047758ef33c17793392397a2dc9d535fce79ea19a06a4b640c7ab4"
+    },
+    {
+      "path": "src/main/scss/typography.scss",
+      "bytes": 1472,
+      "sha256": "5091e9376e4cf8117dde2fdb08ed3d91d1334966cfef0f7fe0e6b5d2879933a4"
+    }
+  ],
+  "policy": "source observation; declared test/dev/optional dependencies inside retained manifests included; activation unknown unless parser explicitly reports it"
+}

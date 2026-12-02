@@ -1,0 +1,63 @@
+{
+  "repository": "GoogleCloudPlatform/microservices-demo",
+  "commit": "c7cb6d5bfd6ea3aed768634ebbcb98cb7a523712",
+  "files": [
+    {
+      "path": "src/adservice/build.gradle",
+      "bytes": 3629,
+      "sha256": "964cb960856a40aa33f17b44483e783fd57c9a9ec01f9568e33e8fdf1b385fc7"
+    },
+    {
+      "path": "src/adservice/settings.gradle",
+      "bytes": 33,
+      "sha256": "a3ae96ed68d7cc84389e8264e9e13e08c8dff4a7f5747449c1e126c1608b898e"
+    },
+    {
+      "path": "src/emailservice/requirements.in",
+      "bytes": 273,
+      "sha256": "efd4f1d93e7b3291c4a29008b6a7e5f93243bd1ac6ceedd16fb109f3d0188404"
+    },
+    {
+      "path": "src/emailservice/requirements.txt",
+      "bytes": 3160,
+      "sha256": "5b8b1c8de44d4b3afdd157e286b149926b2841063f339af0dfe40c25aeb84509"
+    },
+    {
+      "path": "src/loadgenerator/requirements.in",
+      "bytes": 29,
+      "sha256": "b4c2b3c0a5f7fb486dee029516301d2b8cdf46db72cc7d4196c149af8b2ae33c"
+    },
+    {
+      "path": "src/loadgenerator/requirements.txt",
+      "bytes": 1838,
+      "sha256": "fd656832b559a637618012fcd4678e5eae2862d76add97f0a47a2c03368381e1"
+    },
+    {
+      "path": "src/recommendationservice/requirements.in",
+      "bytes": 228,
+      "sha256": "e2a786fa5ec3952040403349b1f142fe3ec1866b0362e160425339220e78cba5"
+    },
+    {
+      "path": "src/recommendationservice/requirements.txt",
+      "bytes": 2733,
+      "sha256": "779af6a62daf6659db2128fdabeaad9aa63052f3b600361a13a72b2ff96d2540"
+    },
+    {
+      "path": "src/shoppingassistantservice/requirements.in",
+      "bytes": 147,
+      "sha256": "2edde88d86e11791a782310568fc87db18bffb0e4b24923ec5e559fec3229d8a"
+    },
+    {
+      "path": "src/shoppingassistantservice/requirements.txt",
+      "bytes": 5610,
+      "sha256": "fdb75dd4104b0a60bb67c86217e635003a130ae06ab89ade76c88da667340694"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  ]
+}

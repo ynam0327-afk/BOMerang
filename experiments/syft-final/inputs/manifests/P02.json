@@ -1,0 +1,23 @@
+{
+  "repository": "encode/httpx",
+  "commit": "26d48e0634e6ee9cdc0533996db289ce4b430177",
+  "files": [
+    {
+      "path": "pyproject.toml",
+      "bytes": 3639,
+      "sha256": "df6ead82c82909bacc1f54fa0de8edc52dab17742d548d41c284506e3c05706f"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 750,
+      "sha256": "c6921c49b838f5ac3d3335ab000164fdd789c9364423b5241029be7d7a510b39"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE.md",
+      "bytes": 1508,
+      "sha256": "4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d"
+    }
+  ]
+}

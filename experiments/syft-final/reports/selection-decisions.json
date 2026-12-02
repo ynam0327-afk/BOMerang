@@ -1,0 +1,42 @@
+{
+  "replacements": [
+    {
+      "id": "M01",
+      "excluded_repository": "py4j/py4j",
+      "excluded_evidence_id": "M01",
+      "reason": "Python 외부 의존성이 테스트·문서 requirements에만 있음; runtime setup.py install_requires 없음",
+      "replacement": "apache/flink",
+      "replacement_evidence_id": "X01"
+    },
+    {
+      "id": "M02",
+      "excluded_repository": "moqui/moqui-jep",
+      "excluded_evidence_id": "M02",
+      "reason": "Python과 Groovy 소스가 있으며 Java .java 소스가 없음",
+      "replacement": "apache/beam",
+      "replacement_evidence_id": "X02"
+    },
+    {
+      "id": "M06",
+      "excluded_repository": "eclipse-steady/steady",
+      "excluded_evidence_id": "M06",
+      "reason": "Python 소스/선언이 주로 테스트 fixture·문서·환경 설정이며 제품 Python 외부 의존성 근거 부족",
+      "replacement": "apache/flink-statefun",
+      "replacement_evidence_id": "X05"
+    },
+    {
+      "id": "M08",
+      "excluded_repository": "apache/zeppelin",
+      "excluded_evidence_id": "M08",
+      "reason": "유일한 Python requirements는 dev 도구용; 제품 Python 외부 선언 근거 부족",
+      "replacement": "feast-dev/feast",
+      "replacement_evidence_id": "X04"
+    }
+  ],
+  "additional_alternative_not_selected": {
+    "repository": "deephaven/deephaven-core",
+    "evidence_id": "X03",
+    "reason": "root LICENSE.md mixes Apache open source and Community source-available license; whole-root open-source coverage not established"
+  },
+  "rule": "No exclusion based on scanner performance; setup.py-only input support limitations retained"
+}

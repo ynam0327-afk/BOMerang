@@ -1,0 +1,66 @@
+{
+  "id": "J05",
+  "independent": true,
+  "complete": false,
+  "scope_approved": false,
+  "coverage": "partial static declarations; excludes dependencyManagement, dynamic setup/Gradle evaluation, lock selection and resolved transitive edges",
+  "packages": [],
+  "limitations": [
+    {
+      "source": ".gradle/9.8.1/checksums/checksums.lock",
+      "issue": "'utf-8' codec can't decode byte 0xe4 in position 3: invalid continuation byte"
+    },
+    {
+      "source": ".gradle/9.8.1/checksums/md5-checksums.bin",
+      "issue": "'utf-8' codec can't decode byte 0xff in position 5: invalid start byte"
+    },
+    {
+      "source": ".gradle/9.8.1/checksums/sha1-checksums.bin",
+      "issue": "'utf-8' codec can't decode byte 0xff in position 5: invalid start byte"
+    },
+    {
+      "source": ".gradle/9.8.1/fileHashes/fileHashes.bin",
+      "issue": "'utf-8' codec can't decode byte 0xff in position 5: invalid start byte"
+    },
+    {
+      "source": ".gradle/9.8.1/fileHashes/fileHashes.lock",
+      "issue": "'utf-8' codec can't decode byte 0xdf in position 1: invalid continuation byte"
+    },
+    {
+      "source": ".gradle/buildOutputCleanup/buildOutputCleanup.lock",
+      "issue": "'utf-8' codec can't decode byte 0x96 in position 2: invalid start byte"
+    },
+    {
+      "source": ".gradle/noVersion/buildLogic.lock",
+      "issue": "'utf-8' codec can't decode byte 0x9a in position 3: invalid start byte"
+    },
+    {
+      "source": ".gradle/workspace-id.txt.lock",
+      "issue": "'utf-8' codec can't decode byte 0xf6 in position 3: invalid start byte"
+    },
+    {
+      "source": "build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "buildSrc/.gradle/9.8.1/checksums/checksums.lock",
+      "issue": "'utf-8' codec can't decode byte 0xaa in position 5: invalid start byte"
+    },
+    {
+      "source": "buildSrc/.gradle/9.8.1/fileHashes/fileHashes.bin",
+      "issue": "'utf-8' codec can't decode byte 0xff in position 5: invalid start byte"
+    },
+    {
+      "source": "buildSrc/.gradle/9.8.1/fileHashes/fileHashes.lock",
+      "issue": "'utf-8' codec can't decode byte 0x9b in position 2: invalid start byte"
+    },
+    {
+      "source": "buildSrc/.gradle/buildOutputCleanup/buildOutputCleanup.lock",
+      "issue": "'utf-8' codec can't decode byte 0xdb in position 1: invalid continuation byte"
+    },
+    {
+      "source": "buildSrc/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "repository": "pypa/pipenv",
+  "commit": "23a8219259c2915799fdf76da10a4c0ac75aed22",
+  "files": [
+    {
+      "path": "Pipfile",
+      "bytes": 985,
+      "sha256": "13661ce0b03c8177025e03b9b2d9f3a6cdefd4ad2b5e6503ed00101bc0d39fca"
+    },
+    {
+      "path": "Pipfile.lock",
+      "bytes": 92935,
+      "sha256": "ed208dafaa835131c36c7b82e2bd5a55241947e7f259bbffcb714cf20d9c5d36"
+    },
+    {
+      "path": "benchmarks/Pipfile",
+      "bytes": 197,
+      "sha256": "1b06593dbf1f00c462d12bd4ee14eb6dd9c3fba34ce267888941cb98fb3ce561"
+    },
+    {
+      "path": "docs/requirements.txt",
+      "bytes": 298,
+      "sha256": "7384dacc616c4c657ac1aac23047efe346475680540728fbe8dcc42b3bbb5894"
+    },
+    {
+      "path": "examples/Pipfile",
+      "bytes": 272,
+      "sha256": "ea9f755ea5ea51cd78ecc02ff2424832eaaf391192ef83bf56231a0189ad2ab2"
+    },
+    {
+      "path": "examples/Pipfile.lock",
+      "bytes": 15564,
+      "sha256": "dd7f09f0c3d3f12297757d569e36dfef5eff6c8ecc45e5067ed362ba6a11e6b2"
+    },
+    {
+      "path": "examples/pylock.toml",
+      "bytes": 2910,
+      "sha256": "95a5162281bf5340019c9c6a14017608877b1deacabca3c7e3518b10149e413b"
+    },
+    {
+      "path": "pylock.toml",
+      "bytes": 295374,
+      "sha256": "ff8d27a7177c3152e8931bc4e37bb8298c32f584783b8948f50bb702b5a6341f"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 8888,
+      "sha256": "1ce4a89e1aa6c3d3574c8f8b2a1c7b21431a8cbae7eaf4d971a91c51d0960c10"
+    },
+    {
+      "path": "tests/fixtures/cython-import-package/pyproject.toml",
+      "bytes": 1079,
+      "sha256": "b7dbadeb98966ce86a2252113054be02b21c01b0f5dd27a3ac095a1e77da3e81"
+    },
+    {
+      "path": "tests/fixtures/cython-import-package/setup.cfg",
+      "bytes": 1341,
+      "sha256": "4e8699539384999a8399d08dc9c200d0f2687030f0de24e1e5b0099d61766481"
+    },
+    {
+      "path": "tests/fixtures/cython-import-package/setup.py",
+      "bytes": 1041,
+      "sha256": "26774e81cd3cab921bfcd5786f4edcb96fcf56e36873e4f0936012c1d75ad025"
+    },
+    {
+      "path": "tests/fixtures/fake-package/Pipfile",
+      "bytes": 303,
+      "sha256": "38c8c104b6ff215dd7f6f7e1547356792ab5707fcdbb2b7cb14bf2754307049a"
+    },
+    {
+      "path": "tests/fixtures/fake-package/docs/requirements.txt",
+      "bytes": 24,
+      "sha256": "241963d24aacc5cb5e599a57004282a1bcea1bea6258f01f8f7fc1c78ea2f7e7"
+    },
+    {
+      "path": "tests/fixtures/fake-package/pyproject.toml",
+      "bytes": 950,
+      "sha256": "7ead794fd38f7684ed105f977b5e9e4458e29d3be3c86e77c1bf554fd465108a"
+    },
+    {
+      "path": "tests/fixtures/fake-package/setup.cfg",
+      "bytes": 2892,
+      "sha256": "20fc8b9fd861996787f2a98afbe1baf04b146ae01f3be173c285ebb9aac639f6"
+    },
+    {
+      "path": "tests/fixtures/fake-package/setup.py",
+      "bytes": 818,
+      "sha256": "3b3ae69c691971cf5bc71262d143562d85e9fb7e180737d12170eb31cbff59e6"
+    },
+    {
+      "path": "tests/fixtures/legacy-backend-package/pyproject.toml",
+      "bytes": 1045,
+      "sha256": "34b809a3e151f4df068d1a8ce1015f396695d682d71655735e6a0b829cedfdb4"
+    },
+    {
+      "path": "tests/fixtures/legacy-backend-package/setup.cfg",
+      "bytes": 3002,
+      "sha256": "5b9efc6e003de7a4f870c4779d725809d0afbfbf8f9b1dc6d21d90eb72353428"
+    },
+    {
+      "path": "tests/fixtures/legacy-backend-package/setup.py",
+      "bytes": 827,
+      "sha256": "b5ec06e4c020ef364beb1eb8c19b379b67b418dd87b7a9e2c3f72882cb8e5e95"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE",
+      "bytes": 1094,
+      "sha256": "5ecf69f0af47ec65cec838d45efa5099246b36561a1590e33c278a14fb130e2c"
+    }
+  ]
+}

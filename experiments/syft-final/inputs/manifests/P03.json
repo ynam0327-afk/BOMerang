@@ -1,0 +1,38 @@
+{
+  "repository": "psf/requests",
+  "commit": "0e322af87745eff34caffe4df68456ebc20d9068",
+  "files": [
+    {
+      "path": "docs/requirements.txt",
+      "bytes": 87,
+      "sha256": "5a7725baff849507d224e35c1b0c7324e4594ce79fc042df276c97eab96a5ffc"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 238,
+      "sha256": "a5b52f2e3196da56ac62b0d48b2be83e36eccf62f9d062b93fca8488da49ab60"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "bytes": 92,
+      "sha256": "984d3776a35647ed943e26cf2e62a8c4faed695ae64913a404f274f5935dbd15"
+    },
+    {
+      "path": "setup.cfg",
+      "bytes": 350,
+      "sha256": "68d06c0156b89e98ac163dea286ec652845a1c989da58f07ec36d3b142f1499e"
+    },
+    {
+      "path": "setup.py",
+      "bytes": 3941,
+      "sha256": "b45df91c5c6c34e6a799e5a2cbec75eb8bfcead682aaddd10d5da4583f20bfc1"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE",
+      "bytes": 10142,
+      "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"
+    }
+  ]
+}

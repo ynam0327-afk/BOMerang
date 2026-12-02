@@ -1,0 +1,68 @@
+{
+  "repository": "feast-dev/feast",
+  "commit": "031a3b5ea758b985cf2448d79004eab63c7c05fc",
+  "files": [
+    {
+      "path": "examples/credit-risk-end-to-end/requirements.txt",
+      "bytes": 88,
+      "sha256": "33f6e64b35ec6175369ca4e0a29731ef61d717ed06d6451e8985ee687e6aa38c"
+    },
+    {
+      "path": "examples/ray-llm-posttrain/requirements.txt",
+      "bytes": 153,
+      "sha256": "ad4e0ab5bfe15ff1b0da26bd44b90fc1b5af9884db35ca3ef249d308ee33cd19"
+    },
+    {
+      "path": "java/coverage/pom.xml",
+      "bytes": 2256,
+      "sha256": "fe4192e97fff6b1bf8b4196fb490f339a5cd30e931f598b74f81561fe0ac2c81"
+    },
+    {
+      "path": "java/datatypes/pom.xml",
+      "bytes": 4982,
+      "sha256": "80187361f9067fef7875fbb86e571a582b3d272403a59f76d1abecafa55ed02a"
+    },
+    {
+      "path": "java/pom.xml",
+      "bytes": 24084,
+      "sha256": "4cfb57b1e6c8d7314b84a8dedb0e9f002d5e3a91eab42e41aabf1f6cfe2881ee"
+    },
+    {
+      "path": "java/serving-client/pom.xml",
+      "bytes": 4683,
+      "sha256": "df7159d9e7eeadf3cdc7cc93d8fb122958419ae924323cdf18303f1848858770"
+    },
+    {
+      "path": "java/serving/pom.xml",
+      "bytes": 13353,
+      "sha256": "19525fd844065e53f0c19e422b1d1075b4e4d34f63982eb5785a71bfcd79f626"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 12050,
+      "sha256": "0a5f201f709dc07bb16e3451bb3ec452ae9c42ee7066e37e1eb27c4809e9f23e"
+    },
+    {
+      "path": "sdk/python/docs/requirements.txt",
+      "bytes": 12,
+      "sha256": "9f1633ac4189114b565eb58be18987f4af5b97600462b76fd97e33d567cda4a4"
+    },
+    {
+      "path": "sdk/python/feast/infra/feature_servers/multicloud/requirements.txt",
+      "bytes": 83,
+      "sha256": "a73368448efd0e7deda725be51d57248630ba87545949644599c3f2b326c7545"
+    },
+    {
+      "path": "sdk/python/pyproject.toml",
+      "bytes": 775,
+      "sha256": "e2f1c05b9e48e79e97b157d001bacde5e9d639f0c5c1f501f12a8fb422aa22c6"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  ]
+}

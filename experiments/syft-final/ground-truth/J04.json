@@ -1,0 +1,146 @@
+{
+  "id": "J04",
+  "independent": true,
+  "complete": false,
+  "scope_approved": false,
+  "coverage": "partial static declarations; excludes dependencyManagement, dynamic setup/Gradle evaluation, lock selection and resolved transitive edges",
+  "packages": [],
+  "limitations": [
+    {
+      "source": ".gradle/9.8.1/checksums/checksums.lock",
+      "issue": "'utf-8' codec can't decode byte 0xdb in position 1: invalid continuation byte"
+    },
+    {
+      "source": ".gradle/9.8.1/checksums/md5-checksums.bin",
+      "issue": "'utf-8' codec can't decode byte 0xff in position 5: invalid start byte"
+    },
+    {
+      "source": ".gradle/9.8.1/checksums/sha1-checksums.bin",
+      "issue": "'utf-8' codec can't decode byte 0xff in position 5: invalid start byte"
+    },
+    {
+      "source": ".gradle/9.8.1/fileHashes/fileHashes.bin",
+      "issue": "'utf-8' codec can't decode byte 0xff in position 5: invalid start byte"
+    },
+    {
+      "source": ".gradle/9.8.1/fileHashes/fileHashes.lock",
+      "issue": "'utf-8' codec can't decode byte 0x82 in position 1: invalid start byte"
+    },
+    {
+      "source": ".gradle/buildOutputCleanup/buildOutputCleanup.lock",
+      "issue": "'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte"
+    },
+    {
+      "source": "build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit/android-test/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit/java-test/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit/kotlin-test/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit/test-helpers/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-adapters/guava/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-adapters/java8/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-adapters/rxjava/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-adapters/rxjava2/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-adapters/rxjava3/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-adapters/scala/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-bom/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-converters/gson/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-converters/guava/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-converters/jackson/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-converters/java8/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-converters/jaxb/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-converters/jaxb3/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-converters/kotlinx-serialization/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-converters/moshi/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-converters/protobuf/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-converters/scalars/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-converters/simplexml/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-converters/wire/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-mock/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "retrofit-response-type-keeper/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "samples/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    }
+  ]
+}

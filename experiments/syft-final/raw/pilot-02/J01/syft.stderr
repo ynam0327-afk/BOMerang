@@ -1,0 +1,359 @@
+[0000]  INFO syft version: 1.55.0
+[0000] DEBUG config:
+  log:
+      quiet: false
+      level: debug
+      file: ""
+  dev:
+      profile: ""
+  config: ${REPO_ROOT}\experiments\syft-final\raw\pilot-02\J01\syft.yaml
+  output:
+      - syft-json=${REPO_ROOT}\experiments\syft-final\raw\pilot-02\J01\syft.json
+      - cyclonedx-json=${REPO_ROOT}\experiments\syft-final\raw\pilot-02\J01\syft.cdx.json
+  format:
+      pretty: null
+      template:
+          path: ""
+          legacy: false
+      json:
+          legacy: false
+          pretty: false
+      spdx-json:
+          pretty: false
+      cyclonedx-json:
+          pretty: false
+      cyclonedx-xml:
+          pretty: false
+  check-for-app-update: false
+  default-catalogers: []
+  select-catalogers: []
+  package:
+      search-unindexed-archives: false
+      search-indexed-archives: true
+      exclude-binary-overlap-by-ownership: true
+  license:
+      content: none
+      coverage: 75
+  file:
+      metadata:
+          selection: owned-by-package
+          digests:
+              - sha1
+              - sha256
+      content:
+          skip-files-above-size: 256000
+          globs: []
+      executable:
+          globs: []
+  scope: squashed
+  parallelism: 0
+  relationships:
+      package-file-ownership: true
+      package-file-ownership-overlap: true
+  compliance:
+      missing-name: drop
+      missing-version: stub
+  enrich: []
+  cpp:
+      vcpkg-allow-git-clone: null
+  dotnet:
+      dep-packages-must-have-dll: false
+      dep-packages-must-claim-dll: true
+      propagate-dll-claims-to-parents: true
+      relax-dll-claims-when-bundling-detected: true
+      exclude-project-references: true
+  golang:
+      search-local-mod-cache-licenses: null
+      local-mod-cache-dir: ${USER_HOME}\go\pkg\mod
+      search-local-vendor-licenses: null
+      local-vendor-dir: ""
+      search-remote-licenses: null
+      proxy: https://proxy.golang.org,direct
+      no-proxy: ""
+      main-module-version:
+          from-ld-flags: true
+          from-contents: false
+          from-build-settings: true
+      use-packages-lib: null
+      capture-symbols: none
+      capture-symbols-modules: []
+  java:
+      use-network: null
+      use-maven-local-repository: null
+      maven-local-repository-dir: ${USER_HOME}\.m2\repository
+      maven-url: https://repo1.maven.org/maven2
+      max-parent-recursive-depth: 0
+      resolve-transitive-dependencies: false
+  javascript:
+      search-remote-licenses: null
+      npm-base-url: https://registry.npmjs.org
+      include-dev-dependencies: null
+  linux-kernel:
+      catalog-modules: true
+  nix:
+      capture-owned-files: false
+  python:
+      search-remote-licenses: null
+      pypi-base-url: ""
+      guess-unpinned-requirements: false
+  registry:
+      insecure-skip-tls-verify: false
+      insecure-use-http: false
+      auth: []
+      ca-cert: ""
+  from: []
+  platform: ""
+  source:
+      name: ""
+      version: ""
+      supplier: ""
+      source: ""
+      base-path: ""
+      file:
+          digests:
+              - SHA-256
+      image:
+          default-pull-source: ""
+          max-layer-size: ""
+  exclude: []
+  unknowns:
+      remove-when-packages-defined: true
+      executables-without-packages: true
+      unexpanded-archives: true
+  cache:
+      dir: ${USER_HOME}\AppData\Local\cache\syft
+      ttl: 7d
+[0000]  WARN no explicit name and version provided for directory source, deriving artifact ID from the given path (which is not ideal)
+[0000] DEBUG selected 57 package cataloger tasks
+[0000] DEBUG selected 4 file cataloger tasks
+[0001]  INFO task completed elapsed=0s task=environment-cataloger
+[0001] DEBUG discovered 0 packages cataloger=cargo-auditable-binary-cataloger
+[0001] DEBUG discovered 0 packages cataloger=portage-cataloger
+[0001] DEBUG discovered 0 packages cataloger=python-installed-package-cataloger
+[0001] DEBUG discovered 0 packages cataloger=pe-binary-package-cataloger
+[0001]  INFO task completed elapsed=0s task=pe-binary-package-cataloger
+[0001] DEBUG discovered 0 packages cataloger=vcpkg-manifest-cataloger
+[0001]  INFO task completed elapsed=0s task=vcpkg-manifest-cataloger
+[0001] DEBUG discovered 0 packages cataloger=apple-app-bundle-cataloger
+[0001]  INFO task completed elapsed=0s task=apple-app-bundle-cataloger
+[0001] DEBUG discovered 0 packages cataloger=elixir-mix-lock-cataloger
+[0001]  INFO task completed elapsed=0s task=elixir-mix-lock-cataloger
+[0001]  INFO task completed elapsed=1.0129ms task=portage-cataloger
+[0001] DEBUG discovered 0 packages cataloger=dotnet-deps-binary-cataloger
+[0001]  INFO task completed elapsed=1.0129ms task=dotnet-deps-binary-cataloger
+[0001] DEBUG discovered 0 packages cataloger=rpm-db-cataloger
+[0001]  INFO task completed elapsed=0s task=rpm-db-cataloger
+[0001] DEBUG discovered 0 packages cataloger=javascript-lock-cataloger
+[0001]  INFO task completed elapsed=0s task=javascript-lock-cataloger
+[0001] DEBUG discovered 0 packages cataloger=dart-pubspec-cataloger
+[0001]  INFO task completed elapsed=1.0152ms task=dart-pubspec-cataloger
+[0001] DEBUG discovered 0 packages cataloger=php-interpreter-cataloger
+[0001]  INFO task completed elapsed=1.0152ms task=php-interpreter-cataloger
+[0001] DEBUG discovered 0 packages cataloger=go-module-file-cataloger
+[0001] DEBUG discovered 0 packages cataloger=php-pear-serialized-cataloger
+[0001] DEBUG discovered 0 packages cataloger=java-jvm-cataloger
+[0001] DEBUG discovered 0 packages cataloger=homebrew-cataloger
+[0001] DEBUG discovered 0 packages cataloger=erlang-rebar-lock-cataloger
+[0001]  INFO task completed elapsed=2.0126ms task=erlang-rebar-lock-cataloger
+[0001]  INFO task completed elapsed=0s task=python-installed-package-cataloger
+[0001] DEBUG discovered 0 packages cataloger=go-module-binary-cataloger
+[0001] DEBUG discovered 0 packages cataloger=rpm-archive-cataloger
+[0001] DEBUG discovered 0 packages cataloger=alpm-db-cataloger
+[0001] DEBUG discovered 0 packages cataloger=binary-classifier-cataloger
+[0001]  INFO task completed elapsed=3.0133ms task=binary-classifier-cataloger
+[0001] DEBUG discovered 0 packages cataloger=dpkg-db-cataloger
+[0001] DEBUG discovered 0 packages cataloger=dotnet-packages-lock-cataloger
+[0001] DEBUG discovered 0 packages cataloger=haskell-cataloger
+[0001] DEBUG discovered 0 packages cataloger=conan-cataloger
+[0001] DEBUG discovered 0 packages cataloger=opam-cataloger
+[0001]  INFO task completed elapsed=2.0126ms task=java-jvm-cataloger
+[0001]  INFO task completed elapsed=2.0126ms task=homebrew-cataloger
+[0001] DEBUG discovered 0 packages cataloger=perl-cpan-installed-cataloger
+[0001] DEBUG discovered 0 packages cataloger=wordpress-plugins-cataloger
+[0001] DEBUG discovered 7 packages cataloger=github-actions-usage-cataloger
+[0001] DEBUG discovered 0 packages cataloger=apk-db-cataloger
+[0001] DEBUG discovered 0 packages cataloger=python-package-cataloger
+[0001]  INFO task completed elapsed=3.0133ms task=python-package-cataloger
+[0001] DEBUG discovered 0 packages cataloger=snap-cataloger
+[0001] DEBUG discovered 0 packages cataloger=conda-meta-cataloger
+[0001]  INFO task completed elapsed=3.0133ms task=conda-meta-cataloger
+[0001] DEBUG discovered 0 packages cataloger=rust-cargo-lock-cataloger
+[0001]  INFO task completed elapsed=3.0133ms task=rust-cargo-lock-cataloger
+[0001] DEBUG discovered 0 packages cataloger=safetensors-cataloger
+[0001]  INFO task completed elapsed=3.0133ms task=safetensors-cataloger
+[0001] DEBUG discovered 0 packages cataloger=php-composer-lock-cataloger
+[0001]  INFO task completed elapsed=3.0133ms task=php-composer-lock-cataloger
+[0001] DEBUG discovered 0 packages cataloger=linux-kernel-cataloger
+[0001]  INFO task completed elapsed=3.0133ms task=linux-kernel-cataloger
+[0001]  INFO task completed elapsed=3.0133ms task=dpkg-db-cataloger
+[0001]  INFO task completed elapsed=3.0133ms task=haskell-cataloger
+[0001] DEBUG discovered 0 packages cataloger=cocoapods-cataloger
+[0001] DEBUG discovered 0 packages cataloger=swipl-pack-cataloger
+[0001]  INFO task completed elapsed=4.4191ms task=swipl-pack-cataloger
+[0001] DEBUG discovered 0 packages cataloger=java-gradle-lockfile-cataloger
+[0001]  INFO task completed elapsed=3.0133ms task=alpm-db-cataloger
+[0001]  INFO task completed elapsed=3.0133ms task=wordpress-plugins-cataloger
+[0001] DEBUG discovered 0 packages cataloger=lua-rock-cataloger
+[0001] DEBUG discovered 0 packages cataloger=dart-pubspec-lock-cataloger
+[0001]  INFO task completed elapsed=1.0129ms task=cargo-auditable-binary-cataloger
+[0001]  INFO task completed elapsed=4.4191ms task=cocoapods-cataloger
+[0001] DEBUG discovered 0 packages cataloger=github-action-workflow-usage-cataloger
+[0001]  INFO task completed elapsed=3.0133ms task=opam-cataloger
+[0001]  INFO task completed elapsed=2.0126ms task=php-pear-serialized-cataloger
+[0001]  INFO task completed elapsed=4.4191ms task=github-action-workflow-usage-cataloger
+[0001] DEBUG discovered 0 packages cataloger=graalvm-native-image-cataloger
+[0001] DEBUG discovered 0 packages cataloger=ruby-gemfile-cataloger
+[0001]  INFO task completed elapsed=3.0133ms task=conan-cataloger
+[0001]  INFO task completed elapsed=2.0126ms task=go-module-binary-cataloger
+[0001]  INFO task completed elapsed=3.0133ms task=perl-cpan-installed-cataloger
+[0001]  INFO task completed elapsed=2.0126ms task=rpm-archive-cataloger
+[0001] DEBUG discovered 0 packages cataloger=erlang-otp-application-cataloger
+[0001] DEBUG discovered 0 packages cataloger=ruby-gemspec-cataloger
+[0001] DEBUG discovered 0 packages cataloger=perl-cpan-meta-cataloger
+[0001] DEBUG discovered 0 packages cataloger=terraform-lock-cataloger
+[0001] DEBUG error adding dependency dependencyID=(groupId: org.springframework.boot artifactId: spring-boot-starter-actuator version: ) error=invalid maven pom specification, require non-empty values for groupID: 'org.springframework.boot', artifactID: 'spring-boot-starter-actuator', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG discovered 0 packages cataloger=nix-cataloger
+[0001]  INFO task completed elapsed=4.4191ms task=graalvm-native-image-cataloger
+[0001]  INFO task completed elapsed=5.4819ms task=erlang-otp-application-cataloger
+[0001]  INFO task completed elapsed=4.4191ms task=ruby-gemfile-cataloger
+[0001]  INFO task completed elapsed=5.4819ms task=perl-cpan-meta-cataloger
+[0001] DEBUG discovered 0 packages cataloger=deb-archive-cataloger
+[0001] DEBUG discovered 0 packages cataloger=gguf-cataloger
+[0001]  INFO task completed elapsed=4.4191ms task=dart-pubspec-lock-cataloger
+[0001]  INFO task completed elapsed=4.4191ms task=lua-rock-cataloger
+[0001]  INFO task completed elapsed=4.0262ms task=dotnet-packages-lock-cataloger
+[0001] DEBUG discovered 0 packages cataloger=swift-package-manager-cataloger
+[0001] DEBUG discovered 0 packages cataloger=r-package-cataloger
+[0001]  INFO task completed elapsed=2.0126ms task=go-module-file-cataloger
+[0001]  INFO task completed elapsed=3.0133ms task=snap-cataloger
+[0001] DEBUG discovered 0 packages cataloger=elf-binary-package-cataloger
+[0001]  INFO task completed elapsed=5.4819ms task=ruby-gemspec-cataloger
+[0001]  INFO task completed elapsed=5.4819ms task=deb-archive-cataloger
+[0001]  INFO task completed elapsed=5.4819ms task=terraform-lock-cataloger
+[0001]  INFO task completed elapsed=5.4819ms task=gguf-cataloger
+[0001]  INFO task completed elapsed=3.0133ms task=apk-db-cataloger
+[0001]  INFO task completed elapsed=5.4819ms task=swift-package-manager-cataloger
+[0001]  INFO task completed elapsed=5.4819ms task=r-package-cataloger
+[0001]  INFO task completed elapsed=5.4819ms task=nix-cataloger
+[0001]  INFO task completed elapsed=5.4819ms task=elf-binary-package-cataloger
+[0001]  INFO task completed elapsed=4.4191ms task=java-gradle-lockfile-cataloger
+[0001] DEBUG error adding dependency dependencyID=(groupId: org.springframework.boot artifactId: spring-boot-starter-cache version: ) error=invalid maven pom specification, require non-empty values for groupID: 'org.springframework.boot', artifactID: 'spring-boot-starter-cache', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: org.springframework.boot artifactId: spring-boot-starter-data-jpa version: ) error=invalid maven pom specification, require non-empty values for groupID: 'org.springframework.boot', artifactID: 'spring-boot-starter-data-jpa', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: org.springframework.boot artifactId: spring-boot-starter-thymeleaf version: ) error=invalid maven pom specification, require non-empty values for groupID: 'org.springframework.boot', artifactID: 'spring-boot-starter-thymeleaf', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: org.springframework.boot artifactId: spring-boot-starter-validation version: ) error=invalid maven pom specification, require non-empty values for groupID: 'org.springframework.boot', artifactID: 'spring-boot-starter-validation', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: org.springframework.boot artifactId: spring-boot-starter-webmvc version: ) error=invalid maven pom specification, require non-empty values for groupID: 'org.springframework.boot', artifactID: 'spring-boot-starter-webmvc', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: javax.cache artifactId: cache-api version: ) error=invalid maven pom specification, require non-empty values for groupID: 'javax.cache', artifactID: 'cache-api', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: jakarta.xml.bind artifactId: jakarta.xml.bind-api version: ) error=invalid maven pom specification, require non-empty values for groupID: 'jakarta.xml.bind', artifactID: 'jakarta.xml.bind-api', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: com.h2database artifactId: h2 version: ) error=invalid maven pom specification, require non-empty values for groupID: 'com.h2database', artifactID: 'h2', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: com.github.ben-manes.caffeine artifactId: caffeine version: ) error=invalid maven pom specification, require non-empty values for groupID: 'com.github.ben-manes.caffeine', artifactID: 'caffeine', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: com.mysql artifactId: mysql-connector-j version: ) error=invalid maven pom specification, require non-empty values for groupID: 'com.mysql', artifactID: 'mysql-connector-j', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: org.postgresql artifactId: postgresql version: ) error=invalid maven pom specification, require non-empty values for groupID: 'org.postgresql', artifactID: 'postgresql', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: org.webjars artifactId: webjars-locator-lite version: ) error=invalid maven pom specification, require non-empty values for groupID: 'org.webjars', artifactID: 'webjars-locator-lite', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: org.webjars.npm artifactId: bootstrap version: 5.3.9) error=unable to resolve pom org.webjars.npm bootstrap 5.3.9: %!w(<nil>) mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: org.webjars.npm artifactId: font-awesome version: 4.7.0) error=unable to resolve pom org.webjars.npm font-awesome 4.7.0: %!w(<nil>) mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: org.springframework.boot artifactId: spring-boot-devtools version: ) error=invalid maven pom specification, require non-empty values for groupID: 'org.springframework.boot', artifactID: 'spring-boot-devtools', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: org.springframework.boot artifactId: spring-boot-starter-data-jpa-test version: ) error=invalid maven pom specification, require non-empty values for groupID: 'org.springframework.boot', artifactID: 'spring-boot-starter-data-jpa-test', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: org.springframework.boot artifactId: spring-boot-starter-webmvc-test version: ) error=invalid maven pom specification, require non-empty values for groupID: 'org.springframework.boot', artifactID: 'spring-boot-starter-webmvc-test', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: org.springframework.boot artifactId: spring-boot-testcontainers version: ) error=invalid maven pom specification, require non-empty values for groupID: 'org.springframework.boot', artifactID: 'spring-boot-testcontainers', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: org.springframework.boot artifactId: spring-boot-docker-compose version: ) error=invalid maven pom specification, require non-empty values for groupID: 'org.springframework.boot', artifactID: 'spring-boot-docker-compose', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: org.testcontainers artifactId: testcontainers-junit-jupiter version: ) error=invalid maven pom specification, require non-empty values for groupID: 'org.testcontainers', artifactID: 'testcontainers-junit-jupiter', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG error adding dependency dependencyID=(groupId: org.testcontainers artifactId: testcontainers-mysql version: ) error=invalid maven pom specification, require non-empty values for groupID: 'org.testcontainers', artifactID: 'testcontainers-mysql', version: '' mavenID=(groupId: org.springframework.samples artifactId: spring-petclinic version: 4.0.0-SNAPSHOT) pomLocation=Location<id=52 RealPath="/pom.xml">
+[0001] DEBUG discovered 23 packages cataloger=java-pom-cataloger
+[0001] DEBUG discovered 1 packages cataloger=java-archive-cataloger
+[0001] DEBUG package with missing version, stubbing with default value location=/gradle/wrapper/gradle-wrapper.jar pkg=Pkg(name="gradle-wrapper" version="" type="java-archive" id="d23370695f995a01")
+[0001]  INFO task completed elapsed=23.8571ms task=github-actions-usage-cataloger
+[0001]  INFO task completed elapsed=23.8571ms task=java-archive-cataloger
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="spring-boot-starter-actuator" version="" type="java-archive" id="355d5c8f9053b110")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="spring-boot-starter-cache" version="" type="java-archive" id="e783910ac2e6f29d")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="spring-boot-starter-data-jpa" version="" type="java-archive" id="a26a2131a65c932c")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="spring-boot-starter-thymeleaf" version="" type="java-archive" id="1a3fd01e432f1df4")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="spring-boot-starter-validation" version="" type="java-archive" id="ac33a1437a12c169")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="spring-boot-starter-webmvc" version="" type="java-archive" id="ecb5cf2158dd9f51")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="cache-api" version="" type="java-archive" id="c259548128eda450")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="jakarta.xml.bind-api" version="" type="java-archive" id="71a805ed2c313bad")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="h2" version="" type="java-archive" id="10b4323774232988")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="caffeine" version="" type="java-archive" id="25cef5e75ed9489a")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="mysql-connector-j" version="" type="java-archive" id="b72294062f35d6f3")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="postgresql" version="" type="java-archive" id="4474a4dc605198f0")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="webjars-locator-lite" version="" type="java-archive" id="12f7db3913435712")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="spring-boot-devtools" version="" type="java-archive" id="033e397b919ab6bc")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="spring-boot-starter-data-jpa-test" version="" type="java-archive" id="51409e982f7248b2")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="spring-boot-starter-webmvc-test" version="" type="java-archive" id="a08e0e9806df5eef")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="spring-boot-testcontainers" version="" type="java-archive" id="e255f33372a0f8f7")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="spring-boot-docker-compose" version="" type="java-archive" id="95f4a443b614dda5")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="testcontainers-junit-jupiter" version="" type="java-archive" id="c8dbf3834af17cc7")
+[0001] DEBUG package with missing version, stubbing with default value location=/pom.xml pkg=Pkg(name="testcontainers-mysql" version="" type="java-archive" id="7679d85037ae2294")
+[0001]  INFO task completed elapsed=31.3686ms task=java-pom-cataloger
+[0001]  INFO task completed elapsed=0s task=file-content-cataloger
+[0001] DEBUG executable cataloger processed 0 files
+[0001]  INFO task completed elapsed=1.0119ms task=file-executable-cataloger
+[0001] DEBUG file metadata cataloger processed 5 files
+[0001]  INFO task completed elapsed=1.0119ms task=file-metadata-cataloger
+[0001] DEBUG file digests cataloger processed 5 files
+[0001]  INFO task completed elapsed=2.0117ms task=file-digest-cataloger
+[0001]  INFO task completed elapsed=3.0003ms task=relationships-cataloger
+[0001]  INFO task completed elapsed=998.6µs task=unknowns-labeler
+[0001]  INFO task completed elapsed=0s task=os-feature-detection
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"actions/checkout\" version=\"v7.0.1\" type=\"github-action\" id=\"85c193e3d2e6b041\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"helm/kind-action\" version=\"v1.15.2\" type=\"github-action\" id=\"cc3dc8c048164411\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"actions/checkout\" version=\"v7.0.1\" type=\"github-action\" id=\"c421cc7bc4f8e4bf\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"actions/setup-java\" version=\"v6.3.0\" type=\"github-action\" id=\"7f0994e7729df618\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"actions/checkout\" version=\"v7.0.1\" type=\"github-action\" id=\"ff8ba1dd55ca2b20\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"actions/setup-java\" version=\"v6.3.0\" type=\"github-action\" id=\"19a8b95d11a60dd4\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"gradle/actions/setup-gradle\" version=\"v6.4.1\" type=\"github-action\" id=\"85963c4a3da4a8f6\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"gradle-wrapper\" version=\"UNKNOWN\" type=\"java-archive\" id=\"11573284fb9b1d43\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"spring-petclinic\" version=\"4.0.0-SNAPSHOT\" type=\"java-archive\" id=\"2ff1fe758cf46ed9\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"spring-boot-starter-actuator\" version=\"UNKNOWN\" type=\"java-archive\" id=\"fff10eab63843189\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"spring-boot-starter-cache\" version=\"UNKNOWN\" type=\"java-archive\" id=\"f8503ce752196ede\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"spring-boot-starter-data-jpa\" version=\"UNKNOWN\" type=\"java-archive\" id=\"40e02d4769062339\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"spring-boot-starter-thymeleaf\" version=\"UNKNOWN\" type=\"java-archive\" id=\"70e0605e9e655f9b\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"spring-boot-starter-validation\" version=\"UNKNOWN\" type=\"java-archive\" id=\"477e6389bc66c591\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"spring-boot-starter-webmvc\" version=\"UNKNOWN\" type=\"java-archive\" id=\"dd39d721b8c28acc\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"cache-api\" version=\"UNKNOWN\" type=\"java-archive\" id=\"e9706a4bee8eff75\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"jakarta.xml.bind-api\" version=\"UNKNOWN\" type=\"java-archive\" id=\"5f7e30c9b67d0845\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"h2\" version=\"UNKNOWN\" type=\"java-archive\" id=\"88b8a55748bd0d31\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"caffeine\" version=\"UNKNOWN\" type=\"java-archive\" id=\"177032c8bb86d9a5\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"mysql-connector-j\" version=\"UNKNOWN\" type=\"java-archive\" id=\"76b77269617fbebf\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"postgresql\" version=\"UNKNOWN\" type=\"java-archive\" id=\"f0e6eff535705a0b\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"webjars-locator-lite\" version=\"UNKNOWN\" type=\"java-archive\" id=\"ad879bb5bcbe3072\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"bootstrap\" version=\"5.3.9\" type=\"java-archive\" id=\"a1f1226a7390e81c\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"font-awesome\" version=\"4.7.0\" type=\"java-archive\" id=\"47d0f2975913b0e7\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"spring-boot-devtools\" version=\"UNKNOWN\" type=\"java-archive\" id=\"ef00cd5bd5f4b92b\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"spring-boot-starter-data-jpa-test\" version=\"UNKNOWN\" type=\"java-archive\" id=\"a72c0e7d1b61205f\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"spring-boot-starter-webmvc-test\" version=\"UNKNOWN\" type=\"java-archive\" id=\"7cf6486e4116ce35\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"spring-boot-testcontainers\" version=\"UNKNOWN\" type=\"java-archive\" id=\"280a8267a351ec72\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"spring-boot-docker-compose\" version=\"UNKNOWN\" type=\"java-archive\" id=\"8ce547925229126f\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"testcontainers-junit-jupiter\" version=\"UNKNOWN\" type=\"java-archive\" id=\"823b24e56ccf749c\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x113e3b89d090 To:Pkg(name=\"testcontainers-mysql\" version=\"UNKNOWN\" type=\"java-archive\" id=\"f5e0fca6715a7a99\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"actions/checkout\" version=\"v7.0.1\" type=\"github-action\" id=\"85c193e3d2e6b041\") To:Location<RealPath=\"/.github/workflows/deploy-and-test-cluster.yml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"actions/checkout\" version=\"v7.0.1\" type=\"github-action\" id=\"ff8ba1dd55ca2b20\") To:Location<RealPath=\"/.github/workflows/gradle-build.yml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"actions/checkout\" version=\"v7.0.1\" type=\"github-action\" id=\"c421cc7bc4f8e4bf\") To:Location<RealPath=\"/.github/workflows/maven-build.yml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"actions/setup-java\" version=\"v6.3.0\" type=\"github-action\" id=\"19a8b95d11a60dd4\") To:Location<RealPath=\"/.github/workflows/gradle-build.yml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"actions/setup-java\" version=\"v6.3.0\" type=\"github-action\" id=\"7f0994e7729df618\") To:Location<RealPath=\"/.github/workflows/maven-build.yml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"bootstrap\" version=\"5.3.9\" type=\"java-archive\" id=\"a1f1226a7390e81c\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"cache-api\" version=\"UNKNOWN\" type=\"java-archive\" id=\"e9706a4bee8eff75\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"caffeine\" version=\"UNKNOWN\" type=\"java-archive\" id=\"177032c8bb86d9a5\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"font-awesome\" version=\"4.7.0\" type=\"java-archive\" id=\"47d0f2975913b0e7\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"gradle-wrapper\" version=\"UNKNOWN\" type=\"java-archive\" id=\"11573284fb9b1d43\") To:Location<RealPath=\"/gradle/wrapper/gradle-wrapper.jar\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"gradle/actions/setup-gradle\" version=\"v6.4.1\" type=\"github-action\" id=\"85963c4a3da4a8f6\") To:Location<RealPath=\"/.github/workflows/gradle-build.yml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"h2\" version=\"UNKNOWN\" type=\"java-archive\" id=\"88b8a55748bd0d31\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"helm/kind-action\" version=\"v1.15.2\" type=\"github-action\" id=\"cc3dc8c048164411\") To:Location<RealPath=\"/.github/workflows/deploy-and-test-cluster.yml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"jakarta.xml.bind-api\" version=\"UNKNOWN\" type=\"java-archive\" id=\"5f7e30c9b67d0845\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"mysql-connector-j\" version=\"UNKNOWN\" type=\"java-archive\" id=\"76b77269617fbebf\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"postgresql\" version=\"UNKNOWN\" type=\"java-archive\" id=\"f0e6eff535705a0b\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"spring-boot-devtools\" version=\"UNKNOWN\" type=\"java-archive\" id=\"ef00cd5bd5f4b92b\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"spring-boot-docker-compose\" version=\"UNKNOWN\" type=\"java-archive\" id=\"8ce547925229126f\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"spring-boot-starter-actuator\" version=\"UNKNOWN\" type=\"java-archive\" id=\"fff10eab63843189\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"spring-boot-starter-cache\" version=\"UNKNOWN\" type=\"java-archive\" id=\"f8503ce752196ede\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"spring-boot-starter-data-jpa\" version=\"UNKNOWN\" type=\"java-archive\" id=\"40e02d4769062339\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"spring-boot-starter-data-jpa-test\" version=\"UNKNOWN\" type=\"java-archive\" id=\"a72c0e7d1b61205f\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"spring-boot-starter-thymeleaf\" version=\"UNKNOWN\" type=\"java-archive\" id=\"70e0605e9e655f9b\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"spring-boot-starter-validation\" version=\"UNKNOWN\" type=\"java-archive\" id=\"477e6389bc66c591\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"spring-boot-starter-webmvc\" version=\"UNKNOWN\" type=\"java-archive\" id=\"dd39d721b8c28acc\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"spring-boot-starter-webmvc-test\" version=\"UNKNOWN\" type=\"java-archive\" id=\"7cf6486e4116ce35\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"spring-boot-testcontainers\" version=\"UNKNOWN\" type=\"java-archive\" id=\"280a8267a351ec72\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"spring-petclinic\" version=\"4.0.0-SNAPSHOT\" type=\"java-archive\" id=\"2ff1fe758cf46ed9\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"testcontainers-junit-jupiter\" version=\"UNKNOWN\" type=\"java-archive\" id=\"823b24e56ccf749c\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"testcontainers-mysql\" version=\"UNKNOWN\" type=\"java-archive\" id=\"f5e0fca6715a7a99\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"webjars-locator-lite\" version=\"UNKNOWN\" type=\"java-archive\" id=\"ad879bb5bcbe3072\") To:Location<RealPath=\"/pom.xml\"> Type:evident-by Data:map[kind:primary]}"
+[0001]  INFO scan completed in 1.439s

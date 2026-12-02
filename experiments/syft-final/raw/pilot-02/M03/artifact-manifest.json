@@ -1,0 +1,119 @@
+{
+  "id": "M03",
+  "commit": "c7cb6d5bfd6ea3aed768634ebbcb98cb7a523712",
+  "started_utc": "2026-12-02T05:36:31.450750+00:00",
+  "finished_utc": "2026-12-02T05:37:21.035197+00:00",
+  "input_unchanged": true,
+  "input_manifest_sha256": "ac2372133cf14ea065063c4b9d61b73120a189e27a07c3590a722d44b005f21f",
+  "artifacts": [
+    {
+      "path": "raw/pilot-02/M03/bomerang-sbom-validation.command.json",
+      "sha256": "71333b8f501a7d37f1130a6a7d2763b36662aff7b61dae41858b109f34dec72f",
+      "bytes": 973,
+      "source_sha256": "2529ae32d9573034c14e013d3c0a00cba2f64ab31b91be312ab09e4b0f0ab576"
+    },
+    {
+      "path": "raw/pilot-02/M03/bomerang-sbom-validation.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "raw/pilot-02/M03/bomerang-sbom-validation.stdout",
+      "sha256": "85db6bd8226ac2d8187e0341944143146cb54748d45776ad08cef49f5adc34f1",
+      "bytes": 55
+    },
+    {
+      "path": "raw/pilot-02/M03/bomerang-sbom.command.json",
+      "sha256": "4b95b322ad2e7239bc1930376a5c750cba3dfda7d745e0477a52548ef6f4cbd7",
+      "bytes": 979,
+      "source_sha256": "b64450fcb74368740ca74fb83e700d7ce95a731498efa3ed7ab6696d12897afe"
+    },
+    {
+      "path": "raw/pilot-02/M03/bomerang-sbom.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "raw/pilot-02/M03/bomerang-sbom.stdout",
+      "sha256": "7096c373b73d9daa4d886835a6d53f240e201101b998860b1df3503565044656",
+      "bytes": 99,
+      "source_sha256": "2b41e552d27e7a847f12eb5f97ae119fa104f7ba65e13a1d323af5fc38160ad8"
+    },
+    {
+      "path": "raw/pilot-02/M03/bomerang-validation.json",
+      "sha256": "61e83a67b725088b1d4d271f7c22349c9b8bf541240dcc0eb84bf1a05a742296",
+      "bytes": 620,
+      "source_sha256": "01b681cbd03a48a263de7811569df2bf3daf3979a088f17384354d98311d016b"
+    },
+    {
+      "path": "raw/pilot-02/M03/bomerang.cdx.json",
+      "sha256": "579cacf3252036f35378244569b7732f8e8cd28662a027bcb2881ecfad7df82a",
+      "bytes": 1208555,
+      "source_sha256": "0f504530cd0982494a97a7dd1ea64f1791c7905688ead842de397286410b70ad"
+    },
+    {
+      "path": "raw/pilot-02/M03/bomerang.command.json",
+      "sha256": "2cf80d88d7bb34ef2d9af07398927e0253edfe5d1c221b4e1d046c4cae18c665",
+      "bytes": 856,
+      "source_sha256": "49506068385b9c1e2d5355c63a6e8fff5d3a7f0a831551e308a717e20ddfd682"
+    },
+    {
+      "path": "raw/pilot-02/M03/bomerang.stderr",
+      "sha256": "7a1dd9bfdbbf20df2c3f8c0e945c51a5ff3052bcbd99b0e2d6b7b6fd143d796e",
+      "bytes": 8997
+    },
+    {
+      "path": "raw/pilot-02/M03/bomerang.stdout",
+      "sha256": "a771d68a3e0fd73fed2003a11b2a5bd67f1b9785f9517609fddd7fbd9353c35a",
+      "bytes": 2597326,
+      "source_sha256": "d3ae1ab73341c4f050b5ac064e2405a2c08780c30303395b7028f9cbe39d7f56"
+    },
+    {
+      "path": "raw/pilot-02/M03/graph.json",
+      "sha256": "499e01d014b3af486ddeb85fa3082ccaa4bc6ae54615c14077f51e22b08b4d78",
+      "bytes": 2535125,
+      "source_sha256": "d3ae1ab73341c4f050b5ac064e2405a2c08780c30303395b7028f9cbe39d7f56"
+    },
+    {
+      "path": "raw/pilot-02/M03/input-manifest.json",
+      "sha256": "ac2372133cf14ea065063c4b9d61b73120a189e27a07c3590a722d44b005f21f",
+      "bytes": 63592
+    },
+    {
+      "path": "raw/pilot-02/M03/syft.cdx.json",
+      "sha256": "f34f2af255c182a35a5452b0a78eb8c82e208167b9d976db00a05bbdd6885423",
+      "bytes": 1775288,
+      "source_sha256": "594cdb3336f705508a1178bb2ce84766905f6e17f9921eb53dbca749f38e260c"
+    },
+    {
+      "path": "raw/pilot-02/M03/syft.command.json",
+      "sha256": "2deb128592166c81bd775f446f7495600ca5f49b32d4d3d627c6542cbbc569d1",
+      "bytes": 1211,
+      "source_sha256": "7ff6e1c453ec84e000895f0ee35d3fe3d4f536b6197f028889beac04a2a146fa"
+    },
+    {
+      "path": "raw/pilot-02/M03/syft.json",
+      "sha256": "2a86aac1fc695d284170b632eb720f7c6d33887656af5083f641e275b24a428d",
+      "bytes": 2256740,
+      "source_sha256": "6c4877805df90305af09e2b28164a680b66bbc471a0ce6b3d015ceafb1ea38ef"
+    },
+    {
+      "path": "raw/pilot-02/M03/syft.stderr",
+      "sha256": "1b3cc498a261d754decffe97a131ef6a574e46b24b3134e123f0b77b27e261c4",
+      "bytes": 455694,
+      "source_sha256": "f29ab378e68e4900f8863c2d0a924447ee217a99aa071c71b133c6e8d70d14b5"
+    },
+    {
+      "path": "raw/pilot-02/M03/syft.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "raw/pilot-02/M03/syft.yaml",
+      "sha256": "2ed8baeecdd5bfe8881c5c7deae5d8df583b471e7eec6001bc2b79935ee822c2",
+      "bytes": 29
+    }
+  ],
+  "grype": "not run: local database stale; vulnerability policy agreement pending",
+  "public_copy_notice": "privacy-redacted publication; source byte hashes retained in PUBLICATION-MANIFEST.json"
+}

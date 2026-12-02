@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "${REPO_ROOT}\integrated_parser.py", line 15, in <module>
+    from python_security_adapter import parse_python_file,merge_packages,merge_declarations
+ModuleNotFoundError: No module named 'python_security_adapter'

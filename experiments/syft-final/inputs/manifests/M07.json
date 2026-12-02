@@ -1,0 +1,328 @@
+{
+  "repository": "apache/spark",
+  "commit": "91cf8294f8a454b2356a2dbf215b74c6713edb81",
+  "files": [
+    {
+      "path": "assembly/pom.xml",
+      "bytes": 13550,
+      "sha256": "0bedc0fd52f21452bea9c8867a6323726a08819681a07764070b4ec8a589a39c"
+    },
+    {
+      "path": "common/config/pom.xml",
+      "bytes": 6771,
+      "sha256": "5cb2c43f9ba584b0a66e5d46690318b20b1f648159e261601354ef26e593749c"
+    },
+    {
+      "path": "common/kvstore/pom.xml",
+      "bytes": 4135,
+      "sha256": "75d595db9b102d236d7542f591e0ac29bead16d65bfc0b51a1a34e2277a4f69c"
+    },
+    {
+      "path": "common/network-common/pom.xml",
+      "bytes": 7463,
+      "sha256": "3783879af6d7b0277be9110e1c8ab99a2593de4c291a83ef373584c841cef48c"
+    },
+    {
+      "path": "common/network-shuffle/pom.xml",
+      "bytes": 4574,
+      "sha256": "c8f8977dcff9cc5293d0e4ca2378244238dc522f85d703ab4c3bb00e256991c0"
+    },
+    {
+      "path": "common/network-yarn/pom.xml",
+      "bytes": 10814,
+      "sha256": "1f3309248f3f3f61243d5ecc0907d6e57ab5b00b14c8c327e6b1ca4f43470ac1"
+    },
+    {
+      "path": "common/sketch/pom.xml",
+      "bytes": 2450,
+      "sha256": "29966a3f98fb6359724261ff1b30a184e57ee29d121b15144bddd7498dd4a38a"
+    },
+    {
+      "path": "common/tags/pom.xml",
+      "bytes": 1940,
+      "sha256": "bfc021969ce42fffdc9665d9b0dce0f840c2238dca76b98d06841e328001ba17"
+    },
+    {
+      "path": "common/unsafe/pom.xml",
+      "bytes": 4666,
+      "sha256": "6a343695a4579cc5fbf1c8b4ac0e7cf2f1e9631dfb9d646ad5dd46f1d2e56470"
+    },
+    {
+      "path": "common/utils-java/pom.xml",
+      "bytes": 3096,
+      "sha256": "9288a89184efe2776dbd4a0a6838c5666b08d61b4799aa05e24b5fc9454d0953"
+    },
+    {
+      "path": "common/utils/pom.xml",
+      "bytes": 6746,
+      "sha256": "b09fdd05933c3eabdcd5fe65dc9a5f104ae1ce6478dd1e2021319d376bfb556a"
+    },
+    {
+      "path": "common/variant/pom.xml",
+      "bytes": 2779,
+      "sha256": "9802adcf3f6fe7e685eb6078ecf1eac27a71b81676f5cd34997574d2b735f7cb"
+    },
+    {
+      "path": "connector/avro/pom.xml",
+      "bytes": 3283,
+      "sha256": "e443cc7079bfd224461f5176a411c56375a15696bfd0de054ee63a1983bbb7c7"
+    },
+    {
+      "path": "connector/credential-aws-integration-tests/pom.xml",
+      "bytes": 9916,
+      "sha256": "7e451cd6915d03dcf7784ef5c7d53f5942b827098d13aee4098b36e630c23c69"
+    },
+    {
+      "path": "connector/credential-aws/pom.xml",
+      "bytes": 3431,
+      "sha256": "88d33d69e46253648e10f3839822de87e974cc5c7c9ffc14d18b40ac5183b465"
+    },
+    {
+      "path": "connector/docker-integration-tests/pom.xml",
+      "bytes": 4537,
+      "sha256": "fded4f7387b0c69997616c18d7719177125bfde8113f128498f73d90fd6849b6"
+    },
+    {
+      "path": "connector/kafka-0-10-assembly/pom.xml",
+      "bytes": 6579,
+      "sha256": "8d9f0eec79a371d3e6dec63b07bdf82c6f2d4d6e4e465752ee6479d1e2a464e7"
+    },
+    {
+      "path": "connector/kafka-0-10-sql/pom.xml",
+      "bytes": 7385,
+      "sha256": "16c2b477c81c41e6d1936b48063540fe089b6840e972b8563afaf30495629220"
+    },
+    {
+      "path": "connector/kafka-0-10-token-provider/pom.xml",
+      "bytes": 3899,
+      "sha256": "c1c20367b651ae615f21e76b866cd2e8f031e7e239de469f74d2fdc09908b2ef"
+    },
+    {
+      "path": "connector/kafka-0-10/pom.xml",
+      "bytes": 5577,
+      "sha256": "086c2124dd1a547f6f6247ef612b507b7f53552306b64c3177c82fcb741bbff2"
+    },
+    {
+      "path": "connector/kinesis-asl-assembly/pom.xml",
+      "bytes": 7153,
+      "sha256": "297573394423077ac994f39a700d8c16ba9d68818d01583dc4837e87ac978886"
+    },
+    {
+      "path": "connector/kinesis-asl/pom.xml",
+      "bytes": 6595,
+      "sha256": "fa53d77aa5d01b4487972b0374aeac0d8d01ab7a8134019b8bb611e6ff01d0c5"
+    },
+    {
+      "path": "connector/profiler/pom.xml",
+      "bytes": 2175,
+      "sha256": "bf83218c0f6dda2f512cc86f21f323036ef10f2326c0b8c0b018db27b80697e1"
+    },
+    {
+      "path": "connector/protobuf/pom.xml",
+      "bytes": 7908,
+      "sha256": "65770b1e3dab7ac0f59e98714cdeae476373a8d358e7e651a385a83f0b6e0269"
+    },
+    {
+      "path": "connector/spark-ganglia-lgpl/pom.xml",
+      "bytes": 1947,
+      "sha256": "3c4e09078f2db849da9862a3707f21912f981be1214be97ad4f8618107f3f8ce"
+    },
+    {
+      "path": "core/pom.xml",
+      "bytes": 25055,
+      "sha256": "f26f26ee2d400c3673717d9360c12bb4200bf8b8c73d5949f747ee67790c8f8c"
+    },
+    {
+      "path": "dev/requirements.txt",
+      "bytes": 1575,
+      "sha256": "8612d89bdd82867e2367a43b1229a93442587e1143d39586cfe575e2799a5451"
+    },
+    {
+      "path": "examples/pom.xml",
+      "bytes": 5614,
+      "sha256": "2d22370b885263fb22b956774e5d24c78b54aa4c05d8a9d77d73cfa17ddef8b0"
+    },
+    {
+      "path": "graph/pom.xml",
+      "bytes": 3731,
+      "sha256": "11f7e9b99d8c2b2f06e1c67cca4f55a886257a332decb1d296796aefe12f4caf"
+    },
+    {
+      "path": "graphx/pom.xml",
+      "bytes": 3583,
+      "sha256": "def341d1403b170e8dc95906f33597186102cfd305fb53d4daed56a6c046fae5"
+    },
+    {
+      "path": "hadoop-cloud/pom.xml",
+      "bytes": 9207,
+      "sha256": "a4ee730b00520d739d1822fd667b40b96fd26f44c2794367acbe3476dd2a3ac4"
+    },
+    {
+      "path": "launcher/pom.xml",
+      "bytes": 4199,
+      "sha256": "83c583b371d92f21757cb3cb8e3c14d79cf48fc3c9a59cc5ca5ff0e0a1bbff7a"
+    },
+    {
+      "path": "mllib-local/pom.xml",
+      "bytes": 3514,
+      "sha256": "df96ae53959857519fabc45eb837ff5b67ba0543b130161b493616e171b04fe5"
+    },
+    {
+      "path": "mllib/pom.xml",
+      "bytes": 7623,
+      "sha256": "cf3b596deb93c66d752491b0e1c2eee63a3cfa16e9a6bd5b32b8146baadcc0bc"
+    },
+    {
+      "path": "pom.xml",
+      "bytes": 139715,
+      "sha256": "1d278dcd3a1639a12f4ffe45312df9fc86c0ed8f634a453e71e9d6ae65ceef25"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 8230,
+      "sha256": "de62f2a5f7be344d217b8b1ba1b9cbd48a277c5405c49b79ec9f5fa19e61f412"
+    },
+    {
+      "path": "python/packaging/classic/setup.cfg",
+      "bytes": 854,
+      "sha256": "ef0fede2988e72e238da8c1d24614c76c3f8f82739f2c29ad2871c4c06515d03"
+    },
+    {
+      "path": "python/packaging/classic/setup.py",
+      "bytes": 16963,
+      "sha256": "698eacf126c4a154ac3d8f7b6bf049af3689e6b20ccfa9a3f016b4828679922b"
+    },
+    {
+      "path": "python/packaging/client/setup.cfg",
+      "bytes": 854,
+      "sha256": "ef0fede2988e72e238da8c1d24614c76c3f8f82739f2c29ad2871c4c06515d03"
+    },
+    {
+      "path": "python/packaging/client/setup.py",
+      "bytes": 9100,
+      "sha256": "5bf1e5ac5e3ce315744d6dd99df3a538c0f1fd1f9ade72d41f71d58307313b6f"
+    },
+    {
+      "path": "python/packaging/connect/setup.cfg",
+      "bytes": 854,
+      "sha256": "ef0fede2988e72e238da8c1d24614c76c3f8f82739f2c29ad2871c4c06515d03"
+    },
+    {
+      "path": "python/packaging/connect/setup.py",
+      "bytes": 5784,
+      "sha256": "e0afd68ea59b2a1c7ab0a104a13de5288185e6a0393e2b19e58fb8135bb15317"
+    },
+    {
+      "path": "repl/pom.xml",
+      "bytes": 5017,
+      "sha256": "15c093e65dbf8b408ddefc60fe38e2a0c8e9427399e6aaf5b5bf804503a9a758"
+    },
+    {
+      "path": "resource-managers/kubernetes/core/pom.xml",
+      "bytes": 6704,
+      "sha256": "01c78293f4baf58cabadbfcc4065a8734eae76774d970ff0c2b97d78a12b4130"
+    },
+    {
+      "path": "resource-managers/kubernetes/integration-tests/pom.xml",
+      "bytes": 10489,
+      "sha256": "b5e4d3360d7102290b89656ba2adb53d205581cd8c6ad6029c3362ee31819f21"
+    },
+    {
+      "path": "resource-managers/yarn/pom.xml",
+      "bytes": 5528,
+      "sha256": "d8a2d5cde88a44bbf00fadc25ebf47d4e8da53c0af20cff5f2fdf8a46aadfe33"
+    },
+    {
+      "path": "sql/api/pom.xml",
+      "bytes": 4479,
+      "sha256": "1af4205647cd02030380fc612c40e4baea28f7e68554e3616f1c97a7864aa7b8"
+    },
+    {
+      "path": "sql/catalyst/pom.xml",
+      "bytes": 7124,
+      "sha256": "9f32977c646ae5496ac8fb0be8eb2ee5b15a12ccdb68d85612806a0e42d105ab"
+    },
+    {
+      "path": "sql/connect/client/jdbc/pom.xml",
+      "bytes": 6312,
+      "sha256": "56f2031d7fe448bcb1f669afc9e1a56397200e64886c9ff760beb960c2db11c8"
+    },
+    {
+      "path": "sql/connect/client/jvm/pom.xml",
+      "bytes": 11416,
+      "sha256": "385944b2635b9578f6ae662f6e9463bbca7294416c42e7d4d09f517f92913ceb"
+    },
+    {
+      "path": "sql/connect/common/pom.xml",
+      "bytes": 9127,
+      "sha256": "31c14a7fb1286d6a0af951a868ac390707da1509540e813167a58a4396c1fb37"
+    },
+    {
+      "path": "sql/connect/server/pom.xml",
+      "bytes": 14918,
+      "sha256": "a3cc5d42574606119169d02966cab627517adca32d9b6d31644b97cfa0c82061"
+    },
+    {
+      "path": "sql/connect/shims/pom.xml",
+      "bytes": 1928,
+      "sha256": "8c999d2356f06fddaeada92154a08b0dcd4ebd79d4a33b0b96a976a984cbaa79"
+    },
+    {
+      "path": "sql/core/pom.xml",
+      "bytes": 16571,
+      "sha256": "987a63fc8016d8faf7d269e908d28c7bacbd6ce7c289db9216fa117d30610892"
+    },
+    {
+      "path": "sql/hive-thriftserver/pom.xml",
+      "bytes": 5997,
+      "sha256": "457e8b3d5ba65d90c1319c29849145600cc39cc1fbca64c111be6386af37c43a"
+    },
+    {
+      "path": "sql/hive/pom.xml",
+      "bytes": 9409,
+      "sha256": "882ea25c3bbf670b654a00175a0bb07b6023a8985b85158e36d11102a9299f1d"
+    },
+    {
+      "path": "sql/pipelines/pom.xml",
+      "bytes": 5268,
+      "sha256": "f5ec8dd597b00ece6511a284437c7b0b9cd6d9999f8fdf82e395f416aede9bf1"
+    },
+    {
+      "path": "streaming/pom.xml",
+      "bytes": 5177,
+      "sha256": "8e7cf65f8f02fc3097dfba5d0ba5d50d4427e1a9e55bf7f4e22f4af01000e34a"
+    },
+    {
+      "path": "tools/pom.xml",
+      "bytes": 3381,
+      "sha256": "0f5f7395b3f58e8d0eea0a6dc55819bf24557609f3a2f4694499d8cd8066c8f6"
+    },
+    {
+      "path": "udf/worker/core/pom.xml",
+      "bytes": 2615,
+      "sha256": "745d713ee6f09573476ae749c99de42f1ed10ce7f9117849c3d13b0fd5d7f85d"
+    },
+    {
+      "path": "udf/worker/grpc/pom.xml",
+      "bytes": 7289,
+      "sha256": "55ba237dfbc194df789493acecd9a285b2f45e14c9dd31ac446c877e93f92508"
+    },
+    {
+      "path": "udf/worker/proto/pom.xml",
+      "bytes": 5752,
+      "sha256": "a5bf1caa06d67a3df6bee9a0d31d6720d95a70b4cd7eebbb5b01e7cd58c19a62"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE",
+      "bytes": 13640,
+      "sha256": "b8ea0873b8410497804dbb19dac00ffa5017d2ab33582b9e7ce46692fa4a0da1"
+    },
+    {
+      "path": "LICENSE-binary",
+      "bytes": 22249,
+      "sha256": "5abefd6d3c6893e9e11eb75a9a257c13928ee880b8efe6f0172ada3e8e2adcc8"
+    }
+  ]
+}

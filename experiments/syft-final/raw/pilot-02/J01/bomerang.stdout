@@ -1,0 +1,807 @@
+{
+  "files": [
+    "build.gradle",
+    "pom.xml"
+  ],
+  "dependencies": [
+    {
+      "ecosystem": "maven",
+      "group": "org.webjars.npm",
+      "name": "bootstrap",
+      "declared_version": "${webjarsBootstrapVersion}",
+      "declared_versions": [
+        "${webjarsBootstrapVersion}"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/org.webjars.npm/bootstrap@${webjarsBootstrapVersion}",
+      "depth": 1,
+      "scope": "runtime",
+      "scopes": [
+        "runtime"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "build.gradle",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\build.gradle"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.webjars.npm",
+      "name": "font-awesome",
+      "declared_version": "${webjarsFontawesomeVersion}",
+      "declared_versions": [
+        "${webjarsFontawesomeVersion}"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/org.webjars.npm/font-awesome@${webjarsFontawesomeVersion}",
+      "depth": 1,
+      "scope": "runtime",
+      "scopes": [
+        "runtime"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "build.gradle",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\build.gradle"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-starter-actuator",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-actuator@unknown (managed)",
+      "depth": 1,
+      "scope": "compile",
+      "scopes": [
+        "compile"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-starter-cache",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-cache@unknown (managed)",
+      "depth": 1,
+      "scope": "compile",
+      "scopes": [
+        "compile"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-starter-data-jpa",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa@unknown (managed)",
+      "depth": 1,
+      "scope": "compile",
+      "scopes": [
+        "compile"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-starter-thymeleaf",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-thymeleaf@unknown (managed)",
+      "depth": 1,
+      "scope": "compile",
+      "scopes": [
+        "compile"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-starter-validation",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-validation@unknown (managed)",
+      "depth": 1,
+      "scope": "compile",
+      "scopes": [
+        "compile"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-starter-webmvc",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc@unknown (managed)",
+      "depth": 1,
+      "scope": "compile",
+      "scopes": [
+        "compile"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "javax.cache",
+      "name": "cache-api",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/javax.cache/cache-api@unknown (managed)",
+      "depth": 1,
+      "scope": "compile",
+      "scopes": [
+        "compile"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "jakarta.xml.bind",
+      "name": "jakarta.xml.bind-api",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@unknown (managed)",
+      "depth": 1,
+      "scope": "compile",
+      "scopes": [
+        "compile"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "com.h2database",
+      "name": "h2",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/com.h2database/h2@unknown (managed)",
+      "depth": 1,
+      "scope": "runtime",
+      "scopes": [
+        "runtime"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "com.github.ben-manes.caffeine",
+      "name": "caffeine",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/com.github.ben-manes.caffeine/caffeine@unknown (managed)",
+      "depth": 1,
+      "scope": "runtime",
+      "scopes": [
+        "runtime"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "com.mysql",
+      "name": "mysql-connector-j",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/com.mysql/mysql-connector-j@unknown (managed)",
+      "depth": 1,
+      "scope": "runtime",
+      "scopes": [
+        "runtime"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.postgresql",
+      "name": "postgresql",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/org.postgresql/postgresql@unknown (managed)",
+      "depth": 1,
+      "scope": "runtime",
+      "scopes": [
+        "runtime"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.webjars",
+      "name": "webjars-locator-lite",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/org.webjars/webjars-locator-lite@unknown (managed)",
+      "depth": 1,
+      "scope": "runtime",
+      "scopes": [
+        "runtime"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.webjars.npm",
+      "name": "bootstrap",
+      "declared_version": "5.3.9",
+      "declared_versions": [
+        "5.3.9"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": "5.3.9",
+      "version_status": "confirmed",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": {
+        "kind": "declared_exact_after_pom_management",
+        "source_file": "pom.xml"
+      },
+      "purl": "pkg:maven/org.webjars.npm/bootstrap@5.3.9",
+      "depth": 1,
+      "scope": "runtime",
+      "scopes": [
+        "runtime"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.webjars.npm",
+      "name": "font-awesome",
+      "declared_version": "4.7.0",
+      "declared_versions": [
+        "4.7.0"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": "4.7.0",
+      "version_status": "confirmed",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": {
+        "kind": "declared_exact_after_pom_management",
+        "source_file": "pom.xml"
+      },
+      "purl": "pkg:maven/org.webjars.npm/font-awesome@4.7.0",
+      "depth": 1,
+      "scope": "runtime",
+      "scopes": [
+        "runtime"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-devtools",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-devtools@unknown (managed)",
+      "depth": 1,
+      "scope": "compile",
+      "scopes": [
+        "compile"
+      ],
+      "optional": true,
+      "optional_values": [
+        true
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-starter-data-jpa-test",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa-test@unknown (managed)",
+      "depth": 1,
+      "scope": "test",
+      "scopes": [
+        "test"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-starter-webmvc-test",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc-test@unknown (managed)",
+      "depth": 1,
+      "scope": "test",
+      "scopes": [
+        "test"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-testcontainers",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-testcontainers@unknown (managed)",
+      "depth": 1,
+      "scope": "test",
+      "scopes": [
+        "test"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-docker-compose",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-docker-compose@unknown (managed)",
+      "depth": 1,
+      "scope": "test",
+      "scopes": [
+        "test"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.testcontainers",
+      "name": "testcontainers-junit-jupiter",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/org.testcontainers/testcontainers-junit-jupiter@unknown (managed)",
+      "depth": 1,
+      "scope": "test",
+      "scopes": [
+        "test"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    },
+    {
+      "ecosystem": "maven",
+      "group": "org.testcontainers",
+      "name": "testcontainers-mysql",
+      "declared_version": "unknown (managed)",
+      "declared_versions": [
+        "unknown (managed)"
+      ],
+      "graph_resolution_status": "attempted_check_resolver_log",
+      "resolved_version": null,
+      "version_status": "unresolved",
+      "resolution_error": null,
+      "selection_policy": null,
+      "resolution_queried_at": null,
+      "version_evidence": null,
+      "purl": "pkg:maven/org.testcontainers/testcontainers-mysql@unknown (managed)",
+      "depth": 1,
+      "scope": "test",
+      "scopes": [
+        "test"
+      ],
+      "optional": false,
+      "optional_values": [
+        false
+      ],
+      "source_file": "pom.xml",
+      "dependencies": [],
+      "source_files": [
+        "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01\\pom.xml"
+      ],
+      "declarations": []
+    }
+  ],
+  "parser_logs": [],
+  "dependency_conflicts": [],
+  "declarations": [],
+  "declaration_packages": [],
+  "declaration_errors": [],
+  "lock_packages": [],
+  "lock_documents": [],
+  "python_marker_environment": {
+    "implementation_name": "cpython",
+    "implementation_version": "3.14.3",
+    "os_name": "nt",
+    "platform_machine": "AMD64",
+    "platform_release": "11",
+    "platform_system": "Windows",
+    "platform_version": "10.0.26300",
+    "python_full_version": "3.14.3",
+    "platform_python_implementation": "CPython",
+    "python_version": "3.14",
+    "sys_platform": "win32"
+  },
+  "analysis_notes": [
+    "Current-environment Python markers; not a whole-project version solver.",
+    "Java BOM/scope/exclusion behavior follows existing exporter.",
+    "Direct Python pins are shared across files selected for this analysis; independent environments require separate analyses."
+  ]
+}

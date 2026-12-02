@@ -1,0 +1,43 @@
+{
+  "repository": "pallets/flask",
+  "commit": "2c1b30d0503cfb064f1cb252e6614a06915a362a",
+  "files": [
+    {
+      "path": "examples/celery/pyproject.toml",
+      "bytes": 381,
+      "sha256": "00d27458e466294e03bd3be48bfb8c436be5f9bd49cee885e2fb2d88f2b684b5"
+    },
+    {
+      "path": "examples/celery/requirements.txt",
+      "bytes": 1073,
+      "sha256": "96eaefbbd532b79f687e17d0418807257cddf6f9c1d15aad0b11683ebf23a382"
+    },
+    {
+      "path": "examples/javascript/pyproject.toml",
+      "bytes": 736,
+      "sha256": "2efeb4bc2175dd05aa6452dd11ed761cbeb278bb3ce1de6aca2ed0caf29ce12a"
+    },
+    {
+      "path": "examples/tutorial/pyproject.toml",
+      "bytes": 771,
+      "sha256": "8ea666f85481f44bc7a5cef54e39ab939f92f5f2cb576f9a6b959866a3fac0aa"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 6566,
+      "sha256": "e14476b8d0cadf862b25eee62f63793db0cf941a96cb8b8a9eaee6ce2a70c4f6"
+    },
+    {
+      "path": "uv.lock",
+      "bytes": 263654,
+      "sha256": "447932c8140e451a45e55b6516429a6f6f2ca846b12edbb11a470fcc86c6a0ec"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1475,
+      "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+    }
+  ]
+}

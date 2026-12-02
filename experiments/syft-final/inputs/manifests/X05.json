@@ -1,0 +1,188 @@
+{
+  "repository": "apache/flink-statefun",
+  "commit": "accd75ea0109845c4b4c0ddd74021147af1439d4",
+  "files": [
+    {
+      "path": "pom.xml",
+      "bytes": 17839,
+      "sha256": "931fb5b365d8f40045873d2b22cc95fe798bedbe1fe15336019020448f149550"
+    },
+    {
+      "path": "statefun-e2e-tests/pom.xml",
+      "bytes": 5851,
+      "sha256": "1b4cb05777d1269580c67975afbc61d1a6a2799a28e64dc8553a536130f65bd1"
+    },
+    {
+      "path": "statefun-e2e-tests/statefun-e2e-tests-common/pom.xml",
+      "bytes": 4584,
+      "sha256": "cfac15b776d6c5afafaf048bc832d3f3596b56312662817c7c948e47e748d1ee"
+    },
+    {
+      "path": "statefun-e2e-tests/statefun-smoke-e2e-common/pom.xml",
+      "bytes": 4297,
+      "sha256": "79f2eb0cb1b4aec7b5da67701e19c7153ec244710ad51b8db2e2950549ee551e"
+    },
+    {
+      "path": "statefun-e2e-tests/statefun-smoke-e2e-driver/pom.xml",
+      "bytes": 7898,
+      "sha256": "edbb23eff4210ffcf0541228bbf5e16e2e320037679e4339776bad11aa54e43d"
+    },
+    {
+      "path": "statefun-e2e-tests/statefun-smoke-e2e-embedded/pom.xml",
+      "bytes": 3917,
+      "sha256": "1412f64a797f9e863d2a1b4cd66e53a95a171bcc782db60ae13c9ced9b13d8bb"
+    },
+    {
+      "path": "statefun-e2e-tests/statefun-smoke-e2e-golang/pom.xml",
+      "bytes": 1389,
+      "sha256": "0ab6570669ae8b1f81cf108e91b7c0216f20d5693832f57d1d2164216b9effae"
+    },
+    {
+      "path": "statefun-e2e-tests/statefun-smoke-e2e-java/pom.xml",
+      "bytes": 4574,
+      "sha256": "44279972c3648db06dacdc7d17ed75b469b7d253477e8e32f25744543c9c548b"
+    },
+    {
+      "path": "statefun-e2e-tests/statefun-smoke-e2e-js/pom.xml",
+      "bytes": 1385,
+      "sha256": "b868ddc470bc717be5bbb24c5f6521ddfa1b460cce74d2f9cd12d477bf7fd998"
+    },
+    {
+      "path": "statefun-e2e-tests/statefun-smoke-e2e-multilang-base/pom.xml",
+      "bytes": 3307,
+      "sha256": "76b9a2b2c90785e75722bd9ce21a3e58d4c58ef32b72dc733a585c8840b81f0f"
+    },
+    {
+      "path": "statefun-e2e-tests/statefun-smoke-e2e-multilang-harness/pom.xml",
+      "bytes": 2513,
+      "sha256": "cccc37f2b61c9091b9d243abf6137e0e2bd7d809acb3cebc956c149ea56d66ba"
+    },
+    {
+      "path": "statefun-flink/pom.xml",
+      "bytes": 8241,
+      "sha256": "52a6e787762dbcfeb620abbf005674dfdc3f65340f9c47efdfc4280535ac39d0"
+    },
+    {
+      "path": "statefun-flink/statefun-flink-common/pom.xml",
+      "bytes": 6171,
+      "sha256": "9055ab2a28b978c5645a908df66da5da9140edc2ada735128f36adef795da133"
+    },
+    {
+      "path": "statefun-flink/statefun-flink-core/pom.xml",
+      "bytes": 8385,
+      "sha256": "3974b5661139db5536616bac1ceb8cd57dce9801b5f8501c9672bf3dbe93e9d4"
+    },
+    {
+      "path": "statefun-flink/statefun-flink-datastream/pom.xml",
+      "bytes": 7147,
+      "sha256": "da76e946b3620482e50740a84e38b6dc5eb0c5dbb06fd4021306c656a1be5c7d"
+    },
+    {
+      "path": "statefun-flink/statefun-flink-distribution/pom.xml",
+      "bytes": 9399,
+      "sha256": "5586db3a76e6ac4710170a043c1f360f1ea5125cb13011f2ff649b273d712328"
+    },
+    {
+      "path": "statefun-flink/statefun-flink-extensions/pom.xml",
+      "bytes": 1916,
+      "sha256": "8f09b9d2da1fdbf36b639c2b539970de1a7238024346a08478c930b659beab85"
+    },
+    {
+      "path": "statefun-flink/statefun-flink-harness/pom.xml",
+      "bytes": 2890,
+      "sha256": "3dc43746e6fb6a5df90fff3f418c60014ddb79883c2da91ef162cc57186b3df1"
+    },
+    {
+      "path": "statefun-flink/statefun-flink-io-bundle/pom.xml",
+      "bytes": 3958,
+      "sha256": "c5a0a2854be27c4e2436488f59e4bc21e226f09031c6f6ed68b9e673eeb1d9c4"
+    },
+    {
+      "path": "statefun-flink/statefun-flink-io/pom.xml",
+      "bytes": 5400,
+      "sha256": "2c637ee082f5e22e1f4c54a9111daafdcbf12a71d2d5992163179db420c97715"
+    },
+    {
+      "path": "statefun-flink/statefun-flink-launcher/pom.xml",
+      "bytes": 2029,
+      "sha256": "6bd1d1597712d3415764caf0dcec293286dd47d9dd7cd5e29c0d65edd2c84d8c"
+    },
+    {
+      "path": "statefun-flink/statefun-flink-state-processor/pom.xml",
+      "bytes": 3412,
+      "sha256": "2c2d8807398842d7de1db6b3d81209f2afd43ce0829137bc2f13312ae75365a9"
+    },
+    {
+      "path": "statefun-kafka-io/pom.xml",
+      "bytes": 2574,
+      "sha256": "b039fc9ed3c86decc880a51f8ce70715eb9968bacdf4a637c5c805e454db4086"
+    },
+    {
+      "path": "statefun-kinesis-io/pom.xml",
+      "bytes": 1688,
+      "sha256": "861760b77115508337d79752b3113ab87513a82ce95ddde0e9f15ac98cfd0581"
+    },
+    {
+      "path": "statefun-sdk-embedded/pom.xml",
+      "bytes": 1886,
+      "sha256": "7b26d8f69ded2a74119e42c40faa6272a960fd5e9acce41c408f448df08af598"
+    },
+    {
+      "path": "statefun-sdk-go/pom.xml",
+      "bytes": 1608,
+      "sha256": "431df3af0a5fc5cfbf1973fc2fd4eebc9d4c276389b3db5093652ae78e8198fa"
+    },
+    {
+      "path": "statefun-sdk-java/pom.xml",
+      "bytes": 2659,
+      "sha256": "cadf84464985fb4dd8307d89f813c469230f35cd32d41683e5d727688bce4370"
+    },
+    {
+      "path": "statefun-sdk-js/pom.xml",
+      "bytes": 1650,
+      "sha256": "86060f9a6664d6d57e53a3c0eb35f6d3f56fc31331a8e15a48a91aef7bd1d2b5"
+    },
+    {
+      "path": "statefun-sdk-protos/pom.xml",
+      "bytes": 2111,
+      "sha256": "2e95b453ccc047c9ee74248339ee5ccc7caddf26e2c5d7b36e94077e5bb45798"
+    },
+    {
+      "path": "statefun-sdk-python/pom.xml",
+      "bytes": 1677,
+      "sha256": "77b8266981cf8e0e28f55cf30b860eed536a8a00b426edca86aa05f8f0f9bd61"
+    },
+    {
+      "path": "statefun-sdk-python/setup.py",
+      "bytes": 2012,
+      "sha256": "84abfea98bf4ea6e7904a3e965894ad8356b9bbe9eec2ef9cb61f391ef35934f"
+    },
+    {
+      "path": "statefun-shaded/pom.xml",
+      "bytes": 4857,
+      "sha256": "9d94039a9c8affa94eda0433790d3de27d0ba73ed1ecfc7624a9bce275cf4824"
+    },
+    {
+      "path": "statefun-shaded/statefun-protobuf-shaded/pom.xml",
+      "bytes": 4643,
+      "sha256": "a7e1f5fddc88b060060c9fc16e8015d97524ba2b270ddb3da72c60fde39960a4"
+    },
+    {
+      "path": "statefun-shaded/statefun-protocol-shaded/pom.xml",
+      "bytes": 5714,
+      "sha256": "52a2e8834d4774cca36d200503227f229f5b19310c875ebc697998646bc632ed"
+    },
+    {
+      "path": "statefun-testutil/pom.xml",
+      "bytes": 1817,
+      "sha256": "6b3fd8461ada82d5eea25fd9e5ad39d0a75451750860cbdf57ae74042d3d4341"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  ]
+}

@@ -1,0 +1,2447 @@
+{
+  "id": "M02",
+  "independent": true,
+  "complete": false,
+  "scope_approved": false,
+  "coverage": "partial static declarations; excludes dependencyManagement, dynamic setup/Gradle evaluation, lock selection and resolved transitive edges",
+  "packages": [
+    {
+      "ecosystem": "pypi",
+      "original_name": "aiohttp",
+      "normalized_name": "aiohttp",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/aiohttp",
+      "source": ".test-infra/metrics/sync/github/github_runs_prefetcher/code/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "aiohttp",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "backoff",
+      "normalized_name": "backoff",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/backoff",
+      "source": ".test-infra/metrics/sync/github/github_runs_prefetcher/code/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "backoff",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "psycopg2",
+      "normalized_name": "psycopg2",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/psycopg2",
+      "source": ".test-infra/metrics/sync/github/github_runs_prefetcher/code/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "psycopg2",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "PyGithub",
+      "normalized_name": "pygithub",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/pygithub",
+      "source": ".test-infra/metrics/sync/github/github_runs_prefetcher/code/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "PyGithub",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "ruamel.yaml",
+      "normalized_name": "ruamel-yaml",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/ruamel-yaml",
+      "source": ".test-infra/metrics/sync/github/github_runs_prefetcher/code/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "ruamel.yaml",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "aiohttp",
+      "normalized_name": "aiohttp",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/aiohttp",
+      "source": ".test-infra/metrics/sync/github/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "aiohttp",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "backoff",
+      "normalized_name": "backoff",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/backoff",
+      "source": ".test-infra/metrics/sync/github/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "backoff",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "psycopg2-binary",
+      "normalized_name": "psycopg2-binary",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/psycopg2-binary",
+      "source": ".test-infra/metrics/sync/github/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "psycopg2-binary",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "PyGithub",
+      "normalized_name": "pygithub",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/pygithub",
+      "source": ".test-infra/metrics/sync/github/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "PyGithub",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "requests",
+      "normalized_name": "requests",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/requests",
+      "source": ".test-infra/metrics/sync/jenkins/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "requests",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "psycopg2-binary",
+      "normalized_name": "psycopg2-binary",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/psycopg2-binary",
+      "source": ".test-infra/metrics/sync/jenkins/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "psycopg2-binary",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "requests",
+      "normalized_name": "requests",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/requests",
+      "source": ".test-infra/tools/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "requests",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "PyGithub",
+      "normalized_name": "pygithub",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/pygithub",
+      "source": ".test-infra/tools/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "PyGithub",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "google-cloud-storage",
+      "normalized_name": "google-cloud-storage",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/google-cloud-storage",
+      "source": ".test-infra/tools/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "google-cloud-storage",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "google-cloud-pubsub",
+      "normalized_name": "google-cloud-pubsub",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/google-cloud-pubsub",
+      "source": ".test-infra/tools/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "google-cloud-pubsub",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "PyYAML",
+      "normalized_name": "pyyaml",
+      "resolved_version": "6.0.2",
+      "version_condition": "==6.0.2",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/pyyaml@6.0.2",
+      "source": "infra/enforcement/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "PyYAML==6.0.2",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "google-cloud-resource-manager",
+      "normalized_name": "google-cloud-resource-manager",
+      "resolved_version": "1.14.1",
+      "version_condition": "==1.14.1",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/google-cloud-resource-manager@1.14.1",
+      "source": "infra/enforcement/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "google-cloud-resource-manager==1.14.1",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "requests",
+      "normalized_name": "requests",
+      "resolved_version": "2.33.0",
+      "version_condition": "==2.33.0",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/requests@2.33.0",
+      "source": "infra/enforcement/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "requests==2.33.0",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "PyYAML",
+      "normalized_name": "pyyaml",
+      "resolved_version": "6.0.2",
+      "version_condition": "==6.0.2",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/pyyaml@6.0.2",
+      "source": "infra/iam/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "PyYAML==6.0.2",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "google-cloud",
+      "normalized_name": "google-cloud",
+      "resolved_version": "0.34.0",
+      "version_condition": "==0.34.0",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/google-cloud@0.34.0",
+      "source": "infra/iam/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "google-cloud==0.34.0",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "google-cloud-iam",
+      "normalized_name": "google-cloud-iam",
+      "resolved_version": "2.19.0",
+      "version_condition": "==2.19.0",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/google-cloud-iam@2.19.0",
+      "source": "infra/iam/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "google-cloud-iam==2.19.0",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "google-cloud-resource-manager",
+      "normalized_name": "google-cloud-resource-manager",
+      "resolved_version": "1.14.1",
+      "version_condition": "==1.14.1",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/google-cloud-resource-manager@1.14.1",
+      "source": "infra/iam/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "google-cloud-resource-manager==1.14.1",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "PyYAML",
+      "normalized_name": "pyyaml",
+      "resolved_version": "6.0.2",
+      "version_condition": "==6.0.2",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/pyyaml@6.0.2",
+      "source": "infra/security/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "PyYAML==6.0.2",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "google-cloud-storage",
+      "normalized_name": "google-cloud-storage",
+      "resolved_version": "3.3.0",
+      "version_condition": "==3.3.0",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/google-cloud-storage@3.3.0",
+      "source": "infra/security/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "google-cloud-storage==3.3.0",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "google-cloud-logging",
+      "normalized_name": "google-cloud-logging",
+      "resolved_version": "3.12.1",
+      "version_condition": "==3.12.1",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/google-cloud-logging@3.12.1",
+      "source": "infra/security/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "google-cloud-logging==3.12.1",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "apache-beam",
+      "normalized_name": "apache-beam",
+      "resolved_version": "2.61.0",
+      "version_condition": "==2.61.0",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/apache-beam@2.61.0",
+      "source": "learning/katas/python/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "apache-beam==2.61.0",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "apache-beam",
+      "normalized_name": "apache-beam",
+      "resolved_version": "2.61.0",
+      "version_condition": "==2.61.0",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/apache-beam@2.61.0",
+      "source": "learning/katas/python/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "apache-beam[test]==2.61.0",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "pytz",
+      "normalized_name": "pytz",
+      "resolved_version": null,
+      "version_condition": "~=2024.2",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/pytz",
+      "source": "learning/katas/python/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "pytz~=2024.2",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "mock",
+      "normalized_name": "mock",
+      "resolved_version": "4.0.3",
+      "version_condition": "==4.0.3",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/mock@4.0.3",
+      "source": "playground/infrastructure/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "mock==4.0.3",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "pytest",
+      "normalized_name": "pytest",
+      "resolved_version": "9.0.3",
+      "version_condition": "==9.0.3",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/pytest@9.0.3",
+      "source": "playground/infrastructure/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "pytest==9.0.3",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "pytest-asyncio",
+      "normalized_name": "pytest-asyncio",
+      "resolved_version": "0.18.2",
+      "version_condition": "==0.18.2",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/pytest-asyncio@0.18.2",
+      "source": "playground/infrastructure/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "pytest-asyncio==0.18.2",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "pytest-mock",
+      "normalized_name": "pytest-mock",
+      "resolved_version": "3.6.1",
+      "version_condition": "==3.6.1",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/pytest-mock@3.6.1",
+      "source": "playground/infrastructure/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "pytest-mock==3.6.1",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "PyYAML",
+      "normalized_name": "pyyaml",
+      "resolved_version": "6.0.2",
+      "version_condition": "==6.0.2",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/pyyaml@6.0.2",
+      "source": "playground/infrastructure/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "PyYAML==6.0.2",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "tqdm",
+      "normalized_name": "tqdm",
+      "resolved_version": null,
+      "version_condition": "~=4.62.3",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/tqdm",
+      "source": "playground/infrastructure/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "tqdm~=4.62.3",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "sonora",
+      "normalized_name": "sonora",
+      "resolved_version": "0.2.2",
+      "version_condition": "==0.2.2",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/sonora@0.2.2",
+      "source": "playground/infrastructure/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "sonora==0.2.2",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "pydantic",
+      "normalized_name": "pydantic",
+      "resolved_version": "1.10.13",
+      "version_condition": "==1.10.13",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/pydantic@1.10.13",
+      "source": "playground/infrastructure/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "pydantic==1.10.13",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "grpcio-tools",
+      "normalized_name": "grpcio-tools",
+      "resolved_version": "1.81.2",
+      "version_condition": "==1.81.2",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/grpcio-tools@1.81.2",
+      "source": "playground/infrastructure/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "grpcio-tools==1.81.2",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "protobuf",
+      "normalized_name": "protobuf",
+      "resolved_version": "6.33.6",
+      "version_condition": "==6.33.6",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/protobuf@6.33.6",
+      "source": "playground/infrastructure/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "protobuf==6.33.6",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "google-cloud-datastore",
+      "normalized_name": "google-cloud-datastore",
+      "resolved_version": "2.27.1",
+      "version_condition": "==2.27.1",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/google-cloud-datastore@2.27.1",
+      "source": "playground/infrastructure/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "google-cloud-datastore==2.27.1",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "requests",
+      "normalized_name": "requests",
+      "resolved_version": null,
+      "version_condition": "~=2.28.2",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/requests",
+      "source": "playground/infrastructure/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "requests~=2.28.2",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "org.apache.beam:beam-sdks-java-core",
+      "normalized_name": "org.apache.beam:beam-sdks-java-core",
+      "resolved_version": null,
+      "version_condition": null,
+      "version_status": "unresolved",
+      "purl": "pkg:maven/org.apache.beam/beam-sdks-java-core",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>org.apache.beam</ns0:groupId>\n      <ns0:artifactId>beam-sdks-java-core</ns0:artifactId>\n    </ns0:dependency>\n\n    \n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "org.apache.beam:beam-sdks-java-io-components",
+      "normalized_name": "org.apache.beam:beam-sdks-java-io-components",
+      "resolved_version": null,
+      "version_condition": "${beam.version}",
+      "version_status": "unresolved",
+      "purl": "pkg:maven/org.apache.beam/beam-sdks-java-io-components",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>org.apache.beam</ns0:groupId>\n      <ns0:artifactId>beam-sdks-java-io-components</ns0:artifactId>\n      <ns0:version>${beam.version}</ns0:version>\n    </ns0:dependency>\n\n    \n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "org.apache.beam:beam-sdks-java-io-google-cloud-platform",
+      "normalized_name": "org.apache.beam:beam-sdks-java-io-google-cloud-platform",
+      "resolved_version": null,
+      "version_condition": null,
+      "version_status": "unresolved",
+      "purl": "pkg:maven/org.apache.beam/beam-sdks-java-io-google-cloud-platform",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>org.apache.beam</ns0:groupId>\n      <ns0:artifactId>beam-sdks-java-io-google-cloud-platform</ns0:artifactId>\n    </ns0:dependency>\n\n    \n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "org.apache.beam:beam-sdks-java-io-kafka",
+      "normalized_name": "org.apache.beam:beam-sdks-java-io-kafka",
+      "resolved_version": null,
+      "version_condition": null,
+      "version_status": "unresolved",
+      "purl": "pkg:maven/org.apache.beam/beam-sdks-java-io-kafka",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>org.apache.beam</ns0:groupId>\n      <ns0:artifactId>beam-sdks-java-io-kafka</ns0:artifactId>\n    </ns0:dependency>\n\n    \n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "org.apache.beam:beam-sdks-java-extensions-python",
+      "normalized_name": "org.apache.beam:beam-sdks-java-extensions-python",
+      "resolved_version": null,
+      "version_condition": "${beam.version}",
+      "version_status": "unresolved",
+      "purl": "pkg:maven/org.apache.beam/beam-sdks-java-extensions-python",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>org.apache.beam</ns0:groupId>\n      <ns0:artifactId>beam-sdks-java-extensions-python</ns0:artifactId>\n      <ns0:version>${beam.version}</ns0:version>\n    </ns0:dependency>\n\n    \n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "com.google.api-client:google-api-client",
+      "normalized_name": "com.google.api-client:google-api-client",
+      "resolved_version": null,
+      "version_condition": "${google-api-client.version}",
+      "version_status": "unresolved",
+      "purl": "pkg:maven/com.google.api-client/google-api-client",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>com.google.api-client</ns0:groupId>\n      <ns0:artifactId>google-api-client</ns0:artifactId>\n      <ns0:version>${google-api-client.version}</ns0:version>\n      <ns0:exclusions>\n        \n        <ns0:exclusion>\n          <ns0:groupId>com.google.guava</ns0:groupId>\n          <ns0:artifactId>guava-jdk5</ns0:artifactId>\n        </ns0:exclusion>\n      </ns0:exclusions>\n    </ns0:dependency>\n\n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "com.google.apis:google-api-services-bigquery",
+      "normalized_name": "com.google.apis:google-api-services-bigquery",
+      "resolved_version": null,
+      "version_condition": "${bigquery.version}",
+      "version_status": "unresolved",
+      "purl": "pkg:maven/com.google.apis/google-api-services-bigquery",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>com.google.apis</ns0:groupId>\n      <ns0:artifactId>google-api-services-bigquery</ns0:artifactId>\n      <ns0:version>${bigquery.version}</ns0:version>\n      <ns0:exclusions>\n        \n        <ns0:exclusion>\n          <ns0:groupId>com.google.guava</ns0:groupId>\n          <ns0:artifactId>guava-jdk5</ns0:artifactId>\n        </ns0:exclusion>\n      </ns0:exclusions>\n    </ns0:dependency>\n\n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "com.google.http-client:google-http-client",
+      "normalized_name": "com.google.http-client:google-http-client",
+      "resolved_version": null,
+      "version_condition": null,
+      "version_status": "unresolved",
+      "purl": "pkg:maven/com.google.http-client/google-http-client",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>com.google.http-client</ns0:groupId>\n      <ns0:artifactId>google-http-client</ns0:artifactId>\n      <ns0:exclusions>\n        \n        <ns0:exclusion>\n          <ns0:groupId>com.google.guava</ns0:groupId>\n          <ns0:artifactId>guava-jdk5</ns0:artifactId>\n        </ns0:exclusion>\n      </ns0:exclusions>\n    </ns0:dependency>\n\n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "com.google.apis:google-api-services-pubsub",
+      "normalized_name": "com.google.apis:google-api-services-pubsub",
+      "resolved_version": null,
+      "version_condition": "${pubsub.version}",
+      "version_status": "unresolved",
+      "purl": "pkg:maven/com.google.apis/google-api-services-pubsub",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>com.google.apis</ns0:groupId>\n      <ns0:artifactId>google-api-services-pubsub</ns0:artifactId>\n      <ns0:version>${pubsub.version}</ns0:version>\n      <ns0:exclusions>\n        \n        <ns0:exclusion>\n          <ns0:groupId>com.google.guava</ns0:groupId>\n          <ns0:artifactId>guava-jdk5</ns0:artifactId>\n        </ns0:exclusion>\n      </ns0:exclusions>\n    </ns0:dependency>\n\n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "joda-time:joda-time",
+      "normalized_name": "joda-time:joda-time",
+      "resolved_version": null,
+      "version_condition": "${joda.version}",
+      "version_status": "unresolved",
+      "purl": "pkg:maven/joda-time/joda-time",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>joda-time</ns0:groupId>\n      <ns0:artifactId>joda-time</ns0:artifactId>\n      <ns0:version>${joda.version}</ns0:version>\n    </ns0:dependency>\n\n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "org.apache.kafka:kafka-clients",
+      "normalized_name": "org.apache.kafka:kafka-clients",
+      "resolved_version": null,
+      "version_condition": "${kafka.version}",
+      "version_status": "unresolved",
+      "purl": "pkg:maven/org.apache.kafka/kafka-clients",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>org.apache.kafka</ns0:groupId>\n      <ns0:artifactId>kafka-clients</ns0:artifactId>\n      <ns0:version>${kafka.version}</ns0:version>\n    </ns0:dependency>\n\n    \n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "org.slf4j:slf4j-api",
+      "normalized_name": "org.slf4j:slf4j-api",
+      "resolved_version": null,
+      "version_condition": "${slf4j.version}",
+      "version_status": "unresolved",
+      "purl": "pkg:maven/org.slf4j/slf4j-api",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>org.slf4j</ns0:groupId>\n      <ns0:artifactId>slf4j-api</ns0:artifactId>\n      <ns0:version>${slf4j.version}</ns0:version>\n    </ns0:dependency>\n\n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "org.slf4j:slf4j-jdk14",
+      "normalized_name": "org.slf4j:slf4j-jdk14",
+      "resolved_version": null,
+      "version_condition": "${slf4j.version}",
+      "version_status": "unresolved",
+      "purl": "pkg:maven/org.slf4j/slf4j-jdk14",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "runtime",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>org.slf4j</ns0:groupId>\n      <ns0:artifactId>slf4j-jdk14</ns0:artifactId>\n      <ns0:version>${slf4j.version}</ns0:version>\n      \n      <ns0:scope>runtime</ns0:scope>\n    </ns0:dependency>\n\n    \n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "org.hamcrest:hamcrest-core",
+      "normalized_name": "org.hamcrest:hamcrest-core",
+      "resolved_version": null,
+      "version_condition": "${hamcrest.version}",
+      "version_status": "unresolved",
+      "purl": "pkg:maven/org.hamcrest/hamcrest-core",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>org.hamcrest</ns0:groupId>\n      <ns0:artifactId>hamcrest-core</ns0:artifactId>\n      <ns0:version>${hamcrest.version}</ns0:version>\n    </ns0:dependency>\n\n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "org.hamcrest:hamcrest-library",
+      "normalized_name": "org.hamcrest:hamcrest-library",
+      "resolved_version": null,
+      "version_condition": "${hamcrest.version}",
+      "version_status": "unresolved",
+      "purl": "pkg:maven/org.hamcrest/hamcrest-library",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>org.hamcrest</ns0:groupId>\n      <ns0:artifactId>hamcrest-library</ns0:artifactId>\n      <ns0:version>${hamcrest.version}</ns0:version>\n    </ns0:dependency>\n\n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "junit:junit",
+      "normalized_name": "junit:junit",
+      "resolved_version": null,
+      "version_condition": "${junit.version}",
+      "version_status": "unresolved",
+      "purl": "pkg:maven/junit/junit",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>junit</ns0:groupId>\n      <ns0:artifactId>junit</ns0:artifactId>\n      <ns0:version>${junit.version}</ns0:version>\n    </ns0:dependency>\n\n    \n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "org.apache.beam:beam-runners-direct-java",
+      "normalized_name": "org.apache.beam:beam-runners-direct-java",
+      "resolved_version": null,
+      "version_condition": null,
+      "version_status": "unresolved",
+      "purl": "pkg:maven/org.apache.beam/beam-runners-direct-java",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "test",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>org.apache.beam</ns0:groupId>\n      <ns0:artifactId>beam-runners-direct-java</ns0:artifactId>\n      <ns0:scope>test</ns0:scope>\n    </ns0:dependency>\n\n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "org.mockito:mockito-core",
+      "normalized_name": "org.mockito:mockito-core",
+      "resolved_version": null,
+      "version_condition": "${mockito.version}",
+      "version_status": "unresolved",
+      "purl": "pkg:maven/org.mockito/mockito-core",
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/src/main/resources/archetype-resources/pom.xml",
+      "scope": "test",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>org.mockito</ns0:groupId>\n      <ns0:artifactId>mockito-core</ns0:artifactId>\n      <ns0:version>${mockito.version}</ns0:version>\n      <ns0:scope>test</ns0:scope>\n    </ns0:dependency>\n  ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "org.apache.beam:beam-sdks-java-core",
+      "normalized_name": "org.apache.beam:beam-sdks-java-core",
+      "resolved_version": null,
+      "version_condition": "${beam.version}",
+      "version_status": "unresolved",
+      "purl": "pkg:maven/org.apache.beam/beam-sdks-java-core",
+      "source": "sdks/java/maven-archetypes/starter/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>org.apache.beam</ns0:groupId>\n      <ns0:artifactId>beam-sdks-java-core</ns0:artifactId>\n      <ns0:version>${beam.version}</ns0:version>\n    </ns0:dependency>\n\n    \n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "org.apache.beam:beam-runners-direct-java",
+      "normalized_name": "org.apache.beam:beam-runners-direct-java",
+      "resolved_version": null,
+      "version_condition": "${beam.version}",
+      "version_status": "unresolved",
+      "purl": "pkg:maven/org.apache.beam/beam-runners-direct-java",
+      "source": "sdks/java/maven-archetypes/starter/src/main/resources/archetype-resources/pom.xml",
+      "scope": "runtime",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>org.apache.beam</ns0:groupId>\n      <ns0:artifactId>beam-runners-direct-java</ns0:artifactId>\n      <ns0:version>${beam.version}</ns0:version>\n      <ns0:scope>runtime</ns0:scope>\n    </ns0:dependency>\n\n    \n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "org.slf4j:slf4j-api",
+      "normalized_name": "org.slf4j:slf4j-api",
+      "resolved_version": null,
+      "version_condition": "${slf4j.version}",
+      "version_status": "unresolved",
+      "purl": "pkg:maven/org.slf4j/slf4j-api",
+      "source": "sdks/java/maven-archetypes/starter/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>org.slf4j</ns0:groupId>\n      <ns0:artifactId>slf4j-api</ns0:artifactId>\n      <ns0:version>${slf4j.version}</ns0:version>\n    </ns0:dependency>\n    ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "org.slf4j:slf4j-jdk14",
+      "normalized_name": "org.slf4j:slf4j-jdk14",
+      "resolved_version": null,
+      "version_condition": "${slf4j.version}",
+      "version_status": "unresolved",
+      "purl": "pkg:maven/org.slf4j/slf4j-jdk14",
+      "source": "sdks/java/maven-archetypes/starter/src/main/resources/archetype-resources/pom.xml",
+      "scope": "compile",
+      "group": null,
+      "dependency_kind": "direct",
+      "activation_status": "unknown",
+      "marker": null,
+      "dependencies": [],
+      "evidence": "<ns0:dependency xmlns:ns0=\"http://maven.apache.org/POM/4.0.0\">\n      <ns0:groupId>org.slf4j</ns0:groupId>\n      <ns0:artifactId>slf4j-jdk14</ns0:artifactId>\n      <ns0:version>${slf4j.version}</ns0:version>\n    </ns0:dependency>\n  ",
+      "confidence": "raw POM declaration; no parent/property/BOM/profile evaluation"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "jupyterlab",
+      "normalized_name": "jupyterlab",
+      "resolved_version": null,
+      "version_condition": "<5,>=4.0.0",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/jupyterlab",
+      "source": "sdks/python/apache_beam/runners/interactive/extensions/apache-beam-jupyterlab-sidepanel/pyproject.toml",
+      "scope": "runtime",
+      "group": "runtime",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "jupyterlab>=4.0.0,<5",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "jupyter_server",
+      "normalized_name": "jupyter-server",
+      "resolved_version": null,
+      "version_condition": ">=2.0.0",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/jupyter-server",
+      "source": "sdks/python/apache_beam/runners/interactive/extensions/apache-beam-jupyterlab-sidepanel/pyproject.toml",
+      "scope": "runtime",
+      "group": "runtime",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "jupyter_server>=2.0.0",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "dill",
+      "normalized_name": "dill",
+      "resolved_version": "0.4.1",
+      "version_condition": "==0.4.1",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/dill@0.4.1",
+      "source": "sdks/python/apache_beam/testing/benchmarks/cloudml/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "dill==0.4.1",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "tfx_bsl",
+      "normalized_name": "tfx-bsl",
+      "resolved_version": "1.21.0",
+      "version_condition": "==1.21.0",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/tfx-bsl@1.21.0",
+      "source": "sdks/python/apache_beam/testing/benchmarks/cloudml/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "tfx_bsl==1.21.0",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "tensorflow-transform",
+      "normalized_name": "tensorflow-transform",
+      "resolved_version": "1.21.0",
+      "version_condition": "==1.21.0",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/tensorflow-transform@1.21.0",
+      "source": "sdks/python/apache_beam/testing/benchmarks/cloudml/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "tensorflow-transform==1.21.0",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "tensorflow-metadata",
+      "normalized_name": "tensorflow-metadata",
+      "resolved_version": "1.21.0",
+      "version_condition": "==1.21.0",
+      "version_status": "confirmed",
+      "marker": null,
+      "purl": "pkg:pypi/tensorflow-metadata@1.21.0",
+      "source": "sdks/python/apache_beam/testing/benchmarks/cloudml/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "tensorflow-metadata==1.21.0",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "tensorflow",
+      "normalized_name": "tensorflow",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/tensorflow",
+      "source": "sdks/python/apache_beam/testing/benchmarks/cloudml/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "tensorflow",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "numpy",
+      "normalized_name": "numpy",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/numpy",
+      "source": "sdks/python/apache_beam/testing/benchmarks/cloudml/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "numpy",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "pyarrow",
+      "normalized_name": "pyarrow",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/pyarrow",
+      "source": "sdks/python/apache_beam/testing/benchmarks/cloudml/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "pyarrow",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "tensorflow-serving-api",
+      "normalized_name": "tensorflow-serving-api",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/tensorflow-serving-api",
+      "source": "sdks/python/apache_beam/testing/benchmarks/cloudml/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "tensorflow-serving-api",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "tf-keras",
+      "normalized_name": "tf-keras",
+      "resolved_version": null,
+      "version_condition": "",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/tf-keras",
+      "source": "sdks/python/apache_beam/testing/benchmarks/cloudml/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "tf-keras",
+      "confidence": "declaration only; not resolved closure"
+    },
+    {
+      "ecosystem": "pypi",
+      "original_name": "google-cloud-monitoring",
+      "normalized_name": "google-cloud-monitoring",
+      "resolved_version": null,
+      "version_condition": ">=2.27.0",
+      "version_status": "unresolved",
+      "marker": null,
+      "purl": "pkg:pypi/google-cloud-monitoring",
+      "source": "sdks/python/apache_beam/testing/benchmarks/wordcount/requirements.txt",
+      "scope": "requirements-file",
+      "group": "requirements-file",
+      "dependency_kind": "direct declaration; requirements may contain generated transitive pins",
+      "activation_status": "unknown",
+      "dependencies": [],
+      "evidence": "google-cloud-monitoring>=2.27.0",
+      "confidence": "declaration only; not resolved closure"
+    }
+  ],
+  "limitations": [
+    {
+      "source": ".github/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": ".test-infra/metrics/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": ".test-infra/mock-apis/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": ".test-infra/mock-apis/poetry.lock",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": ".test-infra/mock-apis/pyproject.toml",
+      "issue": "Poetry tables require independent manual review; not evaluated by this extractor"
+    },
+    {
+      "source": ".test-infra/tools/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": ".test-infra/validate-runner/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "build.gradle.kts",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "buildSrc/build.gradle.kts",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "it/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "it/cassandra/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "it/clickhouse/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "it/common/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "it/conditions/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "it/datadog/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "it/elasticsearch/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "it/google-cloud-platform/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "it/iceberg/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "it/jdbc/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "it/kafka/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "it/mongodb/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "it/neo4j/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "it/splunk/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "it/testcontainers/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "it/truthmatchers/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "learning/katas/java/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "learning/katas/kotlin/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "learning/tour-of-beam/frontend/build.gradle.kts",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "learning/tour-of-beam/terraform/build.gradle.kts",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "model/fn-execution/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "model/interactive/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "model/job-management/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "model/pipeline/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "playground/backend/build.gradle.kts",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "playground/backend/containers/go/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "playground/backend/containers/java/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "playground/backend/containers/python/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "playground/backend/containers/router/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "playground/backend/containers/scio/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "playground/build.gradle.kts",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "playground/frontend/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "playground/frontend/playground_components/build.gradle.kts",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "playground/frontend/playground_components/tools/extract_symbols_java/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "playground/kafka-emulator/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "playground/terraform/build.gradle.kts",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "plugins/beam-code-completion-plugin/build.gradle.kts",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "release/build.gradle.kts",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "release/go-licenses/go/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "release/go-licenses/java/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "release/go-licenses/py/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/core-java/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/direct-java/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/extensions-java/metrics/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/flink/1.19/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/flink/1.19/job-server/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/flink/1.19/job-server-container/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/flink/1.20/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/flink/1.20/job-server/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/flink/1.20/job-server-container/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/flink/2.0/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/flink/2.0/job-server/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/flink/2.0/job-server-container/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/flink/2.1/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/flink/2.1/job-server/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/flink/2.1/job-server-container/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/flink/2.2/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/flink/2.2/job-server/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/flink/2.2/job-server-container/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/flink/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/google-cloud-dataflow-java/arm/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/google-cloud-dataflow-java/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/google-cloud-dataflow-java/examples-streaming/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/google-cloud-dataflow-java/worker/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/google-cloud-dataflow-java/worker/jmh/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/google-cloud-dataflow-java/worker/windmill/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/java-fn-execution/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/java-job-service/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/jet/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/kafka-streams/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/kafka-streams/job-server/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/kafka-streams/measurement/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/kafka-streams/proto/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/local-java/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/portability/java/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/prism/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/prism/java/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/spark/3/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/spark/3/job-server/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/spark/3/job-server/container/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/spark/4/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/spark/4/job-server/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "runners/spark/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/go/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/go/container/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/bom/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/bom/gcp/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/build-tools/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/container/agent/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/container/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/container/distroless/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/container/distroless/java17/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/container/distroless/java21/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/container/java11/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/container/java17/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/container/java21/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/container/java25/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/core/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/core/jmh/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/expansion-service/app/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/expansion-service/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/expansion-service/container/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/arrow/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/avro/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/combiners/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/euphoria/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/google-cloud-platform-core/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/jackson/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/join-library/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/kafka-factories/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/kryo/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/ml/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/opentelemetry-gcp-auth-extension/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/ordered/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/protobuf/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/python/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/sbe/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/schemaio-expansion-service/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/sketching/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/sorter/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/sql/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/sql/delta/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/sql/expansion-service/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/sql/hcatalog/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/sql/iceberg/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/sql/jdbc/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/sql/perf-tests/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/sql/udf/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/sql/udf-test-provider/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/timeseries/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/yaml/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/extensions/zetasketch/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/harness/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/harness/jmh/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/amazon-web-services2/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/amazon-web-services2/expansion-service/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/amqp/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/arrow-flight/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/azure/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/azure-cosmos/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/bigquery-io-perf-tests/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/cassandra/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/cdap/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/clickhouse/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/common/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/components/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/contextualtextio/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/csv/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/datadog/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/debezium/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/debezium/expansion-service/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/delta/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/elasticsearch/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/elasticsearch-tests/elasticsearch-tests-7/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/elasticsearch-tests/elasticsearch-tests-8/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/elasticsearch-tests/elasticsearch-tests-9/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/elasticsearch-tests/elasticsearch-tests-common/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/expansion-service/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/file-based-io-tests/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/file-schema-transform/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/google-ads/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/google-cloud-platform/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/google-cloud-platform/expansion-service/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/hadoop-common/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/hadoop-file-system/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/hadoop-format/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/hbase/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/hcatalog/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/iceberg/bqms/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/iceberg/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/iceberg/hive/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/influxdb/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/jdbc/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/jms/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/json/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/kafka/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/kafka/jmh/build.gradle.kts",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/kafka/kafka-392/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/kafka/upgrade/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/kudu/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/messaging-expansion-service/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/mongodb/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/mqtt/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/neo4j/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/parquet/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/pulsar/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/rabbitmq/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/redis/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/rrio/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/singlestore/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/snowflake/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/snowflake/expansion-service/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/solace/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/solr/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/sparkreceiver/3/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/splunk/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/synthetic/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/thrift/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/tika/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/io/xml/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/javadoc/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/managed/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/maven-archetypes/gcp-bom-examples/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/maven-archetypes/starter/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/ml/inference/gemini/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/ml/inference/openai/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/ml/inference/remote/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/testing/expansion-service/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/testing/jpms-tests/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/testing/junit/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/testing/kafka-service/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/testing/load-tests/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/testing/nexmark/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/testing/test-utils/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/testing/tpcds/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/testing/watermarks/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/transform-service/app/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/transform-service/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/transform-service/controller-container/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/java/transform-service/launcher/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/apache_beam/testing/benchmarks/nexmark/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/apache_beam/testing/benchmarks/tpcds/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/apache_beam/testing/load_tests/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/container/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/container/distroless/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/container/distroless/py311/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/container/distroless/py312/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/container/distroless/py313/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/container/distroless/py314/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/container/ml/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/container/ml/py311/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/container/ml/py312/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/container/ml/py313/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/container/ml/py314/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/container/py311/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/container/py312/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/container/py313/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/container/py314/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/expansion-service-container/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/setup.cfg",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/setup.py",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/dataflow/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/dataflow/py311/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/dataflow/py312/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/dataflow/py313/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/dataflow/py314/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/direct/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/direct/py311/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/direct/py312/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/direct/py313/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/direct/py314/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/direct/xlang/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/portable/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/portable/py311/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/portable/py312/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/portable/py313/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/portable/py314/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/tox/py311/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/tox/py312/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/tox/py313/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/tox/py314/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/tox/pycommon/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/python/test-suites/xlang/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/rust/build.gradle.kts",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/typescript/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    },
+    {
+      "source": "sdks/typescript/container/build.gradle",
+      "issue": "Preserved independent source; reviewed resolver/lock adapter required before complete truth"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "measurement": "feasibility only; concurrent runs, uncontrolled cache, not benchmark",
+  "minimum_repetitions_for_final": 3,
+  "records": [
+    {
+      "run": "pilot-01",
+      "id": "J01",
+      "stage": "bomerang",
+      "seconds": 0.3889232000001357,
+      "exit_code": 1,
+      "error": null
+    },
+    {
+      "run": "pilot-01",
+      "id": "J01",
+      "stage": "syft",
+      "seconds": 2.1217043999999987,
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "run": "pilot-01",
+      "id": "M03",
+      "stage": "bomerang",
+      "seconds": 0.38651030000028186,
+      "exit_code": 1,
+      "error": null
+    },
+    {
+      "run": "pilot-01",
+      "id": "M03",
+      "stage": "syft",
+      "seconds": 3.042946999999913,
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "run": "pilot-01",
+      "id": "P01",
+      "stage": "bomerang",
+      "seconds": 0.3904794000000038,
+      "exit_code": 1,
+      "error": null
+    },
+    {
+      "run": "pilot-01",
+      "id": "P01",
+      "stage": "syft",
+      "seconds": 2.1688859999999295,
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "run": "pilot-02",
+      "id": "J01",
+      "stage": "bomerang-sbom-validation",
+      "seconds": 0.4938361999998051,
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "run": "pilot-02",
+      "id": "J01",
+      "stage": "bomerang-sbom",
+      "seconds": 0.2564526000001024,
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "run": "pilot-02",
+      "id": "J01",
+      "stage": "bomerang",
+      "seconds": 1.263789000000088,
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "run": "pilot-02",
+      "id": "J01",
+      "stage": "syft",
+      "seconds": 1.8680033999999068,
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "run": "pilot-02",
+      "id": "M03",
+      "stage": "bomerang-sbom-validation",
+      "seconds": 0.6694298000002163,
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "run": "pilot-02",
+      "id": "M03",
+      "stage": "bomerang-sbom",
+      "seconds": 0.2869012000001021,
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "run": "pilot-02",
+      "id": "M03",
+      "stage": "bomerang",
+      "seconds": 45.55809780000027,
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "run": "pilot-02",
+      "id": "M03",
+      "stage": "syft",
+      "seconds": 2.875608800000009,
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "run": "pilot-02",
+      "id": "P01",
+      "stage": "bomerang-sbom-validation",
+      "seconds": 0.739483399999699,
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "run": "pilot-02",
+      "id": "P01",
+      "stage": "bomerang-sbom",
+      "seconds": 0.21315119999962917,
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "run": "pilot-02",
+      "id": "P01",
+      "stage": "bomerang",
+      "seconds": 0.7395548000004055,
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "run": "pilot-02",
+      "id": "P01",
+      "stage": "syft",
+      "seconds": 1.858071800000289,
+      "exit_code": 0,
+      "error": null
+    }
+  ],
+  "failures": 3
+}

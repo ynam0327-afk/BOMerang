@@ -1,0 +1,118 @@
+{
+  "repository": "open-telemetry/opentelemetry-demo",
+  "commit": "eae3e8691a3349dee133b8754ec9a47868769e98",
+  "files": [
+    {
+      "path": "src/ad/build.gradle",
+      "bytes": 5097,
+      "sha256": "6a6f7be2f9180a72c30ec3517c39885e9d4c169ea091b42b89e0ba7671b79463"
+    },
+    {
+      "path": "src/ad/gradle.lockfile",
+      "bytes": 11299,
+      "sha256": "5a4f6797bc6266aeff07d1340b029e5addd40ce5d93d0ce20feca850dad0dfcf"
+    },
+    {
+      "path": "src/ad/settings.gradle",
+      "bytes": 123,
+      "sha256": "2b5d7fb0f5ff2aee5d719cd27f2944c69bf6838ab41db0a708f5cca101033c33"
+    },
+    {
+      "path": "src/agent/requirements.in",
+      "bytes": 632,
+      "sha256": "66db7a520580a12687ca9ac643779b399f768c5bf84e1cc602200daff5e49120"
+    },
+    {
+      "path": "src/agent/requirements.txt",
+      "bytes": 310093,
+      "sha256": "a648d93e0cacf4c0f4cf15244f389abcdbad4d10384a15a053d234e98efaa00e"
+    },
+    {
+      "path": "src/chatbot/requirements.in",
+      "bytes": 332,
+      "sha256": "30a2ff1370259243436c1f46ce0d2dd7ffd988833c43c3d3c3db636600e56dd8"
+    },
+    {
+      "path": "src/chatbot/requirements.txt",
+      "bytes": 111118,
+      "sha256": "fd2bf38f57299e8fc4e2263de97f52389cebb166723031076dda71f1bbaedadc"
+    },
+    {
+      "path": "src/fraud-detection/build.gradle.kts",
+      "bytes": 3240,
+      "sha256": "96731cca95d364ea8ea81a42f8fc3015dde9f2ad760309dadbc0e20287b75b0d"
+    },
+    {
+      "path": "src/fraud-detection/gradle.lockfile",
+      "bytes": 16665,
+      "sha256": "974d7b796bfbc41f2e150058770cd9f07e4e5d0ea7892660da382bcb63b15b51"
+    },
+    {
+      "path": "src/fraud-detection/settings.gradle.kts",
+      "bytes": 125,
+      "sha256": "b356adbea0a570b86ced6abb329393fc6b779441076b9683b4d53a1564af25f9"
+    },
+    {
+      "path": "src/load-generator/requirements.in",
+      "bytes": 525,
+      "sha256": "52a7400b9e8413276f6c2995077268045469b22760934fc2028dff141534de8b"
+    },
+    {
+      "path": "src/load-generator/requirements.txt",
+      "bytes": 100513,
+      "sha256": "5facdf1a19e1a82173572b7369f4e36d5e4ca36685db5e588d7cb45aa2df9b28"
+    },
+    {
+      "path": "src/mcp/requirements.in",
+      "bytes": 368,
+      "sha256": "c58382c2ae6cd7480fedb30adecf7b4b4fb9662112ce497653325748bdae05f5"
+    },
+    {
+      "path": "src/mcp/requirements.txt",
+      "bytes": 248196,
+      "sha256": "aa06900fb1c766a441acd00840a3656182df23866dc79f4ec7bd3d56221aaa82"
+    },
+    {
+      "path": "src/recommendation/build.gradle",
+      "bytes": 3736,
+      "sha256": "daeb07bb59d3e28abb883115261efde201fec37026ebd9e40e03e7b6b52212c9"
+    },
+    {
+      "path": "src/recommendation/gradle.lockfile",
+      "bytes": 30072,
+      "sha256": "69c0699db44c13b32bd64b4fe68763591db2400126af61436bccf4b574fe5d4e"
+    },
+    {
+      "path": "src/recommendation/settings.gradle",
+      "bytes": 135,
+      "sha256": "7df9980e2a6798d5ec8a4791ee33ada11d95e1022d22fde858667c9c8e76151f"
+    },
+    {
+      "path": "src/telemetry-docs/requirements.in",
+      "bytes": 23,
+      "sha256": "7b53cc4ef5636d2c9fbac1f7b638f5650238842348f8580c950212782bfb8ca0"
+    },
+    {
+      "path": "src/telemetry-docs/requirements.txt",
+      "bytes": 43878,
+      "sha256": "01ff46691e52d413000549c10e3b7f5e5de1c1c3202b5dc6b693d27a2c0823e6"
+    },
+    {
+      "path": "test/telemetry/requirements.in",
+      "bytes": 31,
+      "sha256": "0ab6fbb22415fdd22dafae921ffa7b8d0822e150f212427fc7ede4c3c30be2e9"
+    },
+    {
+      "path": "test/telemetry/requirements.txt",
+      "bytes": 16746,
+      "sha256": "9ee1c4e3d6b4ad27b57f4fdc8e3964b07cdfc26adaae88d1d2c8b08046e96693"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  ]
+}

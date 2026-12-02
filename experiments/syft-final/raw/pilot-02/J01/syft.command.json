@@ -1,0 +1,30 @@
+{
+  "argv": [
+    "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+    "scan",
+    "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\J01",
+    "-c",
+    "${REPO_ROOT}\\experiments\\syft-final\\raw\\pilot-02\\J01\\syft.yaml",
+    "-o",
+    "syft-json=${REPO_ROOT}\\experiments\\syft-final\\raw\\pilot-02\\J01\\syft.json",
+    "-o",
+    "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\raw\\pilot-02\\J01\\syft.cdx.json",
+    "-vv"
+  ],
+  "cwd": "${REPO_ROOT}",
+  "started_utc": "2026-12-02T05:36:32.614656+00:00",
+  "finished_utc": "2026-12-02T05:36:34.482643+00:00",
+  "seconds": 1.8680033999999068,
+  "exit_code": 0,
+  "error": null,
+  "environment_overrides": {
+    "PYTHONPATH": "${REPO_ROOT};${REPO_ROOT}\\python-security-integration",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONIOENCODING": "utf-8",
+    "SYFT_CHECK_FOR_APP_UPDATE": "false",
+    "GRYPE_DB_AUTO_UPDATE": "false",
+    "GRYPE_CHECK_FOR_APP_UPDATE": "false"
+  },
+  "network": "BOMerang may query PyPI; Java remote resolution disabled; Syft enrichment disabled",
+  "cache": "existing process/user caches; not controlled; feasibility only"
+}

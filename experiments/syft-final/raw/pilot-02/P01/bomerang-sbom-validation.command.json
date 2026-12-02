@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "${HOST_EXECUTABLE_OR_PATH}",
+    "-B",
+    "${REPO_ROOT}\\validate_cyclonedx.py",
+    "${REPO_ROOT}\\experiments\\syft-final\\raw\\pilot-02\\P01\\bomerang.cdx.json",
+    "--output",
+    "${REPO_ROOT}\\experiments\\syft-final\\raw\\pilot-02\\P01\\bomerang-validation.json"
+  ],
+  "cwd": "${REPO_ROOT}",
+  "started_utc": "2026-12-02T05:36:30.977638+00:00",
+  "finished_utc": "2026-12-02T05:36:31.717096+00:00",
+  "seconds": 0.739483399999699,
+  "exit_code": 0,
+  "error": null,
+  "environment_overrides": {
+    "PYTHONPATH": "${REPO_ROOT};${REPO_ROOT}\\python-security-integration",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONIOENCODING": "utf-8",
+    "SYFT_CHECK_FOR_APP_UPDATE": "false",
+    "GRYPE_DB_AUTO_UPDATE": "false",
+    "GRYPE_CHECK_FOR_APP_UPDATE": "false"
+  },
+  "network": "BOMerang may query PyPI; Java remote resolution disabled; Syft enrichment disabled",
+  "cache": "existing process/user caches; not controlled; feasibility only"
+}

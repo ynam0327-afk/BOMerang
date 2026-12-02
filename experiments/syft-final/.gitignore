@@ -1,0 +1,7 @@
+inputs/archives/
+inputs/sources/
+inputs/scoped/
+runs/
+__pycache__/
+scripts/__pycache__/
+*.pyc

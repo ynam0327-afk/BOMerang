@@ -1,0 +1,49 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "${HOST_EXECUTABLE_OR_PATH}",
+        "-B",
+        "experiments\\syft-final\\scripts\\test_compare.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.000s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "${HOST_EXECUTABLE_OR_PATH}",
+        "-B",
+        "experiments\\syft-final\\scripts\\test_benchmark.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.853s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "${HOST_EXECUTABLE_OR_PATH}",
+        "-B",
+        "experiments\\syft-final\\scripts\\test_publication.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "${HOST_EXECUTABLE_OR_PATH}",
+        "-B",
+        "experiments\\syft-final\\scripts\\verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "PASS: 20 pinned repositories, scope/declaration hashes, raw linkage, partial-truth guards and SHA256SUMS\n",
+      "stderr": ""
+    }
+  ],
+  "all_passed": true,
+  "unit_tests": 12,
+  "original_raw_and_fixed_input_hashes": "checked by existing verify.py",
+  "syntax": "all preparation scripts parsed",
+  "twenty_repository_full_experiment_executed": false
+}

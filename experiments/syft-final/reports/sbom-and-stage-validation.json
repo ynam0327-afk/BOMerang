@@ -1,0 +1,53 @@
+[
+  {
+    "id": "P01",
+    "syft_cdx_version": "1.7",
+    "syft_schema_validation": "N/A: output is 1.7; preserved local official schema is 1.6",
+    "syft_dependency_reference_check": {
+      "dangling": [],
+      "valid": true,
+      "coverage": "component/root dependency refs only; not full schema"
+    },
+    "dependency_seconds": 0.7395548000004055,
+    "sbom_seconds": 0.21315119999962917,
+    "bomerang_dependency_plus_sbom_seconds": 0.9527060000000347,
+    "syft_analysis_and_two_serializations_seconds": 1.858071800000289,
+    "vulnerability_seconds": null,
+    "repetitions": 1,
+    "benchmark": false
+  },
+  {
+    "id": "J01",
+    "syft_cdx_version": "1.7",
+    "syft_schema_validation": "N/A: output is 1.7; preserved local official schema is 1.6",
+    "syft_dependency_reference_check": {
+      "dangling": [],
+      "valid": true,
+      "coverage": "component/root dependency refs only; not full schema"
+    },
+    "dependency_seconds": 1.263789000000088,
+    "sbom_seconds": 0.2564526000001024,
+    "bomerang_dependency_plus_sbom_seconds": 1.5202416000001904,
+    "syft_analysis_and_two_serializations_seconds": 1.8680033999999068,
+    "vulnerability_seconds": null,
+    "repetitions": 1,
+    "benchmark": false
+  },
+  {
+    "id": "M03",
+    "syft_cdx_version": "1.7",
+    "syft_schema_validation": "N/A: output is 1.7; preserved local official schema is 1.6",
+    "syft_dependency_reference_check": {
+      "dangling": [],
+      "valid": true,
+      "coverage": "component/root dependency refs only; not full schema"
+    },
+    "dependency_seconds": 45.55809780000027,
+    "sbom_seconds": 0.2869012000001021,
+    "bomerang_dependency_plus_sbom_seconds": 45.84499900000037,
+    "syft_analysis_and_two_serializations_seconds": 2.875608800000009,
+    "vulnerability_seconds": null,
+    "repetitions": 1,
+    "benchmark": false
+  }
+]

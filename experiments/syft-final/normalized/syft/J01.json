@@ -1,0 +1,3461 @@
+{
+  "id": "J01",
+  "raw_path": "raw/pilot-02/J01/syft.json",
+  "raw_sha256": "4b7ba9079c8a3af88ad1e3b1801e14203f1b5d8b5ac85e4ee4abddd9a868f463",
+  "packages": [
+    {
+      "ecosystem": "github",
+      "original_name": "actions/checkout",
+      "normalized_name": "actions/checkout",
+      "resolved_version": "v7.0.1",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:github/actions/checkout@v7.0.1",
+      "canonical_purl": null,
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/.github/workflows/deploy-and-test-cluster.yml",
+          "accessPath": "/.github/workflows/deploy-and-test-cluster.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "85c193e3d2e6b041",
+        "name": "actions/checkout",
+        "version": "v7.0.1",
+        "type": "github-action",
+        "foundBy": "github-actions-usage-cataloger",
+        "locations": [
+          {
+            "path": "/.github/workflows/deploy-and-test-cluster.yml",
+            "accessPath": "/.github/workflows/deploy-and-test-cluster.yml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v7.0.1:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:github/actions/checkout@v7.0.1",
+        "metadataType": "github-actions-use-statement",
+        "metadata": {
+          "value": "actions/checkout@v7.0.1"
+        }
+      }
+    },
+    {
+      "ecosystem": "github",
+      "original_name": "actions/checkout",
+      "normalized_name": "actions/checkout",
+      "resolved_version": "v7.0.1",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:github/actions/checkout@v7.0.1",
+      "canonical_purl": null,
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/.github/workflows/gradle-build.yml",
+          "accessPath": "/.github/workflows/gradle-build.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "ff8ba1dd55ca2b20",
+        "name": "actions/checkout",
+        "version": "v7.0.1",
+        "type": "github-action",
+        "foundBy": "github-actions-usage-cataloger",
+        "locations": [
+          {
+            "path": "/.github/workflows/gradle-build.yml",
+            "accessPath": "/.github/workflows/gradle-build.yml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v7.0.1:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:github/actions/checkout@v7.0.1",
+        "metadataType": "github-actions-use-statement",
+        "metadata": {
+          "value": "actions/checkout@v7.0.1"
+        }
+      }
+    },
+    {
+      "ecosystem": "github",
+      "original_name": "actions/checkout",
+      "normalized_name": "actions/checkout",
+      "resolved_version": "v7.0.1",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:github/actions/checkout@v7.0.1",
+      "canonical_purl": null,
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/.github/workflows/maven-build.yml",
+          "accessPath": "/.github/workflows/maven-build.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "c421cc7bc4f8e4bf",
+        "name": "actions/checkout",
+        "version": "v7.0.1",
+        "type": "github-action",
+        "foundBy": "github-actions-usage-cataloger",
+        "locations": [
+          {
+            "path": "/.github/workflows/maven-build.yml",
+            "accessPath": "/.github/workflows/maven-build.yml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v7.0.1:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:github/actions/checkout@v7.0.1",
+        "metadataType": "github-actions-use-statement",
+        "metadata": {
+          "value": "actions/checkout@v7.0.1"
+        }
+      }
+    },
+    {
+      "ecosystem": "github",
+      "original_name": "actions/setup-java",
+      "normalized_name": "actions/setup-java",
+      "resolved_version": "v6.3.0",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:github/actions/setup-java@v6.3.0",
+      "canonical_purl": null,
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/.github/workflows/gradle-build.yml",
+          "accessPath": "/.github/workflows/gradle-build.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "19a8b95d11a60dd4",
+        "name": "actions/setup-java",
+        "version": "v6.3.0",
+        "type": "github-action",
+        "foundBy": "github-actions-usage-cataloger",
+        "locations": [
+          {
+            "path": "/.github/workflows/gradle-build.yml",
+            "accessPath": "/.github/workflows/gradle-build.yml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:actions\\/setup-java:actions\\/setup-java:v6.3.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:actions\\/setup-java:actions\\/setup_java:v6.3.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:actions\\/setup_java:actions\\/setup-java:v6.3.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:actions\\/setup_java:actions\\/setup_java:v6.3.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:actions\\/setup:actions\\/setup-java:v6.3.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:actions\\/setup:actions\\/setup_java:v6.3.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:github/actions/setup-java@v6.3.0",
+        "metadataType": "github-actions-use-statement",
+        "metadata": {
+          "value": "actions/setup-java@v6.3.0"
+        }
+      }
+    },
+    {
+      "ecosystem": "github",
+      "original_name": "actions/setup-java",
+      "normalized_name": "actions/setup-java",
+      "resolved_version": "v6.3.0",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:github/actions/setup-java@v6.3.0",
+      "canonical_purl": null,
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/.github/workflows/maven-build.yml",
+          "accessPath": "/.github/workflows/maven-build.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "7f0994e7729df618",
+        "name": "actions/setup-java",
+        "version": "v6.3.0",
+        "type": "github-action",
+        "foundBy": "github-actions-usage-cataloger",
+        "locations": [
+          {
+            "path": "/.github/workflows/maven-build.yml",
+            "accessPath": "/.github/workflows/maven-build.yml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:actions\\/setup-java:actions\\/setup-java:v6.3.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:actions\\/setup-java:actions\\/setup_java:v6.3.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:actions\\/setup_java:actions\\/setup-java:v6.3.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:actions\\/setup_java:actions\\/setup_java:v6.3.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:actions\\/setup:actions\\/setup-java:v6.3.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:actions\\/setup:actions\\/setup_java:v6.3.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:github/actions/setup-java@v6.3.0",
+        "metadataType": "github-actions-use-statement",
+        "metadata": {
+          "value": "actions/setup-java@v6.3.0"
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "bootstrap",
+      "normalized_name": "org.webjars.npm:bootstrap",
+      "resolved_version": "5.3.9",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.webjars.npm/bootstrap@5.3.9",
+      "canonical_purl": "pkg:maven/org.webjars.npm/bootstrap@5.3.9",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "a1f1226a7390e81c",
+        "name": "bootstrap",
+        "version": "5.3.9",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:org.webjars.npm:bootstrap:5.3.9:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:bootstrap:bootstrap:5.3.9:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:webjars:bootstrap:5.3.9:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:npm:bootstrap:5.3.9:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.webjars.npm/bootstrap@5.3.9",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "org.webjars.npm",
+            "artifactId": "bootstrap",
+            "version": "",
+            "scope": "runtime"
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "cache-api",
+      "normalized_name": "javax.cache:cache-api",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/javax.cache/cache-api",
+      "canonical_purl": "pkg:maven/javax.cache/cache-api@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "e9706a4bee8eff75",
+        "name": "cache-api",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:cache-api:cache-api:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:cache-api:cache_api:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:cache_api:cache-api:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:cache_api:cache_api:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:cache:cache-api:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:cache:cache_api:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/javax.cache/cache-api",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "javax.cache",
+            "artifactId": "cache-api",
+            "version": ""
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "caffeine",
+      "normalized_name": "com.github.ben-manes.caffeine:caffeine",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/com.github.ben-manes.caffeine/caffeine",
+      "canonical_purl": "pkg:maven/com.github.ben-manes.caffeine/caffeine@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "177032c8bb86d9a5",
+        "name": "caffeine",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:com.github.ben-manes.caffeine:caffeine:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:ben-manes:caffeine:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:ben_manes:caffeine:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:caffeine:caffeine:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:github:caffeine:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:ben:caffeine:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/com.github.ben-manes.caffeine/caffeine",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "com.github.ben-manes.caffeine",
+            "artifactId": "caffeine",
+            "version": "",
+            "scope": "runtime"
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "font-awesome",
+      "normalized_name": "org.webjars.npm:font-awesome",
+      "resolved_version": "4.7.0",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.webjars.npm/font-awesome@4.7.0",
+      "canonical_purl": "pkg:maven/org.webjars.npm/font-awesome@4.7.0",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "47d0f2975913b0e7",
+        "name": "font-awesome",
+        "version": "4.7.0",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:org.webjars.npm:font-awesome:4.7.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.webjars.npm:font_awesome:4.7.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:font-awesome:font-awesome:4.7.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:font-awesome:font_awesome:4.7.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:font_awesome:font-awesome:4.7.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:font_awesome:font_awesome:4.7.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:webjars:font-awesome:4.7.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:webjars:font_awesome:4.7.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:font:font-awesome:4.7.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:font:font_awesome:4.7.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:npm:font-awesome:4.7.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:npm:font_awesome:4.7.0:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.webjars.npm/font-awesome@4.7.0",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "org.webjars.npm",
+            "artifactId": "font-awesome",
+            "version": "",
+            "scope": "runtime"
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "gradle-wrapper",
+      "normalized_name": "org.gradle:gradle-wrapper",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.gradle/gradle-wrapper",
+      "canonical_purl": "pkg:maven/org.gradle/gradle-wrapper@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/gradle/wrapper/gradle-wrapper.jar",
+          "accessPath": "/gradle/wrapper/gradle-wrapper.jar",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "11573284fb9b1d43",
+        "name": "gradle-wrapper",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-archive-cataloger",
+        "locations": [
+          {
+            "path": "/gradle/wrapper/gradle-wrapper.jar",
+            "accessPath": "/gradle/wrapper/gradle-wrapper.jar",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [
+          {
+            "value": "Apache-2.0",
+            "spdxExpression": "Apache-2.0",
+            "type": "concluded",
+            "urls": [],
+            "locations": [
+              {
+                "path": "/gradle/wrapper/gradle-wrapper.jar",
+                "accessPath": "/gradle/wrapper/gradle-wrapper.jar",
+                "annotations": {
+                  "evidence": "primary"
+                }
+              }
+            ]
+          }
+        ],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:gradle-wrapper:gradle-wrapper:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:gradle-wrapper:gradle_wrapper:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:gradle_wrapper:gradle-wrapper:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:gradle_wrapper:gradle_wrapper:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:gradle\\,-inc-:gradle-wrapper:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:gradle\\,-inc-:gradle_wrapper:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:gradle\\,_inc_:gradle-wrapper:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:gradle\\,_inc_:gradle_wrapper:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.gradle:gradle-wrapper:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.gradle:gradle_wrapper:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:gradle:gradle-wrapper:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:gradle:gradle_wrapper:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.gradle/gradle-wrapper",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "/gradle/wrapper/gradle-wrapper.jar",
+          "manifest": {
+            "main": [
+              {
+                "key": "Manifest-Version",
+                "value": "1.0"
+              },
+              {
+                "key": "Implementation-Title",
+                "value": "Gradle Wrapper"
+              },
+              {
+                "key": "Implementation-Vendor",
+                "value": "Gradle, Inc."
+              },
+              {
+                "key": "Implementation-Vendor-Id",
+                "value": "org.gradle"
+              },
+              {
+                "key": "SPDX-License-Identifier",
+                "value": "Apache-2.0"
+              },
+              {
+                "key": "Main-Class",
+                "value": "org.gradle.wrapper.GradleWrapperMain"
+              },
+              {
+                "key": "Enable-Native-Access",
+                "value": "ALL-UNNAMED"
+              }
+            ]
+          },
+          "digest": [
+            {
+              "algorithm": "sha1",
+              "value": "8084acf9f7d1bf86431b7b51244517415b966952"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "ecosystem": "github",
+      "original_name": "gradle/actions/setup-gradle",
+      "normalized_name": "gradle/actions",
+      "resolved_version": "v6.4.1",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:github/gradle/actions@v6.4.1#setup-gradle",
+      "canonical_purl": null,
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/.github/workflows/gradle-build.yml",
+          "accessPath": "/.github/workflows/gradle-build.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "85963c4a3da4a8f6",
+        "name": "gradle/actions/setup-gradle",
+        "version": "v6.4.1",
+        "type": "github-action",
+        "foundBy": "github-actions-usage-cataloger",
+        "locations": [
+          {
+            "path": "/.github/workflows/gradle-build.yml",
+            "accessPath": "/.github/workflows/gradle-build.yml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:gradle\\/actions\\/setup-gradle:gradle\\/actions\\/setup-gradle:v6.4.1:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:gradle\\/actions\\/setup-gradle:gradle\\/actions\\/setup_gradle:v6.4.1:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:gradle\\/actions\\/setup_gradle:gradle\\/actions\\/setup-gradle:v6.4.1:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:gradle\\/actions\\/setup_gradle:gradle\\/actions\\/setup_gradle:v6.4.1:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:gradle\\/actions\\/setup:gradle\\/actions\\/setup-gradle:v6.4.1:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:gradle\\/actions\\/setup:gradle\\/actions\\/setup_gradle:v6.4.1:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:github/gradle/actions@v6.4.1#setup-gradle",
+        "metadataType": "github-actions-use-statement",
+        "metadata": {
+          "value": "gradle/actions/setup-gradle@v6.4.1"
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "h2",
+      "normalized_name": "com.h2database:h2",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/com.h2database/h2",
+      "canonical_purl": "pkg:maven/com.h2database/h2@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "88b8a55748bd0d31",
+        "name": "h2",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:com.h2database:h2:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:h2database:h2:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:h2:h2:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/com.h2database/h2",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "com.h2database",
+            "artifactId": "h2",
+            "version": "",
+            "scope": "runtime"
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "github",
+      "original_name": "helm/kind-action",
+      "normalized_name": "helm/kind-action",
+      "resolved_version": "v1.15.2",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:github/helm/kind-action@v1.15.2",
+      "canonical_purl": null,
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/.github/workflows/deploy-and-test-cluster.yml",
+          "accessPath": "/.github/workflows/deploy-and-test-cluster.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "cc3dc8c048164411",
+        "name": "helm/kind-action",
+        "version": "v1.15.2",
+        "type": "github-action",
+        "foundBy": "github-actions-usage-cataloger",
+        "locations": [
+          {
+            "path": "/.github/workflows/deploy-and-test-cluster.yml",
+            "accessPath": "/.github/workflows/deploy-and-test-cluster.yml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:helm\\/kind-action:helm\\/kind-action:v1.15.2:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:helm\\/kind-action:helm\\/kind_action:v1.15.2:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:helm\\/kind_action:helm\\/kind-action:v1.15.2:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:helm\\/kind_action:helm\\/kind_action:v1.15.2:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:helm\\/kind:helm\\/kind-action:v1.15.2:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:helm\\/kind:helm\\/kind_action:v1.15.2:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:github/helm/kind-action@v1.15.2",
+        "metadataType": "github-actions-use-statement",
+        "metadata": {
+          "value": "helm/kind-action@v1.15.2"
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "jakarta.xml.bind-api",
+      "normalized_name": "jakarta.xml.bind:jakarta.xml.bind-api",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api",
+      "canonical_purl": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "5f7e30c9b67d0845",
+        "name": "jakarta.xml.bind-api",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:jakarta.xml.bind-api:jakarta.xml.bind-api:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:jakarta.xml.bind-api:jakarta.xml.bind_api:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:jakarta.xml.bind_api:jakarta.xml.bind-api:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:jakarta.xml.bind_api:jakarta.xml.bind_api:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:jakarta.xml.bind:jakarta.xml.bind-api:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:jakarta.xml.bind:jakarta.xml.bind_api:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "jakarta.xml.bind",
+            "artifactId": "jakarta.xml.bind-api",
+            "version": ""
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "mysql-connector-j",
+      "normalized_name": "com.mysql:mysql-connector-j",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/com.mysql/mysql-connector-j",
+      "canonical_purl": "pkg:maven/com.mysql/mysql-connector-j@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "76b77269617fbebf",
+        "name": "mysql-connector-j",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:mysql-connector-j:mysql-connector-j:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:mysql-connector-j:mysql_connector_j:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:mysql_connector_j:mysql-connector-j:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:mysql_connector_j:mysql_connector_j:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:mysql-connector:mysql-connector-j:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:mysql-connector:mysql_connector_j:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:mysql_connector:mysql-connector-j:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:mysql_connector:mysql_connector_j:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:com.mysql:mysql-connector-j:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:com.mysql:mysql_connector_j:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:mysql:mysql-connector-j:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:mysql:mysql_connector_j:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/com.mysql/mysql-connector-j",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "com.mysql",
+            "artifactId": "mysql-connector-j",
+            "version": "",
+            "scope": "runtime"
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "postgresql",
+      "normalized_name": "org.postgresql:postgresql",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.postgresql/postgresql",
+      "canonical_purl": "pkg:maven/org.postgresql/postgresql@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "f0e6eff535705a0b",
+        "name": "postgresql",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:org.postgresql:postgresql:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:postgresql:postgresql:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.postgresql/postgresql",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "org.postgresql",
+            "artifactId": "postgresql",
+            "version": "",
+            "scope": "runtime"
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "spring-boot-devtools",
+      "normalized_name": "org.springframework.boot:spring-boot-devtools",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-devtools",
+      "canonical_purl": "pkg:maven/org.springframework.boot/spring-boot-devtools@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "ef00cd5bd5f4b92b",
+        "name": "spring-boot-devtools",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring-boot-devtools:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring_boot_devtools:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-devtools:spring-boot-devtools:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-devtools:spring_boot_devtools:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_devtools:spring-boot-devtools:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_devtools:spring_boot_devtools:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring-boot-devtools:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring_boot_devtools:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring-boot-devtools:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring_boot_devtools:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring-boot-devtools:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring_boot_devtools:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring-boot-devtools:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring_boot_devtools:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring-boot-devtools:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring_boot_devtools:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.springframework.boot/spring-boot-devtools",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-devtools",
+            "version": ""
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "spring-boot-docker-compose",
+      "normalized_name": "org.springframework.boot:spring-boot-docker-compose",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-docker-compose",
+      "canonical_purl": "pkg:maven/org.springframework.boot/spring-boot-docker-compose@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "8ce547925229126f",
+        "name": "spring-boot-docker-compose",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:spring-boot-docker-compose:spring-boot-docker-compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-docker-compose:spring_boot_docker_compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_docker_compose:spring-boot-docker-compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_docker_compose:spring_boot_docker_compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring-boot-docker-compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring_boot_docker_compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-docker:spring-boot-docker-compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-docker:spring_boot_docker_compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_docker:spring-boot-docker-compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_docker:spring_boot_docker_compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring-boot-docker-compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring_boot_docker_compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring-boot-docker-compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring_boot_docker_compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring-boot-docker-compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring_boot_docker_compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring-boot-docker-compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring_boot_docker_compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring-boot-docker-compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring_boot_docker_compose:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.springframework.boot/spring-boot-docker-compose",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-docker-compose",
+            "version": "",
+            "scope": "test"
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "spring-boot-starter-actuator",
+      "normalized_name": "org.springframework.boot:spring-boot-starter-actuator",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-actuator",
+      "canonical_purl": "pkg:maven/org.springframework.boot/spring-boot-starter-actuator@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "fff10eab63843189",
+        "name": "spring-boot-starter-actuator",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-actuator:spring-boot-starter-actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-actuator:spring_boot_starter_actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_actuator:spring-boot-starter-actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_actuator:spring_boot_starter_actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring-boot-starter-actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring_boot_starter_actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter:spring-boot-starter-actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter:spring_boot_starter_actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter:spring-boot-starter-actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter:spring_boot_starter_actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring-boot-starter-actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring_boot_starter_actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring-boot-starter-actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring_boot_starter_actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring-boot-starter-actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring_boot_starter_actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring-boot-starter-actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring_boot_starter_actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring-boot-starter-actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring_boot_starter_actuator:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-actuator",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-actuator",
+            "version": ""
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "spring-boot-starter-cache",
+      "normalized_name": "org.springframework.boot:spring-boot-starter-cache",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-cache",
+      "canonical_purl": "pkg:maven/org.springframework.boot/spring-boot-starter-cache@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "f8503ce752196ede",
+        "name": "spring-boot-starter-cache",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-cache:spring-boot-starter-cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-cache:spring_boot_starter_cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_cache:spring-boot-starter-cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_cache:spring_boot_starter_cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring-boot-starter-cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring_boot_starter_cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter:spring-boot-starter-cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter:spring_boot_starter_cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter:spring-boot-starter-cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter:spring_boot_starter_cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring-boot-starter-cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring_boot_starter_cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring-boot-starter-cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring_boot_starter_cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring-boot-starter-cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring_boot_starter_cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring-boot-starter-cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring_boot_starter_cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring-boot-starter-cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring_boot_starter_cache:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-cache",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-cache",
+            "version": ""
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "spring-boot-starter-data-jpa",
+      "normalized_name": "org.springframework.boot:spring-boot-starter-data-jpa",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa",
+      "canonical_purl": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "40e02d4769062339",
+        "name": "spring-boot-starter-data-jpa",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-data-jpa:spring-boot-starter-data-jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-data-jpa:spring_boot_starter_data_jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_data_jpa:spring-boot-starter-data-jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_data_jpa:spring_boot_starter_data_jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring-boot-starter-data-jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring_boot_starter_data_jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-data:spring-boot-starter-data-jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-data:spring_boot_starter_data_jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_data:spring-boot-starter-data-jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_data:spring_boot_starter_data_jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter:spring-boot-starter-data-jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter:spring_boot_starter_data_jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter:spring-boot-starter-data-jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter:spring_boot_starter_data_jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring-boot-starter-data-jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring_boot_starter_data_jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring-boot-starter-data-jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring_boot_starter_data_jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring-boot-starter-data-jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring_boot_starter_data_jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring-boot-starter-data-jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring_boot_starter_data_jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring-boot-starter-data-jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring_boot_starter_data_jpa:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-data-jpa",
+            "version": ""
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "spring-boot-starter-data-jpa-test",
+      "normalized_name": "org.springframework.boot:spring-boot-starter-data-jpa-test",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa-test",
+      "canonical_purl": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa-test@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "a72c0e7d1b61205f",
+        "name": "spring-boot-starter-data-jpa-test",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-data-jpa-test:spring-boot-starter-data-jpa-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-data-jpa-test:spring_boot_starter_data_jpa_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_data_jpa_test:spring-boot-starter-data-jpa-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_data_jpa_test:spring_boot_starter_data_jpa_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-data-jpa:spring-boot-starter-data-jpa-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-data-jpa:spring_boot_starter_data_jpa_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_data_jpa:spring-boot-starter-data-jpa-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_data_jpa:spring_boot_starter_data_jpa_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring-boot-starter-data-jpa-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring_boot_starter_data_jpa_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-data:spring-boot-starter-data-jpa-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-data:spring_boot_starter_data_jpa_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_data:spring-boot-starter-data-jpa-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_data:spring_boot_starter_data_jpa_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter:spring-boot-starter-data-jpa-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter:spring_boot_starter_data_jpa_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter:spring-boot-starter-data-jpa-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter:spring_boot_starter_data_jpa_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring-boot-starter-data-jpa-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring_boot_starter_data_jpa_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring-boot-starter-data-jpa-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring_boot_starter_data_jpa_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring-boot-starter-data-jpa-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring_boot_starter_data_jpa_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring-boot-starter-data-jpa-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring_boot_starter_data_jpa_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring-boot-starter-data-jpa-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring_boot_starter_data_jpa_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa-test",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-data-jpa-test",
+            "version": "",
+            "scope": "test"
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "spring-boot-starter-thymeleaf",
+      "normalized_name": "org.springframework.boot:spring-boot-starter-thymeleaf",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-thymeleaf",
+      "canonical_purl": "pkg:maven/org.springframework.boot/spring-boot-starter-thymeleaf@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "70e0605e9e655f9b",
+        "name": "spring-boot-starter-thymeleaf",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-thymeleaf:spring-boot-starter-thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-thymeleaf:spring_boot_starter_thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_thymeleaf:spring-boot-starter-thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_thymeleaf:spring_boot_starter_thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring-boot-starter-thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring_boot_starter_thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter:spring-boot-starter-thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter:spring_boot_starter_thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter:spring-boot-starter-thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter:spring_boot_starter_thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring-boot-starter-thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring_boot_starter_thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring-boot-starter-thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring_boot_starter_thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring-boot-starter-thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring_boot_starter_thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring-boot-starter-thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring_boot_starter_thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring-boot-starter-thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring_boot_starter_thymeleaf:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-thymeleaf",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-thymeleaf",
+            "version": ""
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "spring-boot-starter-validation",
+      "normalized_name": "org.springframework.boot:spring-boot-starter-validation",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-validation",
+      "canonical_purl": "pkg:maven/org.springframework.boot/spring-boot-starter-validation@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "477e6389bc66c591",
+        "name": "spring-boot-starter-validation",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-validation:spring-boot-starter-validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-validation:spring_boot_starter_validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_validation:spring-boot-starter-validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_validation:spring_boot_starter_validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring-boot-starter-validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring_boot_starter_validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter:spring-boot-starter-validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter:spring_boot_starter_validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter:spring-boot-starter-validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter:spring_boot_starter_validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring-boot-starter-validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring_boot_starter_validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring-boot-starter-validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring_boot_starter_validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring-boot-starter-validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring_boot_starter_validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring-boot-starter-validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring_boot_starter_validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring-boot-starter-validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring_boot_starter_validation:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-validation",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": ""
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "spring-boot-starter-webmvc",
+      "normalized_name": "org.springframework.boot:spring-boot-starter-webmvc",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc",
+      "canonical_purl": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "dd39d721b8c28acc",
+        "name": "spring-boot-starter-webmvc",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-webmvc:spring-boot-starter-webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-webmvc:spring_boot_starter_webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_webmvc:spring-boot-starter-webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_webmvc:spring_boot_starter_webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring-boot-starter-webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring_boot_starter_webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter:spring-boot-starter-webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter:spring_boot_starter_webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter:spring-boot-starter-webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter:spring_boot_starter_webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring-boot-starter-webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring_boot_starter_webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring-boot-starter-webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring_boot_starter_webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring-boot-starter-webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring_boot_starter_webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring-boot-starter-webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring_boot_starter_webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring-boot-starter-webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring_boot_starter_webmvc:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": ""
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "spring-boot-starter-webmvc-test",
+      "normalized_name": "org.springframework.boot:spring-boot-starter-webmvc-test",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc-test",
+      "canonical_purl": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc-test@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "7cf6486e4116ce35",
+        "name": "spring-boot-starter-webmvc-test",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-webmvc-test:spring-boot-starter-webmvc-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-webmvc-test:spring_boot_starter_webmvc_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_webmvc_test:spring-boot-starter-webmvc-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_webmvc_test:spring_boot_starter_webmvc_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-webmvc:spring-boot-starter-webmvc-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter-webmvc:spring_boot_starter_webmvc_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_webmvc:spring-boot-starter-webmvc-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter_webmvc:spring_boot_starter_webmvc_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring-boot-starter-webmvc-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring_boot_starter_webmvc_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter:spring-boot-starter-webmvc-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-starter:spring_boot_starter_webmvc_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter:spring-boot-starter-webmvc-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_starter:spring_boot_starter_webmvc_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring-boot-starter-webmvc-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring_boot_starter_webmvc_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring-boot-starter-webmvc-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring_boot_starter_webmvc_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring-boot-starter-webmvc-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring_boot_starter_webmvc_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring-boot-starter-webmvc-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring_boot_starter_webmvc_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring-boot-starter-webmvc-test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring_boot_starter_webmvc_test:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc-test",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": "",
+            "scope": "test"
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "spring-boot-testcontainers",
+      "normalized_name": "org.springframework.boot:spring-boot-testcontainers",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-testcontainers",
+      "canonical_purl": "pkg:maven/org.springframework.boot/spring-boot-testcontainers@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "280a8267a351ec72",
+        "name": "spring-boot-testcontainers",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:spring-boot-testcontainers:spring-boot-testcontainers:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot-testcontainers:spring_boot_testcontainers:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_testcontainers:spring-boot-testcontainers:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot_testcontainers:spring_boot_testcontainers:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring-boot-testcontainers:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring_boot_testcontainers:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring-boot-testcontainers:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring_boot_testcontainers:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring-boot-testcontainers:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-boot:spring_boot_testcontainers:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring-boot-testcontainers:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_boot:spring_boot_testcontainers:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring-boot-testcontainers:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring_boot_testcontainers:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring-boot-testcontainers:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring_boot_testcontainers:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.springframework.boot/spring-boot-testcontainers",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-testcontainers",
+            "version": "",
+            "scope": "test"
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "spring-petclinic",
+      "normalized_name": "org.springframework.samples:spring-petclinic",
+      "resolved_version": "4.0.0-SNAPSHOT",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.springframework.samples/spring-petclinic@4.0.0-SNAPSHOT",
+      "canonical_purl": "pkg:maven/org.springframework.samples/spring-petclinic@4.0.0-SNAPSHOT",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "2ff1fe758cf46ed9",
+        "name": "spring-petclinic",
+        "version": "4.0.0-SNAPSHOT",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [
+          {
+            "value": "Apache License, Version 2.0",
+            "spdxExpression": "",
+            "type": "declared",
+            "urls": [
+              "https://www.apache.org/licenses/LICENSE-2.0"
+            ],
+            "locations": [
+              {
+                "path": "/pom.xml",
+                "accessPath": "/pom.xml",
+                "annotations": {
+                  "evidence": "primary"
+                }
+              }
+            ]
+          }
+        ],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:org.springframework.samples:spring-petclinic:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.samples:spring_petclinic:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring-petclinic:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:spring_petclinic:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.samples:samples:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-petclinic:spring-petclinic:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-petclinic:spring_petclinic:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_petclinic:spring-petclinic:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_petclinic:spring_petclinic:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:samples:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.samples:boot:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring-petclinic:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:spring_petclinic:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.springframework.boot:boot:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:samples:spring-petclinic:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:samples:spring_petclinic:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-petclinic:samples:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_petclinic:samples:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring-petclinic:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:spring_petclinic:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:samples:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring-petclinic:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:spring_petclinic:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring-petclinic:boot:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring_petclinic:boot:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:springframework:boot:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:samples:samples:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:samples:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:samples:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:samples:boot:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:spring:boot:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:boot:boot:4.0.0-SNAPSHOT:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.springframework.samples/spring-petclinic@4.0.0-SNAPSHOT",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProject": {
+            "path": "",
+            "parent": {
+              "groupId": "org.springframework.boot",
+              "artifactId": "spring-boot-starter-parent",
+              "version": "4.2.0"
+            },
+            "groupId": "org.springframework.samples",
+            "artifactId": "spring-petclinic",
+            "version": "4.0.0-SNAPSHOT",
+            "name": "petclinic"
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "testcontainers-junit-jupiter",
+      "normalized_name": "org.testcontainers:testcontainers-junit-jupiter",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.testcontainers/testcontainers-junit-jupiter",
+      "canonical_purl": "pkg:maven/org.testcontainers/testcontainers-junit-jupiter@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "823b24e56ccf749c",
+        "name": "testcontainers-junit-jupiter",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:testcontainers-junit-jupiter:testcontainers-junit-jupiter:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:testcontainers-junit-jupiter:testcontainers_junit_jupiter:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:testcontainers_junit_jupiter:testcontainers-junit-jupiter:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:testcontainers_junit_jupiter:testcontainers_junit_jupiter:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:testcontainers-junit:testcontainers-junit-jupiter:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:testcontainers-junit:testcontainers_junit_jupiter:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:testcontainers_junit:testcontainers-junit-jupiter:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:testcontainers_junit:testcontainers_junit_jupiter:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.testcontainers:testcontainers-junit-jupiter:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.testcontainers:testcontainers_junit_jupiter:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:testcontainers:testcontainers-junit-jupiter:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:testcontainers:testcontainers_junit_jupiter:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.testcontainers/testcontainers-junit-jupiter",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "org.testcontainers",
+            "artifactId": "testcontainers-junit-jupiter",
+            "version": "",
+            "scope": "test"
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "testcontainers-mysql",
+      "normalized_name": "org.testcontainers:testcontainers-mysql",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.testcontainers/testcontainers-mysql",
+      "canonical_purl": "pkg:maven/org.testcontainers/testcontainers-mysql@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "f5e0fca6715a7a99",
+        "name": "testcontainers-mysql",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:testcontainers-mysql:testcontainers-mysql:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:testcontainers-mysql:testcontainers_mysql:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:testcontainers_mysql:testcontainers-mysql:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:testcontainers_mysql:testcontainers_mysql:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.testcontainers:testcontainers-mysql:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.testcontainers:testcontainers_mysql:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:testcontainers:testcontainers-mysql:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:testcontainers:testcontainers_mysql:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.testcontainers/testcontainers-mysql",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "org.testcontainers",
+            "artifactId": "testcontainers-mysql",
+            "version": "",
+            "scope": "test"
+          }
+        }
+      }
+    },
+    {
+      "ecosystem": "maven",
+      "original_name": "webjars-locator-lite",
+      "normalized_name": "org.webjars:webjars-locator-lite",
+      "resolved_version": "UNKNOWN",
+      "declared_version": null,
+      "version_status": "inferred",
+      "purl": "pkg:maven/org.webjars/webjars-locator-lite",
+      "canonical_purl": "pkg:maven/org.webjars/webjars-locator-lite@UNKNOWN",
+      "layer": "artifact",
+      "activation_status": "unknown",
+      "dependency_kind": "unknown",
+      "depth": null,
+      "scope": null,
+      "scopes": [],
+      "optional": null,
+      "source_files": [
+        {
+          "path": "/pom.xml",
+          "accessPath": "/pom.xml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "version_evidence": null,
+      "dependencies": [],
+      "tool": "syft",
+      "raw_record": {
+        "id": "ad879bb5bcbe3072",
+        "name": "webjars-locator-lite",
+        "version": "UNKNOWN",
+        "type": "java-archive",
+        "foundBy": "java-pom-cataloger",
+        "locations": [
+          {
+            "path": "/pom.xml",
+            "accessPath": "/pom.xml",
+            "annotations": {
+              "evidence": "primary"
+            }
+          }
+        ],
+        "licenses": [],
+        "language": "java",
+        "cpes": [
+          {
+            "cpe": "cpe:2.3:a:webjars-locator-lite:webjars-locator-lite:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:webjars-locator-lite:webjars_locator_lite:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:webjars_locator_lite:webjars-locator-lite:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:webjars_locator_lite:webjars_locator_lite:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:webjars-locator:webjars-locator-lite:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:webjars-locator:webjars_locator_lite:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:webjars_locator:webjars-locator-lite:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:webjars_locator:webjars_locator_lite:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.webjars:webjars-locator-lite:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:org.webjars:webjars_locator_lite:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:webjars:webjars-locator-lite:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          },
+          {
+            "cpe": "cpe:2.3:a:webjars:webjars_locator_lite:*:*:*:*:*:*:*:*",
+            "source": "syft-generated"
+          }
+        ],
+        "purl": "pkg:maven/org.webjars/webjars-locator-lite",
+        "metadataType": "java-archive",
+        "metadata": {
+          "virtualPath": "",
+          "pomProperties": {
+            "path": "",
+            "name": "",
+            "groupId": "org.webjars",
+            "artifactId": "webjars-locator-lite",
+            "version": "",
+            "scope": "runtime"
+          }
+        }
+      }
+    }
+  ],
+  "source_raw_sha256": "6170a84319ec72e087d68b2efac39916e9e6e3ba878747d43815fc1f53158922"
+}

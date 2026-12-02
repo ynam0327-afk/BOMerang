@@ -1,0 +1,41 @@
+# 20개 독립 정답 확보 계획
+
+고정 입력의 원문을 정적으로 조사했다. 기존 ground-truth는 선언의 일부만 추출했으며 complete=false이다. 아래 pin 행 수는 중복 모듈/환경을 포함한 literal 선언 행 수이며 고유 설치 패키지 수가 아니다. lock 원문 보유와 lock 검증 완료를 구분한다. 외부 resolver/build/설치는 이번 작업에서 실행하지 않았다.
+
+|ID / 저장소|확보 범위·선언 상태|확정 버전|전이 정답·필요 도구|실행 환경·기술 제약|외부 실행 필요|
+|---|---|---|---|---|---|
+|P01 pallets/flask|부분 확보 (32행); 후보 lock 원문 보유; 정답으로 검증되지 않음|선언 literal pin 0행; 전체 설치 확정 버전 미확보|조건부 가능; uv export/lock inspection + wheel METADATA|requires-python = ">=3.9"; uv.lock 전체 관찰과 marker/extras별 선택; pyproject의 범위 선언을 설치 버전으로 간주하지 않음|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|P02 encode/httpx|부분 확보 (28행); 완전 lock 없음; 생성 requirements pin은 별도 검토|선언 literal pin 16행; 전체 설치 확정 버전 미확보|조건부 가능; pip wheel-only dry-run/report; optional extras separately|requires-python = ">=3.8"; requirements는 도구/개발 pin과 runtime 선언을 분리; runtime 범위 버전은 독립 resolver 필요|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|P03 psf/requests|부분 확보 (6행); 완전 lock 없음; 생성 requirements pin은 별도 검토|선언 literal pin 1행; 전체 설치 확정 버전 미확보|조건부 가능; static setup.py review + pip wheel-only dry-run/report|python_requires=">=3.8",; 동적 setup.py 실행 금지; runtime range와 requirements-dev pin 구분|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|P04 python-poetry/poetry|부분 확보 (34행); 후보 lock 원문 보유; 정답으로 검증되지 않음|선언 literal pin 1행; 전체 설치 확정 버전 미확보|조건부 가능; Poetry lock inspection/show/export + wheel METADATA|requires-python = ">=3.11"; Poetry 자체 프로젝트와 fixture 분리; multiple dependency groups/markers|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|P05 pypa/pipenv|부분 확보 (19행); 후보 lock 원문 보유; 정답으로 검증되지 않음|선언 literal pin 1행; 전체 설치 확정 버전 미확보|조건부 가능; Pipenv/Pipfile.lock and pylock static review|requires-python = ">=3.11"; 동일 프로젝트 다중 lock 충돌·source·marker 검토; vendor/self metadata 구분|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|J01 spring-projects/spring-petclinic|부분 확보 (22행); 완전 lock 없음; 생성 requirements pin은 별도 검토|선언 literal pin 0행; 전체 설치 확정 버전 미확보|조건부 가능; Maven dependency tree/effective POM; Gradle separately|<java.version>17</java.version>; Boot parent/BOM 관리 버전, DB profile; Maven과 Gradle 결과를 별도 환경으로 취급|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|J02 apache/commons-lang|부분 확보 (7행); 완전 lock 없음; 생성 requirements pin은 별도 검토|선언 literal pin 1행; 전체 설치 확정 버전 미확보|조건부 가능; Maven dependency tree/effective POM|<maven.compiler.source>1.8</maven.compiler.source>; parent·profile과 optional/test/provided scope를 구분|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|J03 google/guava|부분 확보 (57행); 완전 lock 없음; 생성 requirements pin은 별도 검토|선언 literal pin 0행; 전체 설치 확정 버전 미확보|조건부 가능; Maven reactor tree/effective POM|하위 모듈/빌드 도구 선언 검토 후 JDK/Python 선택; JRE/Android 트리를 구분; reactor local artifacts·dependencyManagement 필요|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|J04 square/retrofit|미확보: 원문 보유, 독립 동적 DSL 검토 필요 (0행); 완전 lock 없음; 생성 requirements pin은 별도 검토|선언 literal pin 0행; 전체 설치 확정 버전 미확보|조건부 가능; Gradle dependencies/dependencyInsight|하위 모듈/빌드 도구 선언 검토 후 JDK/Python 선택; 동적 Groovy·version property·Android·buildSrc·다중 configuration; 정답 JSON extractor 추가 필요|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|J05 spring-projects/spring-security|미확보: 원문 보유, 독립 동적 DSL 검토 필요 (0행); 완전 lock 없음; 생성 requirements pin은 별도 검토|선언 literal pin 0행; 전체 설치 확정 버전 미확보|조건부 가능; Gradle dependencies/dependencyInsight|하위 모듈/빌드 도구 선언 검토 후 JDK/Python 선택; BOM·version catalog·buildSrc·통합시험 모듈·configuration별 정답 필요|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|M01 apache/flink|부분 확보 (1271행); 완전 lock 없음; 생성 requirements pin은 별도 검토|선언 literal pin 46행; 전체 설치 확정 버전 미확보|조건부 가능; Maven + static Python setup.py + wheel-only resolver|python_requires='>=3.9',; python_requires='>=3.9',; <target.java.version>@target.java.version@</target.java.version>; PyFlink setup.py 동적 변수와 내부 flink-libraries; 다중 Java module/profile, native/OS wheel 제약|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|M02 apache/beam|부분 확보 (74행); 후보 lock 원문 보유; 정답으로 검증되지 않음|선언 literal pin 26행; 전체 설치 확정 버전 미확보|조건부 가능; Gradle + static Python setup.py + wheel-only resolver|requires-python = ">=3.9"; python_requires = '>=3.11'; python_requires=python_requires,; Beam Python extras·native wheel·cross-language artifact와 Java configuration을 분리|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|M03 GoogleCloudPlatform/microservices-demo|부분 확보 (210행); 완전 lock 없음; 생성 requirements pin은 별도 검토|선언 literal pin 210행; 전체 설치 확정 버전 미확보|조건부 가능; Gradle + per-service pip wheel-only dry-run/report|하위 모듈/빌드 도구 선언 검토 후 JDK/Python 선택; 해시가 있는 생성 requirements는 서비스별 lock 성격의 증거; 서비스 간 버전 합집합은 설치 정답 아님|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|M04 open-telemetry/opentelemetry-demo|부분 확보 (559행); 후보 lock 원문 보유; 정답으로 검증되지 않음|선언 literal pin 557행; 전체 설치 확정 버전 미확보|조건부 가능; Gradle/Kotlin DSL + per-service Python requirements|하위 모듈/빌드 도구 선언 검토 후 JDK/Python 선택; 서비스별 pin·hash·requirements.in 관계; Java BOM/Gradle lock은 각 configuration별 검증|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|M05 apache/sedona|부분 확보 (263행); 완전 lock 없음; 생성 requirements pin은 별도 검토|선언 literal pin 41행; 전체 설치 확정 버전 미확보|조건부 가능; Maven + Python pyproject resolver|<java.version>11</java.version>; <maven.compiler.source>${java.version}</maven.compiler.source>; requires-python = ">=3.8"; Spark/Flink/Snowflake variant와 platform/native wheel·extras 구분|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|M06 apache/flink-statefun|부분 확보 (141행); 완전 lock 없음; 생성 requirements pin은 별도 검토|선언 literal pin 8행; 전체 설치 확정 버전 미확보|조건부 가능; Maven + static statefun Python setup.py resolver|<java.version>1.8</java.version>; python_requires='>=3.8',; 오래된 Java 8/Python SDK·protobuf <4 호환 wheel; E2E와 제품 SDK 분리|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|M07 apache/spark|부분 확보 (973행); 완전 lock 없음; 생성 requirements pin은 별도 검토|선언 literal pin 50행; 전체 설치 확정 버전 미확보|조건부 가능; Maven reactor + packaging별 Python resolver|<java.version>21</java.version>; <maven.compiler.release>${java.version}</maven.compiler.release>; python_requires=">=3.11",; Java 21 선언; classic/connect/client 패키지를 구분, 대규모 reactor·OS/ABI 제약|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|M08 feast-dev/feast|부분 확보 (242행); 완전 lock 없음; 생성 requirements pin은 별도 검토|선언 literal pin 44행; 전체 설치 확정 버전 미확보|조건부 가능; Maven java reactor + Python pyproject resolver|<maven.compiler.source>11</maven.compiler.source>; requires-python = ">=3.11.0"; Feast extras/provider별 종속성이 크게 다름; runtime server와 SDK 환경 분리|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|M09 datahub-project/datahub|부분 확보 (1444행); 후보 lock 원문 보유; 정답으로 검증되지 않음|선언 literal pin 152행; 전체 설치 확정 버전 미확보|조건부 가능; Gradle lock/configuration + uv lock + Python module resolver|python_requires=">=3.10",; python_requires=">=3.9",; python_requires=">=3.10",; 다중 ingestion plugin/extra, 내부 project artifact, lock workspace/source·marker 검증|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+|M10 open-metadata/OpenMetadata|부분 확보 (370행); 후보 lock 원문 보유; 정답으로 검증되지 않음|선언 literal pin 108행; 전체 설치 확정 버전 미확보|조건부 가능; Maven + ingestion/airflow uv lock inspector|requires-python = ">=3.10"; requires-python = ">=3.10"; <java.version>21</java.version>; ingestion/Airflow 환경·extras를 분리; native wheels와 내부 artifact·parent/BOM|정적 조사 불필요 / 완전 환경 해석 별도 승인 필요|
+
+## 단계와 승인 경계
+
+1. 선언 기반: 원문·SHA·조건·marker·scope·group·직접/전이 unknown을 독립 검토한다. setup.py는 AST/수기 검토하며 실행하지 않는다. Maven dependencyManagement는 실제 의존성으로 세지 않는다.
+2. Lock 기반: lock별 source/marker/workspace/group/정합성을 확인하고 전체 관찰과 선택된 환경의 활성 집합을 분리한다. 여러 lock 형식을 합쳐 확정 정답으로 만들지 않는다.
+3. 환경별 해석: 모듈과 OS/architecture/Python/JDK/profile/configuration을 고정한 후 격리된 비밀정보 없는 환경에서 승인된 명령만 실행한다. 내부 project artifact가 먼저 필요한 reactor는 별도 빌드 승인까지 대기한다.
+
+후보 명령은 계획이며 실행하지 않았다. Maven plugin·Gradle wrapper/plugin 및 Python build backend는 코드를 실행할 수 있다. Python은 wheel-only metadata/report를 우선 검토하고 sdist만 가능한 경우 추가 승인 없이는 중단한다.
+
+- Maven: `mvn dependency:tree -DoutputType=json -DoutputFile=resolved-tree.json` (실행 전 plugin 버전·모듈·profile 고정). [공식 문서](https://maven.apache.org/plugins/maven-dependency-plugin/tree-mojo.html).
+- Gradle: `gradle :MODULE:dependencies --configuration runtimeClasspath` (MODULE/configuration은 실제 프로젝트별 선택, wrapper·plugin 버전 검토 후). [공식 문서](https://docs.gradle.org/current/userguide/viewing_debugging_dependencies.html).
+- uv: `uv export --locked --format requirements-txt --no-emit-project` (uv 버전·extras/groups 사전 고정). [공식 문서](https://docs.astral.sh/uv/reference/cli/).
+- Poetry: `poetry show --tree`, lock inspection, 승인된 버전의 export 기능 검토. [공식 CLI 문서](https://github.com/python-poetry/poetry/blob/main/docs/cli.md).
+
+전체 정답이 불완전하므로 전체 누락률·Precision/Recall/F1은 N/A다. 선언 범위만 평가하더라도 두 도구의 결과를 동일한 선언 범위로 투영할 독립 근거와 범위 승인이 먼저 필요하다.

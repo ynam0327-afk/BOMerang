@@ -1,0 +1,118 @@
+{
+  "repository": "open-metadata/OpenMetadata",
+  "commit": "a547f11699f4ab7e66ea27b27647529a78a77a97",
+  "files": [
+    {
+      "path": "common/pom.xml",
+      "bytes": 3496,
+      "sha256": "b58dc07978ffead99b705e2ee7ea71b617b4c82b153b5c35fa336d8a7ad9fb13"
+    },
+    {
+      "path": "ingestion/pyproject.toml",
+      "bytes": 20977,
+      "sha256": "aee02d65d71f0a0ffd1113771b3e8bf6c621f152ce4d5284c2725aa9d90677e6"
+    },
+    {
+      "path": "ingestion/setup.py",
+      "bytes": 28427,
+      "sha256": "804168804d0a27835e9eba364d1f960f0048bef2bf3341f8a6e7fbf6bcd6a62c"
+    },
+    {
+      "path": "ingestion/uv.lock",
+      "bytes": 3021344,
+      "sha256": "4e7f6aab6abb45b26024b392eba6a866c81c9e688819e7a8b17e7ab341d2e09d"
+    },
+    {
+      "path": "openmetadata-airflow-apis/pyproject.toml",
+      "bytes": 1966,
+      "sha256": "273bb4a9ef405315a01d06b22bf3c41838c953ee020f0389791c2befbcae1a0d"
+    },
+    {
+      "path": "openmetadata-airflow-apis/uv.lock",
+      "bytes": 1849192,
+      "sha256": "e9dc4d3dfec195c7278008a095699ae611b5ffb04e14feda562721c6fb61a71c"
+    },
+    {
+      "path": "openmetadata-clients/openmetadata-java-client/pom.xml",
+      "bytes": 9684,
+      "sha256": "a9a335648dbfc122b3f8d544bbbd623a56ac0e923ef2c18a66556042b1dd1c31"
+    },
+    {
+      "path": "openmetadata-clients/pom.xml",
+      "bytes": 811,
+      "sha256": "58dd25d906a12e53ded5f95391df0ddb321495c7ef8df16b7ddde675c358df00"
+    },
+    {
+      "path": "openmetadata-dist/pom.xml",
+      "bytes": 7798,
+      "sha256": "fdf819bb509af14804ceeb358acc92d5d77213c00f7594637c420b4523d9c738"
+    },
+    {
+      "path": "openmetadata-integration-tests/pom.xml",
+      "bytes": 140338,
+      "sha256": "1c55d71a41300c67fc828b17ba9477d58704648e4f5c4b64ba86b63ab75a27a7"
+    },
+    {
+      "path": "openmetadata-k8s-operator/pom.xml",
+      "bytes": 12130,
+      "sha256": "60256bc69433340d11fa2b0294624d649198f5eb210277bcb8b65f67a2eca640"
+    },
+    {
+      "path": "openmetadata-mcp/pom.xml",
+      "bytes": 5531,
+      "sha256": "0b2bef32b88bfaac1cae1d8442ba69a3c0f0ece4bcdb31939c5d5ada1da6b07c"
+    },
+    {
+      "path": "openmetadata-sdk/pom.xml",
+      "bytes": 10783,
+      "sha256": "79a190c9725799af7b4c67fb5d841f2e8fa8a8049c0b289603da6d5895b83712"
+    },
+    {
+      "path": "openmetadata-service/pom.xml",
+      "bytes": 44970,
+      "sha256": "372954ebdeace46bb352e27a6b3d78902b7d8cf7d98c20ab2bce8069c3fdab07"
+    },
+    {
+      "path": "openmetadata-shaded-deps/elasticsearch-dep/pom.xml",
+      "bytes": 7157,
+      "sha256": "bdaaa259bd314a26320700521ca9b464befbfc4763f464610110fb48e4c631c0"
+    },
+    {
+      "path": "openmetadata-shaded-deps/opensearch-dep/pom.xml",
+      "bytes": 6528,
+      "sha256": "4c2cf0c9a5f7f9c89e10fb380274b36c3403b382d277d24e26e2805f07e93ae8"
+    },
+    {
+      "path": "openmetadata-shaded-deps/pom.xml",
+      "bytes": 821,
+      "sha256": "e80215a567dde9fe8a4fc8437f6671fe9f79cd9d9e89ff18d1d8ae97aeee1ff6"
+    },
+    {
+      "path": "openmetadata-spec/pom.xml",
+      "bytes": 10299,
+      "sha256": "d36f9184926c6f24b82dd4878fd60bf713fcd524bed80aa6d59834ba80242b08"
+    },
+    {
+      "path": "openmetadata-ui-core-components/pom.xml",
+      "bytes": 4919,
+      "sha256": "e2756ce394875835b5c59d5317e974403431d09cc7a7f011f6cfb95e58a29b90"
+    },
+    {
+      "path": "openmetadata-ui/pom.xml",
+      "bytes": 11280,
+      "sha256": "c574c16e8f2ea067d441dccb312e661b7136b84b3131b61c08778d4760d9ae54"
+    },
+    {
+      "path": "pom.xml",
+      "bytes": 56366,
+      "sha256": "f8b47c4dc755e61e0efd2d804ab08c61ba182e0967e2d339b74fa5b0004d581a"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE",
+      "bytes": 11356,
+      "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+    }
+  ]
+}

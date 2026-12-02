@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "${HOST_EXECUTABLE_OR_PATH}",
+    "-B",
+    "${REPO_ROOT}\\integrated_parser.py",
+    "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-01\\M03"
+  ],
+  "cwd": "${REPO_ROOT}",
+  "started_utc": "2026-12-02T05:35:42.519100+00:00",
+  "finished_utc": "2026-12-02T05:35:42.905592+00:00",
+  "seconds": 0.38651030000028186,
+  "exit_code": 1,
+  "error": null,
+  "environment_overrides": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONIOENCODING": "utf-8",
+    "SYFT_CHECK_FOR_APP_UPDATE": "false",
+    "GRYPE_DB_AUTO_UPDATE": "false",
+    "GRYPE_CHECK_FOR_APP_UPDATE": "false"
+  },
+  "network": "BOMerang may query PyPI; Java remote resolution disabled; Syft enrichment disabled",
+  "cache": "existing process/user caches; not controlled; feasibility only"
+}

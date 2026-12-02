@@ -1,0 +1,158 @@
+{
+  "repository": "square/retrofit",
+  "commit": "3e8c18a3aaf0fa3197fef7701cff9faa4e603056",
+  "files": [
+    {
+      "path": "build.gradle",
+      "bytes": 3355,
+      "sha256": "dc297d08e1ade5fe077a7f0901505bb4e20e303f99f0d6536e5fe5143faff4cc"
+    },
+    {
+      "path": "retrofit-adapters/guava/build.gradle",
+      "bytes": 378,
+      "sha256": "b09f55ca399c6c8e2b4d3f444c2931fd5ce7a19ff57caca19be27e978ec7f5a7"
+    },
+    {
+      "path": "retrofit-adapters/java8/build.gradle",
+      "bytes": 392,
+      "sha256": "628cdbbeb9ffc83f3b1b3ab221b942128afe20080eda6357846331bfb029a980"
+    },
+    {
+      "path": "retrofit-adapters/rxjava/build.gradle",
+      "bytes": 411,
+      "sha256": "63e1cf7c8e567c7fdcc530b1a582b1d2885c68bd2a434248eef3d282e52aecaf"
+    },
+    {
+      "path": "retrofit-adapters/rxjava2/build.gradle",
+      "bytes": 440,
+      "sha256": "276d571923cb6f6491d39dea8ddda104146ef1348297b3b4ec4d5e8fca5061ae"
+    },
+    {
+      "path": "retrofit-adapters/rxjava3/build.gradle",
+      "bytes": 440,
+      "sha256": "e6dfbbc589dcf12977fb712c01e69dc21028ee98078726508ceff23a5035a0d5"
+    },
+    {
+      "path": "retrofit-adapters/scala/build.gradle",
+      "bytes": 416,
+      "sha256": "a31593fe748378b700e7468f88b6ed3d585f9efbd8dd178de06c72ee294635f3"
+    },
+    {
+      "path": "retrofit-bom/build.gradle",
+      "bytes": 459,
+      "sha256": "ff66af7eda9799120eed2fc17624f0c1cde4e9c77d3fe995b4df8cb5013bdda1"
+    },
+    {
+      "path": "retrofit-converters/gson/build.gradle",
+      "bytes": 425,
+      "sha256": "907bdf758983ea6223e8909fb2280655e1e40ac94be8c3d96d36819c0b71542b"
+    },
+    {
+      "path": "retrofit-converters/guava/build.gradle",
+      "bytes": 425,
+      "sha256": "9439a8eeca258418ae50cfbbabfb3547ada34b3c9d425e70ffbcbf8b9c3dbc5b"
+    },
+    {
+      "path": "retrofit-converters/jackson/build.gradle",
+      "bytes": 487,
+      "sha256": "9babcc28831a851b589c11cad96754dc46699268fae2bf292a80dd4ab51db35e"
+    },
+    {
+      "path": "retrofit-converters/java8/build.gradle",
+      "bytes": 408,
+      "sha256": "be99aeaaf5445866966a3423855e946b6467640dba95fa88e0acb27978cb3c1b"
+    },
+    {
+      "path": "retrofit-converters/jaxb/build.gradle",
+      "bytes": 458,
+      "sha256": "4fb07cc592b4ca4ac3c7186b36b8e7a76fbb6ce1e5180fd223db3be62b45c9fb"
+    },
+    {
+      "path": "retrofit-converters/jaxb3/build.gradle",
+      "bytes": 464,
+      "sha256": "96c24fcc8db4394d9a5e2b1d2bbc55c9ad20fe9c7ee92d82b9029372d6972bc8"
+    },
+    {
+      "path": "retrofit-converters/kotlinx-serialization/build.gradle",
+      "bytes": 447,
+      "sha256": "00c1f0f5d275f4ab26885ce1ae99a8fff604997c44d22cb6cc5a899a4783710f"
+    },
+    {
+      "path": "retrofit-converters/moshi/build.gradle",
+      "bytes": 427,
+      "sha256": "c3cc7af0d3b950e34eae63e9e3c77ff992f3238ca94f60a34c54931e9d1de6ac"
+    },
+    {
+      "path": "retrofit-converters/protobuf/build.gradle",
+      "bytes": 531,
+      "sha256": "d142ef654169445464c42bdcc05ec3a2721978bba01a32c39fb0a31529af648d"
+    },
+    {
+      "path": "retrofit-converters/scalars/build.gradle",
+      "bytes": 364,
+      "sha256": "48920b96efaf7750f1365a0b8849386b21da709497e876f4a5eb0e093abbe06b"
+    },
+    {
+      "path": "retrofit-converters/simplexml/build.gradle",
+      "bytes": 387,
+      "sha256": "d1b500edf40c372346f02cacf3d14dffacf4a8f30e843949baa393f6502a0e35"
+    },
+    {
+      "path": "retrofit-converters/wire/build.gradle",
+      "bytes": 579,
+      "sha256": "ed07bf6459805c09c2645e35aa659d10b67edad6b9db98b96cbe2044ec4c1ccd"
+    },
+    {
+      "path": "retrofit-mock/build.gradle",
+      "bytes": 463,
+      "sha256": "412217573517f6228f939347228ec9a0d1b9c1303a1357fac45f75588e0a0ac7"
+    },
+    {
+      "path": "retrofit-response-type-keeper/build.gradle",
+      "bytes": 248,
+      "sha256": "61fd824b806cf927d3bbc8461db0f6e1eb8bd1c39c6d348be85874aca6576e97"
+    },
+    {
+      "path": "retrofit/android-test/build.gradle",
+      "bytes": 1259,
+      "sha256": "1720c5896695b92ef9a631f932bd6e5dd72356c1792319576f41aebdf71a78ae"
+    },
+    {
+      "path": "retrofit/build.gradle",
+      "bytes": 1848,
+      "sha256": "5b7b4ece6ec9142d1e736c252d7878d5d85bd86586b634734ebd81828b81d855"
+    },
+    {
+      "path": "retrofit/java-test/build.gradle",
+      "bytes": 1141,
+      "sha256": "5bcbea1aaaf051bfd4cdd219944fc17ee35307374cf5a1c6fa135bfcb79289be"
+    },
+    {
+      "path": "retrofit/kotlin-test/build.gradle",
+      "bytes": 412,
+      "sha256": "bb96db7513c3421d626b2d41cc6ef8241468236dadf74e951b8171d53cbe8160"
+    },
+    {
+      "path": "retrofit/test-helpers/build.gradle",
+      "bytes": 111,
+      "sha256": "e2227e01b06db2665eb7ce76a9cb2477b77e19147bbe361bd89883e9c2d33b19"
+    },
+    {
+      "path": "samples/build.gradle",
+      "bytes": 602,
+      "sha256": "1d8a485fd53cc170c867e1f9fcc4b663d929075e2831f10ac6e230bba477fad8"
+    },
+    {
+      "path": "settings.gradle",
+      "bytes": 1208,
+      "sha256": "1fe4b422386bf81e5820b7089746e7dbecc4b1e5f5207591e6d90ff077bd6f38"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  ]
+}

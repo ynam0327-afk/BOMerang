@@ -1,0 +1,28 @@
+{
+  "repository": "spring-projects/spring-petclinic",
+  "commit": "6b2ad3e46f086bcafdb102314a605e837f582e1e",
+  "files": [
+    {
+      "path": "build.gradle",
+      "bytes": 4242,
+      "sha256": "f9bb7edd406ffdf9efcc5b978f34c71ddeb32c0dc195b7a98ceba17626d2aa58"
+    },
+    {
+      "path": "pom.xml",
+      "bytes": 15170,
+      "sha256": "42f37b3bd06f0c9bcce21aae6b6e573532a183367749745c3771fe581c81b87f"
+    },
+    {
+      "path": "settings.gradle",
+      "bytes": 38,
+      "sha256": "f6468724ac5adae1f9e17c61eac5f20f849c6af43c8e2a94222d6e59ce6abce1"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE.txt",
+      "bytes": 11360,
+      "sha256": "56dfc19e0dc836e30177332f73e8e6fbc297941acf3d906eec6eaaa46c2c452a"
+    }
+  ]
+}

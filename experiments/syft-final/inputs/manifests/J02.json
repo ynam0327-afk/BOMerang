@@ -1,0 +1,18 @@
+{
+  "repository": "apache/commons-lang",
+  "commit": "c36653f6e2f547d8eff95f4a44ccc655caba6c5a",
+  "files": [
+    {
+      "path": "pom.xml",
+      "bytes": 35607,
+      "sha256": "1a6de44a8e9af9574a3ce15de4f43cf6fb3009d05d104d6a6e224444e15b8e4c"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE.txt",
+      "bytes": 11359,
+      "sha256": "b1d2870f1a00e4d7f56576e5f0870cba109e041f8af66866cf5b499478e654e7"
+    }
+  ]
+}

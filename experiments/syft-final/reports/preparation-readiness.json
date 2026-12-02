@@ -1,0 +1,17 @@
+{
+  "four_items": "reports/four-items-status.json",
+  "pilot_results": "reports/pilot-verification.json",
+  "truth_plan": "GROUND-TRUTH-PLAN.md",
+  "runner": "scripts/benchmark.py",
+  "twenty_repository_plan_executed": false,
+  "local_execution_independent_of_aws": true,
+  "remaining": [
+    "team-reviewed Java build identity",
+    "active environment/groups/profiles",
+    "independent complete truth",
+    "PyPI/cache/repetition policy",
+    "CVE aliases/dedup/database timestamp"
+  ],
+  "full_accuracy_benchmark_ready": false,
+  "reason": "Mechanical execution harness and frozen inputs prepared; baseline and experiment criteria pending. Full run intentionally not started."
+}

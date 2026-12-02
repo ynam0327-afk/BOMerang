@@ -1,0 +1,133 @@
+{
+  "repository": "spring-projects/spring-security",
+  "commit": "187895ce347cb342820b9f9eccbd594baad970d2",
+  "files": [
+    {
+      "path": "build.gradle",
+      "bytes": 2613,
+      "sha256": "2373fcaf5675616e0f166e3bd64e0e72cf42179733030cb4134682e92d6ad6d4"
+    },
+    {
+      "path": "buildSrc/build.gradle",
+      "bytes": 3678,
+      "sha256": "06633b0f3942b688a867e0c4aad454b3ea6518d2e6e2864d06fdfc1950efc8df"
+    },
+    {
+      "path": "buildSrc/settings.gradle",
+      "bytes": 117,
+      "sha256": "9a2f3512369498aa45b71025e01730ba2d518df3b8679d61d8d8659d44183c32"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/integrationtest/withgroovy/build.gradle",
+      "bytes": 316,
+      "sha256": "56012eb7af27ef3006ec1863d3f6384ffa56fdc2aad69505b32b7ad170e72cde"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/integrationtest/withjava/build.gradle",
+      "bytes": 233,
+      "sha256": "dc479b1076d175a9ed14a5bc600f87a21ea4d1397a22f0768b5ab974da2c89c8"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/integrationtest/withpropdeps/build.gradle",
+      "bytes": 215,
+      "sha256": "8fb0f487e24cdbdcce6e36b9fe18d82b3884660603e871db0c5f1ef487fe3c84"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/jacoco/java/build.gradle",
+      "bytes": 151,
+      "sha256": "f0e3e43d24bd3ebb43f9e27bb4c0e0efde1bb745882f8dec04cede67ad3ce0fe"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/javadocapi/multimodule/api/build.gradle",
+      "bytes": 50,
+      "sha256": "d78537d29e4215f23bdc84762e56ce7b047ba79e8d17b07e16bd8de8251164cb"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/javadocapi/multimodule/build.gradle",
+      "bytes": 104,
+      "sha256": "7982703df5fd20ffc6fb0fd523bcb45f33592bcad05bb45daa269af79b849709"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/javadocapi/multimodule/impl/build.gradle",
+      "bytes": 50,
+      "sha256": "d78537d29e4215f23bdc84762e56ce7b047ba79e8d17b07e16bd8de8251164cb"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/javadocapi/multimodule/sample/build.gradle",
+      "bytes": 21,
+      "sha256": "66cbe7a9f31bc2bc9bf8e3996f334e1cee978df23586a42b88f586f029925707"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/javadocapi/multimodule/settings.gradle",
+      "bytes": 48,
+      "sha256": "9f284117c25ae67da6e671afbdea3d32692e9f4b7f6535848e7883822428881f"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/maven/install-with-springio/build.gradle",
+      "bytes": 179,
+      "sha256": "b4666cbf5586e09c0547f3e9f117eed54273a489df0018428c106ad8563f4faa"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/maven/install/build.gradle",
+      "bytes": 211,
+      "sha256": "b38562987a5605d9a34854e1cf78946a6b1f9763ea65268b7d52d371e945588e"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/maven/signing/build.gradle",
+      "bytes": 238,
+      "sha256": "db0aa13e073cc03db13f5db0b6408f8ae9f4f975df7c99d4277e12c9605622b6"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/maven/signing/settings.gradle",
+      "bytes": 28,
+      "sha256": "9be1d94cb8c0ac9a91a998f8b0aebc42b48f05a110d509f3a5cb0091be5452a0"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/maven/upload/build.gradle",
+      "bytes": 270,
+      "sha256": "4f3615c8dc151de1f8ce114c3213a2d9e0132dfeac16a7c36c012503295d6883"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/showcase/build.gradle",
+      "bytes": 119,
+      "sha256": "91739f102ec38f218ab792d0af99c355436d66196e7ec2b3ded083e3fff8439f"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/showcase/settings.gradle",
+      "bytes": 764,
+      "sha256": "79eb51888c0ddbe2cd204e08a24668939960aef07578481bf774e30ca62c2c51"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/testsconfiguration/build.gradle",
+      "bytes": 70,
+      "sha256": "bafe85941a0c89585368017f3e72c5b156855783c32a91ac04294e81590628a7"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/testsconfiguration/core/build.gradle",
+      "bytes": 105,
+      "sha256": "f5f6264313ad4286ffc149ac0e4ec01dddc68f5da89c4f132b85b35b6f113f3a"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/testsconfiguration/settings.gradle",
+      "bytes": 30,
+      "sha256": "7bb67b03ad6a502ac111d1884793a117fef103aa6992996c3e236cbb3cfef38e"
+    },
+    {
+      "path": "buildSrc/src/test/resources/samples/testsconfiguration/web/build.gradle",
+      "bytes": 178,
+      "sha256": "27b8753b0b4f787a435852c4704f6e358eec18d683fd741c97df468e8ff45f92"
+    },
+    {
+      "path": "settings.gradle",
+      "bytes": 1555,
+      "sha256": "2bdfba8cda0ef8717d0501ab43735619ad7a3b759220e3a091e63d9017f8d5ea"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE.txt",
+      "bytes": 11359,
+      "sha256": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628"
+    }
+  ]
+}

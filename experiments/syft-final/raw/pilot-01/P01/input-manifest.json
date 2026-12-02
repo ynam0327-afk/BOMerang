@@ -1,0 +1,252 @@
+{
+  "id": "P01",
+  "commit": "2c1b30d0503cfb064f1cb252e6614a06915a362a",
+  "root": "experiments/syft-final/inputs/scoped/pilot-01/P01",
+  "excluded_directory_names": [
+    ".git",
+    ".pytest_cache",
+    ".venv",
+    "__pycache__",
+    "build",
+    "dist",
+    "docs",
+    "examples",
+    "fixtures",
+    "node_modules",
+    "out",
+    "target",
+    "test",
+    "tests",
+    "vendor",
+    "vendored",
+    "venv"
+  ],
+  "files": [
+    {
+      "path": ".devcontainer/devcontainer.json",
+      "bytes": 434,
+      "sha256": "b8fdd479fae20d10e0563d343d4a8e3fa728a88288ef8b24e9e9c761f1e00dc6"
+    },
+    {
+      "path": ".devcontainer/on-create-command.sh",
+      "bytes": 165,
+      "sha256": "b863a4cb17ddda2276b26ca97949e480a04fdd89000d8b3a292a95907cd0dafa"
+    },
+    {
+      "path": ".editorconfig",
+      "bytes": 233,
+      "sha256": "f45c88dc00e3e9f273cc30b2f139ee880ef27a6a404ca4d2fd7f0e96f9ec0f9c"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug-report.md",
+      "bytes": 615,
+      "sha256": "d4828e11051d02342734b905c78ae9dfc2f611f7a373d9fd3c4cdf8895849388"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "bytes": 511,
+      "sha256": "93fe05b934a1bc6f1537b211af1695401926b01e239b152449ed623f2258fe51"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature-request.md",
+      "bytes": 416,
+      "sha256": "09f7166294a022f7926f32a0c3a785706b3e777f53586dd2cfdf07ee172410b6"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "bytes": 822,
+      "sha256": "f92d7fa6366d19dfed8f7b49e753c506c39bb17e23f0908da9dea408f0f07800"
+    },
+    {
+      "path": ".github/workflows/lock.yaml",
+      "bytes": 682,
+      "sha256": "1539cb23c54fc10e2b49a3a69c9df9d30ecd768351e9f24193e2d32213f78618"
+    },
+    {
+      "path": ".github/workflows/pre-commit.yaml",
+      "bytes": 983,
+      "sha256": "43312d3b066890017f7ceecf46098c0bf841b1a9b8bf028231736a7afe46d7bb"
+    },
+    {
+      "path": ".github/workflows/publish.yaml",
+      "bytes": 1946,
+      "sha256": "1591dce0b0b353deed5908511daa41424356866c2b5cf869e6a42311d32f294e"
+    },
+    {
+      "path": ".github/workflows/tests.yaml",
+      "bytes": 1965,
+      "sha256": "eec391131b087010c365426c22579848fbca054a1bd18908034777cffb2dd085"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 74,
+      "sha256": "a23e3badc7c5092fd3529fbe465c342a97a309ad2a2f74b5f795732d5b8169d8"
+    },
+    {
+      "path": ".pre-commit-config.yaml",
+      "bytes": 629,
+      "sha256": "e7e7ef2341f53466b193fac0ce7f51bc7ed76b72375cd4348c795f4c00ef32eb"
+    },
+    {
+      "path": ".readthedocs.yaml",
+      "bytes": 242,
+      "sha256": "86214302cbc2ec1e25b78876a17947b130c43e08185cae6c67f0c9eb1d9eb9c4"
+    },
+    {
+      "path": "CHANGES.rst",
+      "bytes": 71569,
+      "sha256": "792e2506b6fd603fba8fcbacbfa61153249cd16eee3a22edfc27911709ee4b42"
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1475,
+      "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 6566,
+      "sha256": "e14476b8d0cadf862b25eee62f63793db0cf941a96cb8b8a9eaee6ce2a70c4f6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1639,
+      "sha256": "1f2de14735b1ee9d3a342fa7c5d5e87b95727276c0a56c8a9d77221f37880602"
+    },
+    {
+      "path": "src/flask/__init__.py",
+      "bytes": 2701,
+      "sha256": "987bc937d4b0b65d510ed8c2a82218c889e22bf499fe5fe1a94ca73b382927da"
+    },
+    {
+      "path": "src/flask/__main__.py",
+      "bytes": 30,
+      "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279"
+    },
+    {
+      "path": "src/flask/app.py",
+      "bytes": 61744,
+      "sha256": "5c6aa0151b0b8018732280761d27eda0c4c83378630e21faadd57b73783720a7"
+    },
+    {
+      "path": "src/flask/blueprints.py",
+      "bytes": 4541,
+      "sha256": "a79404da5635f0622d6ddaff44a46967c0e8d7b8343ef4062206644940e15f69"
+    },
+    {
+      "path": "src/flask/cli.py",
+      "bytes": 37184,
+      "sha256": "3df87bdbe07196fa07d101c20ce7351ef5c6ecaab95deb5fdf3ccdcf690d4879"
+    },
+    {
+      "path": "src/flask/config.py",
+      "bytes": 13219,
+      "sha256": "3e2a85d033da9ba1d6d051f8087d61a574c17b7d0d4b38cf10ec2bcf56fa92dd"
+    },
+    {
+      "path": "src/flask/ctx.py",
+      "bytes": 15064,
+      "sha256": "b0f2b36a1aad831692eced32f44fcdcd424d503c930fa3381a40eb56ed9f5376"
+    },
+    {
+      "path": "src/flask/debughelpers.py",
+      "bytes": 6080,
+      "sha256": "3c6203852b56fde7d18e969adf31c8a68fa1b52b49391e35229dce2563d8070a"
+    },
+    {
+      "path": "src/flask/globals.py",
+      "bytes": 1713,
+      "sha256": "5dd419992b4198f22cf2df77b63c7aa4eec19b78286c068e3569057141da19ab"
+    },
+    {
+      "path": "src/flask/helpers.py",
+      "bytes": 23517,
+      "sha256": "ac96607bbfc9dbcf09d5442fe7e90d7f8a046b0df7d8f3fc3535b44112016d71"
+    },
+    {
+      "path": "src/flask/json/__init__.py",
+      "bytes": 5602,
+      "sha256": "84b351f3df296aaa1e7dd78086b69ae70c89cbe6e6441da4d9d578120572d99f"
+    },
+    {
+      "path": "src/flask/json/provider.py",
+      "bytes": 7672,
+      "sha256": "e62984cd8e478d5d87a1456b41b24ba970b330da595df0f46355ea74b5765c10"
+    },
+    {
+      "path": "src/flask/json/tag.py",
+      "bytes": 9281,
+      "sha256": "0e168dc2e20e85db7647be28382f58e19f19a6bc4562245be5d50fe5bcb220dc"
+    },
+    {
+      "path": "src/flask/logging.py",
+      "bytes": 2377,
+      "sha256": "f2c33758c4ee6e2d5c05bd9cfe53e45a937427c74c02aae029160b2e2d5d0952"
+    },
+    {
+      "path": "src/flask/py.typed",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/flask/sansio/app.py",
+      "bytes": 38099,
+      "sha256": "e446f1c0739c86072966a4326a503dbf20c1a299273af0e0e815705c5c850f6b"
+    },
+    {
+      "path": "src/flask/sansio/blueprints.py",
+      "bytes": 24637,
+      "sha256": "4ea7beec4919fad6d67219bc883a027c3f38f1fd3fde72efe8d3637883ef1f03"
+    },
+    {
+      "path": "src/flask/sansio/README.md",
+      "bytes": 228,
+      "sha256": "fb45f5b440a78a59b3d5ca20c7e621370e5dee0b8aec62ababf0c45763b3954d"
+    },
+    {
+      "path": "src/flask/sansio/scaffold.py",
+      "bytes": 30371,
+      "sha256": "c120125d8745456266a9c2f45eaf93ecdf8f0d55128851af8cef643d9839f1b9"
+    },
+    {
+      "path": "src/flask/sessions.py",
+      "bytes": 15480,
+      "sha256": "76ebd81a608687f1f772032ecb6a1e4a3ac2b02bcbca517808128e5e9374426b"
+    },
+    {
+      "path": "src/flask/signals.py",
+      "bytes": 750,
+      "sha256": "57b94c530c3b0aa809d93854067d4f89ab59b506a73b2b7b399a6ed86648fb7e"
+    },
+    {
+      "path": "src/flask/templating.py",
+      "bytes": 7536,
+      "sha256": "207b1db05f9e0493c2244d0024b0a2d558619f2b4e19dcc70a7df24e1cfcedce"
+    },
+    {
+      "path": "src/flask/testing.py",
+      "bytes": 10117,
+      "sha256": "cf30bb5f184158e3fd1faf7b215ff8486ecb8372f36f93d68b210ff77fca4171"
+    },
+    {
+      "path": "src/flask/typing.py",
+      "bytes": 3293,
+      "sha256": "2fe2f9b768ca812d1a3a65618a843fca5a9c8225459c0eb2c4ef912cd86af865"
+    },
+    {
+      "path": "src/flask/views.py",
+      "bytes": 6962,
+      "sha256": "c73271ea826a18495386d12085937b65018cc394c3172b91c5491e73046e0280"
+    },
+    {
+      "path": "src/flask/wrappers.py",
+      "bytes": 9406,
+      "sha256": "8d492fe2655e93622ae21c3177846faab20c6faf41bf43c49438162e6779391a"
+    },
+    {
+      "path": "uv.lock",
+      "bytes": 263654,
+      "sha256": "447932c8140e451a45e55b6516429a6f6f2ca846b12edbb11a470fcc86c6a0ec"
+    }
+  ],
+  "policy": "source observation; declared test/dev/optional dependencies inside retained manifests included; activation unknown unless parser explicitly reports it"
+}

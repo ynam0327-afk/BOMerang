@@ -1,0 +1,748 @@
+{
+  "executed": false,
+  "run": "final-001",
+  "repetitions": 3,
+  "timeout": 900,
+  "records": [
+    {
+      "id": "P01",
+      "commit": "2c1b30d0503cfb064f1cb252e6614a06915a362a",
+      "zip_sha256": "1ad3912b202fcbf4398d5cf395ea3ef0769d1a7c5d87208af9c003268c9abd50",
+      "scope": "commands/scopes/P01.json",
+      "scope_sha256": "16d2cb2de0fcaa71d804c2af54c0d0202fabb3a80bb28ceca36cc87acb912e0d",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\P01",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P01\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P01\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\P01",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P01\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P01\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P01\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "P02",
+      "commit": "26d48e0634e6ee9cdc0533996db289ce4b430177",
+      "zip_sha256": "0bbe6c1b73493a8a059f3de176a897b02f6531409d36cd92658b73443fc93a9c",
+      "scope": "commands/scopes/P02.json",
+      "scope_sha256": "a7f107471161131b40520592e70529a66e6be9a37fd118fa1fd52e1c6b209ea2",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\P02",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P02\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P02\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\P02",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P02\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P02\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P02\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "P03",
+      "commit": "0e322af87745eff34caffe4df68456ebc20d9068",
+      "zip_sha256": "706ac73e0ff00779543dc4dceaf11127cc1d927c5bc551d74729107a70d9a311",
+      "scope": "commands/scopes/P03.json",
+      "scope_sha256": "5f8102a8f9f7d444c3002a45ff3952871ddd62db330b581b3049ea7064d56e33",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\P03",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P03\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P03\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\P03",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P03\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P03\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P03\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "P04",
+      "commit": "3cc663a738522c90dc2b50fcadc74e39ada4b73a",
+      "zip_sha256": "d74f6b1c3f33fae0a7f773844e78c687d7b8adbdc0a446eef0796c17178aad96",
+      "scope": "commands/scopes/P04.json",
+      "scope_sha256": "74fafaf27532a34178f70a298d09bb9db8588c53b7d56b886bbceb257a56f322",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\P04",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P04\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P04\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\P04",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P04\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P04\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P04\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "P05",
+      "commit": "23a8219259c2915799fdf76da10a4c0ac75aed22",
+      "zip_sha256": "3d817a63c673369d364ed9241a4f4512ec23c9a04effadabe3176d651fdf812c",
+      "scope": "commands/scopes/P05.json",
+      "scope_sha256": "f04e9336f3d6ef71f12cbe4c30aaf3d58361f101a8ffb20daa628727b923a479",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\P05",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P05\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P05\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\P05",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P05\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P05\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\P05\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "J01",
+      "commit": "6b2ad3e46f086bcafdb102314a605e837f582e1e",
+      "zip_sha256": "c95fa4cea250e78fdfe64887b1cfea5ac19844f5b664a3b691b37282db00bed5",
+      "scope": "commands/scopes/J01.json",
+      "scope_sha256": "74b110a06d68f652eeea871782d082902f03870d9bd6228c537223d5c167f746",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\J01",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J01\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J01\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\J01",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J01\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J01\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J01\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "J02",
+      "commit": "c36653f6e2f547d8eff95f4a44ccc655caba6c5a",
+      "zip_sha256": "2ea27dbfc708dd56b078527e5c4c51974e6a9fdc19400ccb000f8a8bb192acc5",
+      "scope": "commands/scopes/J02.json",
+      "scope_sha256": "58ff0bc3a245698cda04bd46a5053941c65c6ac2080b170fef14a5167eb3dda6",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\J02",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J02\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J02\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\J02",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J02\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J02\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J02\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "J03",
+      "commit": "8430f19596cd4440de48e31d6c5f29f3966777ed",
+      "zip_sha256": "39e1344f520cc7515ee20510f8f069bc07e836a4e4a924ecdc924fd36e0e1154",
+      "scope": "commands/scopes/J03.json",
+      "scope_sha256": "3511a37c69c359731b55a357c3fa650ffd353fd696a6c3a6a6c73329dffac4f0",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\J03",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J03\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J03\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\J03",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J03\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J03\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J03\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "J04",
+      "commit": "3e8c18a3aaf0fa3197fef7701cff9faa4e603056",
+      "zip_sha256": "1e72140f5a83f425fdaa90658f305b4a48c27856eec5e8d96a3673df3366d3e8",
+      "scope": "commands/scopes/J04.json",
+      "scope_sha256": "377c2a7e5bc65879d7baba21e139a3a70fa0cb6e7db5ec0d31b1605743fcbf08",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\J04",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J04\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J04\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\J04",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J04\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J04\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J04\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "J05",
+      "commit": "187895ce347cb342820b9f9eccbd594baad970d2",
+      "zip_sha256": "5047355473a8999194f5a1d04cd2a9f30c3ae406530d6eb5e32df38589455c8c",
+      "scope": "commands/scopes/J05.json",
+      "scope_sha256": "d15a800f3b7b9171c1f6ba9744cfe0960494a9885ec5dd16669a66d550569ad6",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\J05",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J05\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J05\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\J05",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J05\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J05\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\J05\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "M01",
+      "commit": "bd85c7e3146d871ae498b5a73dbad88a871746ca",
+      "zip_sha256": "df15f07c77fd3520c5404462f9e8823bc33b2d60fdb0132803ef050ce505956c",
+      "scope": "commands/scopes/M01.json",
+      "scope_sha256": "6fb44929aae8671b17758d2f46acc87e1159b901f35307182b3073cd18d84b39",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M01",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M01\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M01\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M01",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M01\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M01\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M01\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "M02",
+      "commit": "5307bd5e7625edec09ec91aed16a4085a9139847",
+      "zip_sha256": "7e282d782a3415cff66d04aee682f3146cade5dfa7bacdface25a6117880b477",
+      "scope": "commands/scopes/M02.json",
+      "scope_sha256": "039082953b51040f48ef3e6236ef050543d4debc9e4f5befe8c7edab3d7ccffd",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M02",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M02\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M02\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M02",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M02\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M02\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M02\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "M03",
+      "commit": "c7cb6d5bfd6ea3aed768634ebbcb98cb7a523712",
+      "zip_sha256": "07de3097df909b179c7e2032f4aae711582ac6168528553721fb71ebbc281fc3",
+      "scope": "commands/scopes/M03.json",
+      "scope_sha256": "9bf9ce59615f8938a6a7b2b1c081b3d54abe72a2aa5d0d7d66b515c9acda9eb6",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M03",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M03\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M03\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M03",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M03\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M03\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M03\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "M04",
+      "commit": "eae3e8691a3349dee133b8754ec9a47868769e98",
+      "zip_sha256": "fcea1db4de63d0780a2e69f17c8d07e11fce18264c49627f90628e2bd974126c",
+      "scope": "commands/scopes/M04.json",
+      "scope_sha256": "c5508a0eafda440843dfbde35c85c7e41ecc599ac1f5a0c4db4c530902a21d95",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M04",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M04\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M04\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M04",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M04\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M04\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M04\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "M05",
+      "commit": "3f2cad799b8740305b418b47a825ae23c2bd01be",
+      "zip_sha256": "56c79c58d96ffac8dcaf97d15a8cbfac2c817043075ddaef473246bad9447c5b",
+      "scope": "commands/scopes/M05.json",
+      "scope_sha256": "ab2b477c3645af546a92ac16b7091628d0f12b194b00943a1f3430da67738325",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M05",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M05\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M05\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M05",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M05\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M05\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M05\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "M06",
+      "commit": "accd75ea0109845c4b4c0ddd74021147af1439d4",
+      "zip_sha256": "789d0efc4e669ae6f6233c328165da977ff92e4b5423ead7e5546161cd5f63e3",
+      "scope": "commands/scopes/M06.json",
+      "scope_sha256": "f5bf56cb16fc90aa4a02f6e1824e1389883f17b8b888c2d0ceed2437f8ec4848",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M06",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M06\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M06\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M06",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M06\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M06\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M06\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "M07",
+      "commit": "91cf8294f8a454b2356a2dbf215b74c6713edb81",
+      "zip_sha256": "86e956c76c931f7e67f1d75561ab3f6c7202fd6e53604c181251abc7911c9960",
+      "scope": "commands/scopes/M07.json",
+      "scope_sha256": "4a8b1fabe51b26c39eafe43505932be597a8a93615b8e94b1787fedca4347a34",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M07",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M07\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M07\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M07",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M07\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M07\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M07\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "M08",
+      "commit": "031a3b5ea758b985cf2448d79004eab63c7c05fc",
+      "zip_sha256": "bc4ce6628286a25057cae3add677a36eafaa7d79be0116b45ad7db66673dc7d3",
+      "scope": "commands/scopes/M08.json",
+      "scope_sha256": "a7b4a7ff307fc54d2fe786d336b0da95ccd4282b4475c6eb75c695fa3ae7e75b",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M08",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M08\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M08\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M08",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M08\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M08\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M08\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "M09",
+      "commit": "fa30337081cf4ad4a0bc3159c765f8de74a738e9",
+      "zip_sha256": "5b2baed714c76e72ce3b3c8b0cc6b0aaab2a855f7eb4cb627ccd104181af74ba",
+      "scope": "commands/scopes/M09.json",
+      "scope_sha256": "9d2da03c3b74f90f014b4cbd18dcd6d9b6b0e1bc612f31c69e566147a7c0283e",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M09",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M09\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M09\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M09",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M09\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M09\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M09\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    },
+    {
+      "id": "M10",
+      "commit": "a547f11699f4ab7e66ea27b27647529a78a77a97",
+      "zip_sha256": "02297361569aa898a29673d3d1132d8ba8a3b34751083b671ccc13284d79c00f",
+      "scope": "commands/scopes/M10.json",
+      "scope_sha256": "a257fe0f212e606529e4955c15fdd8c876e1911f7827b5c7b6a22b47172d7b70",
+      "commands": {
+        "dependency": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\integrated_parser.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M10",
+          "--java-classes",
+          "${REPO_ROOT}\\target\\classes"
+        ],
+        "sbom": [
+          "${HOST_EXECUTABLE_OR_PATH}",
+          "-B",
+          "${REPO_ROOT}\\cyclonedx_converter.py",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M10\\rep-N\\attempt-N\\dependency.stdout",
+          "-o",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M10\\rep-N\\attempt-N\\bomerang.cdx.json"
+        ],
+        "syft": [
+          "${USER_HOME}\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Anchore.Syft_Microsoft.Winget.Source_8wekyb3d8bbwe\\syft.EXE",
+          "scan",
+          "dir:${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\final-001\\M10",
+          "-c",
+          "${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M10\\rep-N\\attempt-N\\syft.yaml",
+          "-o",
+          "syft-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M10\\rep-N\\attempt-N\\syft.json",
+          "-o",
+          "cyclonedx-json=${REPO_ROOT}\\experiments\\syft-final\\runs\\final-001\\M10\\rep-N\\attempt-N\\syft.cdx.json",
+          "-vv"
+        ]
+      }
+    }
+  ]
+}

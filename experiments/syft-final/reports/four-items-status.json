@@ -1,0 +1,47 @@
+[
+  {
+    "item": "최종 20개 목록·전체 고정 SHA",
+    "status": "완료",
+    "paths": [
+      "repositories.json",
+      "repositories.csv"
+    ],
+    "limit": "이번 후속 작업에서 SHA/ZIP/범위 해시 변경 없음"
+  },
+  {
+    "item": "분석 대상·파일·실제 명령/옵션",
+    "status": "부분 완료",
+    "paths": [
+      "commands/scopes/<ID>.json",
+      "commands/full-run-plan.json",
+      "raw/pilot-01/<ID>/*.command.json",
+      "raw/pilot-02/<ID>/*.command.json"
+    ],
+    "limit": "20개 범위·명령 계획은 완료; 실제 실행 기록은 P01/J01/M03만 존재"
+  },
+  {
+    "item": "BOMerang·Syft 원본 분석 결과",
+    "status": "부분 완료",
+    "paths": [
+      "raw/pilot-02/<ID>/graph.json",
+      "raw/pilot-02/<ID>/bomerang.cdx.json",
+      "raw/pilot-02/<ID>/syft.json",
+      "raw/pilot-02/<ID>/syft.cdx.json",
+      "raw/pilot-01/<ID>/*.stderr"
+    ],
+    "limit": "대표 3개만 존재; 나머지 17개와 전체 반복 결과는 미생성. GitHub 공개 파일은 경로·개인정보만 익명화한 사본이며 원본은 로컬에 보존"
+  },
+  {
+    "item": "누락률 기준 목록·패키지 집계 기준",
+    "status": "부분 완료",
+    "paths": [
+      "ground-truth/<ID>.json",
+      "GROUND-TRUTH-PLAN.md",
+      "reports/ground-truth-plan.json",
+      "protocol.md",
+      "scripts/compare.py",
+      "metrics/accuracy.json"
+    ],
+    "limit": "집계 규칙 및 부분 선언 근거는 존재; 독립 완전 정답이 없어 전체 누락률·정확도는 N/A"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "official_schema": "https://cyclonedx.org/schema/bom-1.6.schema.json",
+  "spec_version": "1.6",
+  "schema_draft": "draft-07",
+  "validator": {
+    "jsonschema": "4.26.0",
+    "referencing": "0.37.0",
+    "format_checker": true,
+    "network_resolution": "disabled; local registry only"
+  },
+  "schema_valid": true,
+  "schema_errors": [],
+  "local_integrity_checked": true,
+  "local_integrity_valid": true,
+  "local_integrity_errors": [],
+  "input": "${REPO_ROOT}\\experiments\\syft-final\\raw\\pilot-02\\J01\\bomerang.cdx.json",
+  "input_sha256": "833e058e440b10cef48142a4be84aac8881ef39916481557d63df9d5e3c11c31"
+}

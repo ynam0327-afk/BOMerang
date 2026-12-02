@@ -1,0 +1,68 @@
+{
+  "id": "M03",
+  "commit": "c7cb6d5bfd6ea3aed768634ebbcb98cb7a523712",
+  "started_utc": "2026-12-02T05:35:42.519052+00:00",
+  "finished_utc": "2026-12-02T05:35:46.147103+00:00",
+  "input_unchanged": true,
+  "input_manifest_sha256": "80a356472c84c187ccac1b08038bc04cc280f4f39c6b53087f29959e7df019ce",
+  "artifacts": [
+    {
+      "path": "raw/pilot-01/M03/bomerang.command.json",
+      "sha256": "0bcffae2dd9076cb6e4034cdfa93cad9d20841ef9d103a9ee5e08697958500dd",
+      "bytes": 782,
+      "source_sha256": "960a5680c9c8a7bdda53d737489dec5c3f3773e73e77ea052dbdc2b5cf73915b"
+    },
+    {
+      "path": "raw/pilot-01/M03/bomerang.stderr",
+      "sha256": "9ea748e206943feffdd9d705f1d2c3212d1d75a615ac63435f46df65e4d11f87",
+      "bytes": 259,
+      "source_sha256": "2ae29c36e358852b3fb9f58c929962c50308d96b6af6a01877fcfdad12ef623e"
+    },
+    {
+      "path": "raw/pilot-01/M03/bomerang.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "raw/pilot-01/M03/input-manifest.json",
+      "sha256": "80a356472c84c187ccac1b08038bc04cc280f4f39c6b53087f29959e7df019ce",
+      "bytes": 63592
+    },
+    {
+      "path": "raw/pilot-01/M03/syft.cdx.json",
+      "sha256": "03fd626516edb51e9d873843a8850801226323df9d68654b140b7053466c3a63",
+      "bytes": 1775288,
+      "source_sha256": "1fab0cd9f6d590de1680aa79f725d3b32daf5c1c390965dd497222df2433c115"
+    },
+    {
+      "path": "raw/pilot-01/M03/syft.command.json",
+      "sha256": "177e5225e8f5aa289b79c81fd996d685f319bb0442140a276ac07c30c1c46ded",
+      "bytes": 1135,
+      "source_sha256": "807ab5662f5eb3f0867d43638b6f24e9f59f082896608012295febafee0bbcfa"
+    },
+    {
+      "path": "raw/pilot-01/M03/syft.json",
+      "sha256": "96e846e8f19dcd0c7e2ad66d3b0305c62940d5a0d83c37454f28d9c0e7674f6d",
+      "bytes": 2256740,
+      "source_sha256": "f52414bb6119e4bbb4446cfc6e3529669372da8f97931a201a5cc49694ad7418"
+    },
+    {
+      "path": "raw/pilot-01/M03/syft.stderr",
+      "sha256": "e4abc21b0f06bddbc8ea8b42c0c34dd0571a228ce52c2666c4db6cd0ba700911",
+      "bytes": 454827,
+      "source_sha256": "c6a0169b820c52449f34290832c13bfa32ae5f70a52e86a72216f1f7eb0b628e"
+    },
+    {
+      "path": "raw/pilot-01/M03/syft.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "raw/pilot-01/M03/syft.yaml",
+      "sha256": "2ed8baeecdd5bfe8881c5c7deae5d8df583b471e7eec6001bc2b79935ee822c2",
+      "bytes": 29
+    }
+  ],
+  "grype": "not run: local database stale; vulnerability policy agreement pending",
+  "public_copy_notice": "privacy-redacted publication; source byte hashes retained in PUBLICATION-MANIFEST.json"
+}

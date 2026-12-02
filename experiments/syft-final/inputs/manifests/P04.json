@@ -1,0 +1,623 @@
+{
+  "repository": "python-poetry/poetry",
+  "commit": "3cc663a738522c90dc2b50fcadc74e39ada4b73a",
+  "files": [
+    {
+      "path": "poetry.lock",
+      "bytes": 234294,
+      "sha256": "431fc75f51f844c91a8f3588f1dcc168521d1984861ca3d526c3d67f6b8cee72"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 5591,
+      "sha256": "452473f14885c8871ffec8b5e82833d4769da96b1dd2c313ea46f2518dcebf0a"
+    },
+    {
+      "path": "tests/fixtures/bad_scripts_project/no_colon/pyproject.toml",
+      "bytes": 729,
+      "sha256": "96af587efab9649a4b24199f4047241aad0483703512717d7b8c3ca59a44230b"
+    },
+    {
+      "path": "tests/fixtures/bad_scripts_project/too_many_colon/pyproject.toml",
+      "bytes": 727,
+      "sha256": "1f38f03f51694b7a3466a6edf51096ab652ea6f92d9e0845347f30de44a4bfc1"
+    },
+    {
+      "path": "tests/fixtures/build_constraints/pyproject.toml",
+      "bytes": 341,
+      "sha256": "ec6212b9828765bbed01f04348e9b2a7b43880f6b3b7e83d8305b31b9abde3be"
+    },
+    {
+      "path": "tests/fixtures/build_constraints_empty/pyproject.toml",
+      "bytes": 88,
+      "sha256": "e704c949db10fedfc90c41fd0b092220349379a6483fe5cf111fa8c46ec3781d"
+    },
+    {
+      "path": "tests/fixtures/build_system_requires_not_available/pyproject.toml",
+      "bytes": 676,
+      "sha256": "85c24318b4cf906c4ab84dbf95202c21631a7a86a3f17befbe6efeb40ee6ca53"
+    },
+    {
+      "path": "tests/fixtures/build_systems/core_from_git/pyproject.toml",
+      "bytes": 437,
+      "sha256": "d4e9828c7a15fca51d1b73abed69f4497e4b0ee90d7b14f838bfe7a11b682046"
+    },
+    {
+      "path": "tests/fixtures/build_systems/core_in_range/pyproject.toml",
+      "bytes": 392,
+      "sha256": "3760a9feb4a5e0d0f66fe5ec063d0993774f7d7a8964b410cd48e70dd110226e"
+    },
+    {
+      "path": "tests/fixtures/build_systems/core_not_in_range/pyproject.toml",
+      "bytes": 386,
+      "sha256": "8753adf6a575975353112cb15bae728dfbfb5b1908d755b816d86b440017acc1"
+    },
+    {
+      "path": "tests/fixtures/build_systems/has_build_script/pyproject.toml",
+      "bytes": 460,
+      "sha256": "898f80303d67d6c987ae6334fe106d7abadadad25f564c0ce0aa0216abf918cb"
+    },
+    {
+      "path": "tests/fixtures/build_systems/multiple_build_deps/pyproject.toml",
+      "bytes": 356,
+      "sha256": "edc8fc597025879291eb616ea3e1483af7df480b5aeb9ddee84fc97253b1fbe5"
+    },
+    {
+      "path": "tests/fixtures/build_systems/no_build_backend/pyproject.toml",
+      "bytes": 350,
+      "sha256": "2242c3b92f10916653a89522f09fd6bce493d25ee9f7c5a17764f38eef089347"
+    },
+    {
+      "path": "tests/fixtures/build_systems/no_build_system/pyproject.toml",
+      "bytes": 298,
+      "sha256": "fdeed24ef57d1f5d83c0b647237e54274b939986affdc361ea7a862b71d3f2ea"
+    },
+    {
+      "path": "tests/fixtures/build_systems/no_core/pyproject.toml",
+      "bytes": 466,
+      "sha256": "19d043cfe45cc14f644d5982862888c443ef755fe71cccf19c84a975db4f2dcd"
+    },
+    {
+      "path": "tests/fixtures/deleted_directory_dependency/poetry.lock",
+      "bytes": 406,
+      "sha256": "f624c1ba5fe7ca74220cbdc3a13c1bed404d670d4788a7909f49ebcc5d6e2fa7"
+    },
+    {
+      "path": "tests/fixtures/deleted_directory_dependency/pyproject.toml",
+      "bytes": 234,
+      "sha256": "813b3f9ead4b0baac9631e7d28feb0d62982447f54da71a0725af9abfcf5ae44"
+    },
+    {
+      "path": "tests/fixtures/deleted_file_dependency/poetry.lock",
+      "bytes": 428,
+      "sha256": "bbf4e769d1b00a6a471fd6555f54708ea6d8236baa01f7f7b08518a3c33ef712"
+    },
+    {
+      "path": "tests/fixtures/deleted_file_dependency/pyproject.toml",
+      "bytes": 234,
+      "sha256": "813b3f9ead4b0baac9631e7d28feb0d62982447f54da71a0725af9abfcf5ae44"
+    },
+    {
+      "path": "tests/fixtures/directory/project_with_transitive_directory_dependencies/pyproject.toml",
+      "bytes": 424,
+      "sha256": "3f5c522b3cca792a12906990d8aa1ce2df133c436697a64656ae2f4870a815cf"
+    },
+    {
+      "path": "tests/fixtures/directory/project_with_transitive_directory_dependencies/setup.py",
+      "bytes": 574,
+      "sha256": "d0b39bcf6c884ee01d539c72c91b19786eff5f792c439504119d18842fbbb342"
+    },
+    {
+      "path": "tests/fixtures/directory/project_with_transitive_file_dependencies/inner-directory-project/pyproject.toml",
+      "bytes": 240,
+      "sha256": "dd7fb947cae1faef089285904335a035ccd0c3a42e05c95e83bf30fe799d0142"
+    },
+    {
+      "path": "tests/fixtures/directory/project_with_transitive_file_dependencies/pyproject.toml",
+      "bytes": 391,
+      "sha256": "f284e389bf6ec7f871a7588b89650cf417da32117f2b757a8d512fd07cdcb6ab"
+    },
+    {
+      "path": "tests/fixtures/excluded_subpackage/pyproject.toml",
+      "bytes": 335,
+      "sha256": "dba3e3d0b002ba3cd59bb02164be4affefebd0c90c2384923f0ab190f29680df"
+    },
+    {
+      "path": "tests/fixtures/extended_project/pyproject.toml",
+      "bytes": 652,
+      "sha256": "bf35fb43c761e93e2e1c64f15ed8505c8f223ced32ad3b836bd8c4c1a27aea59"
+    },
+    {
+      "path": "tests/fixtures/extended_project_without_setup/pyproject.toml",
+      "bytes": 756,
+      "sha256": "9324ee025a881bf29f90dc3c3e7f6507cc7e7729370f97bed80690d232686cdc"
+    },
+    {
+      "path": "tests/fixtures/extended_with_no_setup/pyproject.toml",
+      "bytes": 581,
+      "sha256": "6ced7cc2ecdaa33b83e63f078481476399e7aeef077af5efcaa8c35f7c88ecfc"
+    },
+    {
+      "path": "tests/fixtures/file_scripts_dir_ref_project/pyproject.toml",
+      "bytes": 454,
+      "sha256": "c9ecfe0f1cfa565083753907747cc3201ed5162253aafba6c55348232049fb30"
+    },
+    {
+      "path": "tests/fixtures/file_scripts_missing_ref_project/pyproject.toml",
+      "bytes": 477,
+      "sha256": "1029a1334dbf57e9d4e171090e8449fbc1c52c907019aa89e7a844604fb71a4b"
+    },
+    {
+      "path": "tests/fixtures/file_scripts_no_ref_field_project/pyproject.toml",
+      "bytes": 437,
+      "sha256": "ea0e25588252baa4ff3880a54f99558353f58039c310dccf28f3842ce38a416a"
+    },
+    {
+      "path": "tests/fixtures/file_scripts_project/pyproject.toml",
+      "bytes": 410,
+      "sha256": "0567ccfb3240ed84db9318b5baa35b8c64f0f6993ea8118a3e9e749d856de993"
+    },
+    {
+      "path": "tests/fixtures/git/github.com/demo/demo/pyproject.toml",
+      "bytes": 447,
+      "sha256": "70d174afc40bd16bc5a48a0d8da2e046cbefb4ad7f0a4aea0b64ae17f91a4568"
+    },
+    {
+      "path": "tests/fixtures/git/github.com/demo/namespace-package-one/setup.py",
+      "bytes": 402,
+      "sha256": "afb3624a240783c9fdd549cf5dfc8837243b871b60c394b3c2ab5064b1cd0bb5"
+    },
+    {
+      "path": "tests/fixtures/git/github.com/demo/no-dependencies/setup.py",
+      "bytes": 329,
+      "sha256": "47511c1c3d52596c2e7477c9b022e655eece2dfeef89d3136924b1f44f9357d1"
+    },
+    {
+      "path": "tests/fixtures/git/github.com/demo/no-version/setup.py",
+      "bytes": 696,
+      "sha256": "8f3f394ef74987cf0302dc62e08c10808ab5b20aa96db4cf441cda1f323199a6"
+    },
+    {
+      "path": "tests/fixtures/git/github.com/demo/non-canonical-name/setup.py",
+      "bytes": 429,
+      "sha256": "abe27abf011cd3018643da7e9f1331f8b990ec3f0169ffe38ec65c57977450b4"
+    },
+    {
+      "path": "tests/fixtures/git/github.com/demo/poetry-plugin/pyproject.toml",
+      "bytes": 355,
+      "sha256": "e0a48b0fdb738af69b6d7493c65990f773bf5a64d0556c0347965fbfce44952c"
+    },
+    {
+      "path": "tests/fixtures/git/github.com/demo/poetry-plugin2/subdir/pyproject.toml",
+      "bytes": 355,
+      "sha256": "e0a48b0fdb738af69b6d7493c65990f773bf5a64d0556c0347965fbfce44952c"
+    },
+    {
+      "path": "tests/fixtures/git/github.com/demo/prerelease/pyproject.toml",
+      "bytes": 274,
+      "sha256": "87cb243483497f557b5812d0623e970163837741ea52ee8f26d09a6fa5fe5f3c"
+    },
+    {
+      "path": "tests/fixtures/git/github.com/demo/pyproject-demo/pyproject.toml",
+      "bytes": 281,
+      "sha256": "5f8aea3673cd0a8bac8f2575219ca233c7e0c9c207d0b657bf1146384e79f117"
+    },
+    {
+      "path": "tests/fixtures/git/github.com/demo/subdirectories/one-copy/pyproject.toml",
+      "bytes": 244,
+      "sha256": "b12fdb725029fcd4f7ad7e48dd773dc2230e072f33511063deb247186650e460"
+    },
+    {
+      "path": "tests/fixtures/git/github.com/demo/subdirectories/one/pyproject.toml",
+      "bytes": 244,
+      "sha256": "b12fdb725029fcd4f7ad7e48dd773dc2230e072f33511063deb247186650e460"
+    },
+    {
+      "path": "tests/fixtures/git/github.com/demo/subdirectories/two/pyproject.toml",
+      "bytes": 252,
+      "sha256": "69ded942dc6fdb3e9f83300efc63c880164daab363be970429d82e88bd16c697"
+    },
+    {
+      "path": "tests/fixtures/git/github.com/forked_demo/subdirectories/one-copy/pyproject.toml",
+      "bytes": 244,
+      "sha256": "b12fdb725029fcd4f7ad7e48dd773dc2230e072f33511063deb247186650e460"
+    },
+    {
+      "path": "tests/fixtures/git/github.com/forked_demo/subdirectories/one/pyproject.toml",
+      "bytes": 244,
+      "sha256": "b12fdb725029fcd4f7ad7e48dd773dc2230e072f33511063deb247186650e460"
+    },
+    {
+      "path": "tests/fixtures/git/github.com/forked_demo/subdirectories/two/pyproject.toml",
+      "bytes": 252,
+      "sha256": "69ded942dc6fdb3e9f83300efc63c880164daab363be970429d82e88bd16c697"
+    },
+    {
+      "path": "tests/fixtures/incompatible_lock/poetry.lock",
+      "bytes": 34,
+      "sha256": "450cc3cab213732f82f943a8abf94803dac91ce4d906253703dd48fed241535e"
+    },
+    {
+      "path": "tests/fixtures/incompatible_lock/pyproject.toml",
+      "bytes": 326,
+      "sha256": "9f7cbf1acf403f1bcab4627ef459f77f793e0951947225d50be96c155827bbf2"
+    },
+    {
+      "path": "tests/fixtures/inspection/demo/pyproject.toml",
+      "bytes": 384,
+      "sha256": "a1d7a34659756ae38aefbc8aa30b4e07bc59b8bba02c3b0771ae92bcdc83c0f4"
+    },
+    {
+      "path": "tests/fixtures/inspection/demo_no_setup_pkg_info_no_deps/pyproject.toml",
+      "bytes": 461,
+      "sha256": "1dcda1e28863a449027192b9b197d36fbe34a6260bc385c2c0df718ec2018e83"
+    },
+    {
+      "path": "tests/fixtures/inspection/demo_no_setup_pkg_info_no_deps_dynamic/pyproject.toml",
+      "bytes": 461,
+      "sha256": "1dcda1e28863a449027192b9b197d36fbe34a6260bc385c2c0df718ec2018e83"
+    },
+    {
+      "path": "tests/fixtures/inspection/demo_no_setup_pkg_info_no_deps_for_sure/pyproject.toml",
+      "bytes": 461,
+      "sha256": "1dcda1e28863a449027192b9b197d36fbe34a6260bc385c2c0df718ec2018e83"
+    },
+    {
+      "path": "tests/fixtures/inspection/demo_poetry_package/pyproject.toml",
+      "bytes": 306,
+      "sha256": "f1de014e8f106ed0a82eb3a066805cb457b470b97b08e90d6318ceff41b3b1cb"
+    },
+    {
+      "path": "tests/fixtures/inspection/demo_with_obsolete_egg_info/pyproject.toml",
+      "bytes": 384,
+      "sha256": "a1d7a34659756ae38aefbc8aa30b4e07bc59b8bba02c3b0771ae92bcdc83c0f4"
+    },
+    {
+      "path": "tests/fixtures/invalid_lock/poetry.lock",
+      "bytes": 26,
+      "sha256": "ea629234bc66b64d2ec53d05bf72799093c202a8589c6036336e5c52766e4600"
+    },
+    {
+      "path": "tests/fixtures/invalid_lock/pyproject.toml",
+      "bytes": 326,
+      "sha256": "9f7cbf1acf403f1bcab4627ef459f77f793e0951947225d50be96c155827bbf2"
+    },
+    {
+      "path": "tests/fixtures/invalid_pyproject/pyproject.toml",
+      "bytes": 780,
+      "sha256": "4fbe12934442e6d86266ae72fbcc834c78452ff196703421a269b81d620e1c81"
+    },
+    {
+      "path": "tests/fixtures/invalid_pyproject_dep_name/pyproject.toml",
+      "bytes": 116,
+      "sha256": "bfa2c4c720ac57355c4a4dd59299b9f1175047af1598b1a361ff2a02835927ce"
+    },
+    {
+      "path": "tests/fixtures/missing_directory_dependency/poetry.lock",
+      "bytes": 406,
+      "sha256": "f624c1ba5fe7ca74220cbdc3a13c1bed404d670d4788a7909f49ebcc5d6e2fa7"
+    },
+    {
+      "path": "tests/fixtures/missing_directory_dependency/pyproject.toml",
+      "bytes": 305,
+      "sha256": "703b101e8da94b798ed6aebb79193571b72e06575b1309f2cf0ad7a7ae17f951"
+    },
+    {
+      "path": "tests/fixtures/missing_extra_directory_dependency/poetry.lock",
+      "bytes": 467,
+      "sha256": "b20ab64a246b9bf424621b72cc3abcecd64cb89b502aa5551c2b05668318c9a4"
+    },
+    {
+      "path": "tests/fixtures/missing_extra_directory_dependency/pyproject.toml",
+      "bytes": 341,
+      "sha256": "711c40818e85ab546f39e80a5d62c96c9098fda61faec2b9f64b7c8804e3fa0f"
+    },
+    {
+      "path": "tests/fixtures/missing_file_dependency/poetry.lock",
+      "bytes": 428,
+      "sha256": "bbf4e769d1b00a6a471fd6555f54708ea6d8236baa01f7f7b08518a3c33ef712"
+    },
+    {
+      "path": "tests/fixtures/missing_file_dependency/pyproject.toml",
+      "bytes": 330,
+      "sha256": "afcf0e8ac4b46c9ce91689f7cde98e0e21d55d80b2082a33bd3eee174d27fa48"
+    },
+    {
+      "path": "tests/fixtures/nameless_pyproject/pyproject.toml",
+      "bytes": 147,
+      "sha256": "671bab3490f204f447f105056d94c62744fc71e26239ec3edc7fa12c94c2538e"
+    },
+    {
+      "path": "tests/fixtures/no_name_project/pyproject.toml",
+      "bytes": 317,
+      "sha256": "4501568575eaa7b8660913d3776b66867b107f1b3d736917fa7dd8e59641d57e"
+    },
+    {
+      "path": "tests/fixtures/non_package_mode/pyproject.toml",
+      "bytes": 174,
+      "sha256": "42b5ebe1c3c553d4a5f64ed216c9428ec13c19eed9e8291af59faa02f05f43d2"
+    },
+    {
+      "path": "tests/fixtures/old_lock/poetry.lock",
+      "bytes": 762,
+      "sha256": "6d4c4f359209a09419aa175ea8b3ba0754bfca631bf26480ab704305454c5936"
+    },
+    {
+      "path": "tests/fixtures/old_lock/pyproject.toml",
+      "bytes": 326,
+      "sha256": "9f7cbf1acf403f1bcab4627ef459f77f793e0951947225d50be96c155827bbf2"
+    },
+    {
+      "path": "tests/fixtures/old_lock_path_dependency/poetry.lock",
+      "bytes": 430,
+      "sha256": "907e38d27abc04981eb22aa4b788a4fd9555bae8e92d47977ed81c0c2347318f"
+    },
+    {
+      "path": "tests/fixtures/old_lock_path_dependency/pyproject.toml",
+      "bytes": 342,
+      "sha256": "3b6194d1eaffb498e373dcfa773f8b24f6ce071eac23456c081332f4db5ce1da"
+    },
+    {
+      "path": "tests/fixtures/old_lock_path_dependency/quix/pyproject.toml",
+      "bytes": 247,
+      "sha256": "8bc7cec4d2cd57dd3c6b7d4a21d244c92478f437c884b166a204d4dfa5c0c869"
+    },
+    {
+      "path": "tests/fixtures/outdated_lock/poetry.lock",
+      "bytes": 6512,
+      "sha256": "dc239138768fe205aceb0a21443a274a331200f927cef86e4c1d0885e5870d31"
+    },
+    {
+      "path": "tests/fixtures/outdated_lock/pyproject.toml",
+      "bytes": 207,
+      "sha256": "3aba31d3c0ff3d10d1e381dc969a32a764d2b21032a1a764dbd934c614ad418a"
+    },
+    {
+      "path": "tests/fixtures/private_pyproject/pyproject.toml",
+      "bytes": 211,
+      "sha256": "c1138ff3ecae2d8794aa7323d6bf1e93456c036c8e1803f2ba18fa487fe57004"
+    },
+    {
+      "path": "tests/fixtures/project_plugins/pyproject.toml",
+      "bytes": 125,
+      "sha256": "ec172f1187d8302d394d2e07857971e61aa3b66d9b332f731bd55a412898930c"
+    },
+    {
+      "path": "tests/fixtures/project_with_extras/pyproject.toml",
+      "bytes": 370,
+      "sha256": "de9803c4d65c26fc6c787d4b3724028b2d5c1ce4b6b719dd1b68c1f3b7dd4b9a"
+    },
+    {
+      "path": "tests/fixtures/project_with_git_dev_dependency/pyproject.toml",
+      "bytes": 887,
+      "sha256": "338d55963ab5065bc2f37550aa4bb7190e3336c5e346af4c10f8e230de265701"
+    },
+    {
+      "path": "tests/fixtures/project_with_local_dependencies/pyproject.toml",
+      "bytes": 893,
+      "sha256": "4d48d481fd06f32e129868c9fa525d9cb7009e74afc9aae1c5e732dc99e8fe9a"
+    },
+    {
+      "path": "tests/fixtures/project_with_multi_constraints_dependency/pyproject.toml",
+      "bytes": 400,
+      "sha256": "cb283ffa4212233c76492b23b4bf885704932dbf7f16a8e4c298772a0bd4cd75"
+    },
+    {
+      "path": "tests/fixtures/project_with_nested_local/bar/pyproject.toml",
+      "bytes": 264,
+      "sha256": "b5277df1baf848becef63eebacd208254aad6dc48a6b157978d6af81a00e5011"
+    },
+    {
+      "path": "tests/fixtures/project_with_nested_local/foo/pyproject.toml",
+      "bytes": 262,
+      "sha256": "dee80d9114ef7b981b15599ba55e52e63c3caac4b95ccb7e82981091f5676107"
+    },
+    {
+      "path": "tests/fixtures/project_with_nested_local/pyproject.toml",
+      "bytes": 324,
+      "sha256": "b4f50d07a0ef16d7a154787bfa79a408e9d1a58f46b6de4147b7a0424167d7b5"
+    },
+    {
+      "path": "tests/fixtures/project_with_nested_local/quix/pyproject.toml",
+      "bytes": 221,
+      "sha256": "9f390f2bf01c9d0983dc7944cf1e1f5367f13f9e2f3fd0f7e4781af68eb35e37"
+    },
+    {
+      "path": "tests/fixtures/project_with_setup/setup.py",
+      "bytes": 416,
+      "sha256": "3c762da95a57de68d94f7cac4799e843278516107bb4ef9a4db089c08059a2d0"
+    },
+    {
+      "path": "tests/fixtures/project_with_setup_calls_script/pyproject.toml",
+      "bytes": 105,
+      "sha256": "92bfb12c8aff9aadf3ba657f375dcdbd5c970e6271e12c037d19614cf236e2a1"
+    },
+    {
+      "path": "tests/fixtures/project_with_setup_calls_script/setup.py",
+      "bytes": 532,
+      "sha256": "538b212e324eb2a09b7c2855e8e6536007a575045bfc6fce2d965e4c364f0145"
+    },
+    {
+      "path": "tests/fixtures/pypi_reference/pyproject.toml",
+      "bytes": 383,
+      "sha256": "5ab2a16464ac202b186d0648e9ccd26ff464f9a4460a2f822223101be84f95b2"
+    },
+    {
+      "path": "tests/fixtures/sample_project/pyproject.toml",
+      "bytes": 1501,
+      "sha256": "1b6a346f9988c9e15f601c5aa1436ff0defacf9bd73bc75f1e51e6a79e9a02be"
+    },
+    {
+      "path": "tests/fixtures/scripts/pyproject.toml",
+      "bytes": 400,
+      "sha256": "cd85db609a81ce04ff0069f10e09269028de20f4119155f7b47f21aedba14155"
+    },
+    {
+      "path": "tests/fixtures/self_version_not_ok/pyproject.toml",
+      "bytes": 104,
+      "sha256": "48ff33dee29c404a9acba0dd0d4a00993abb1f26607aeef3d800d39a459b5efe"
+    },
+    {
+      "path": "tests/fixtures/self_version_not_ok_invalid_config/pyproject.toml",
+      "bytes": 124,
+      "sha256": "1f507c3d1c7b1705257a7c1fd62a146789bba0d74f911479c5fb74c07324c720"
+    },
+    {
+      "path": "tests/fixtures/self_version_ok/pyproject.toml",
+      "bytes": 105,
+      "sha256": "02fd4b5e56f29b0fcd3a73272a0dd7d4704c2fd3efde4c5b35b0874c1708389a"
+    },
+    {
+      "path": "tests/fixtures/simple_project/pyproject.toml",
+      "bytes": 875,
+      "sha256": "7e710f49ef4aebc81ca0aa79d7ec76efab3e53835ed993b8a471093412d1a470"
+    },
+    {
+      "path": "tests/fixtures/simple_project_legacy/pyproject.toml",
+      "bytes": 775,
+      "sha256": "dcc1b02fbcefe24e01fcf2ec373f20802788562796fde3f8794e1ad02ae88981"
+    },
+    {
+      "path": "tests/fixtures/up_to_date_lock/poetry.lock",
+      "bytes": 6404,
+      "sha256": "bead75cda3725c0d24f12004866e2f13679910f59e3e3105e03fee195c5a7282"
+    },
+    {
+      "path": "tests/fixtures/up_to_date_lock/pyproject.toml",
+      "bytes": 207,
+      "sha256": "3aba31d3c0ff3d10d1e381dc969a32a764d2b21032a1a764dbd934c614ad418a"
+    },
+    {
+      "path": "tests/fixtures/up_to_date_lock_non_package/poetry.lock",
+      "bytes": 6404,
+      "sha256": "1f4ffb43421b06f5ee47ff9ce7edd98e3bb00cc2db7d53433585c299f7180c7d"
+    },
+    {
+      "path": "tests/fixtures/up_to_date_lock_non_package/pyproject.toml",
+      "bytes": 190,
+      "sha256": "8a0f7e9faff7ad6a001915525a7cd7386215035a067df11bfb338f86cfc59ee0"
+    },
+    {
+      "path": "tests/fixtures/with-include/pyproject.toml",
+      "bytes": 1265,
+      "sha256": "a9a194f2ef6f248ae34270dea8313b7b107f8ae9be34938f58bc5efef4edd52a"
+    },
+    {
+      "path": "tests/fixtures/with_conditional_path_deps/demo_one/pyproject.toml",
+      "bytes": 153,
+      "sha256": "ded77015f289a8753b91ace966be7b501aa7d68a80982c8439968d8cae8eae0e"
+    },
+    {
+      "path": "tests/fixtures/with_conditional_path_deps/demo_two/pyproject.toml",
+      "bytes": 153,
+      "sha256": "ded77015f289a8753b91ace966be7b501aa7d68a80982c8439968d8cae8eae0e"
+    },
+    {
+      "path": "tests/fixtures/with_conditional_path_deps/pyproject.toml",
+      "bytes": 257,
+      "sha256": "bfe64757aeb74a768578fddd872ccbb28be63a718ce427328742698e2602c0ef"
+    },
+    {
+      "path": "tests/fixtures/with_explicit_pypi_and_other/pyproject.toml",
+      "bytes": 376,
+      "sha256": "70d17c5df8e1eb8b80f22b5cdf4321cb69eeef244d2ff8e5841179adce187576"
+    },
+    {
+      "path": "tests/fixtures/with_explicit_pypi_and_other_explicit/pyproject.toml",
+      "bytes": 408,
+      "sha256": "0ceb8662cbac37a005a3696f1776894157dc6d6f6e1e81e604552636778d5c3d"
+    },
+    {
+      "path": "tests/fixtures/with_explicit_pypi_no_other/pyproject.toml",
+      "bytes": 307,
+      "sha256": "1bc950b20e6deac27a8af3d4a091d5691ae5facafbfeaa0f38bf6460c1e0f0fd"
+    },
+    {
+      "path": "tests/fixtures/with_explicit_source/pyproject.toml",
+      "bytes": 358,
+      "sha256": "98d8f5804a8dbb401b3451c6d1c20f00fd6641f7d6626b4520f39357dbbfed1b"
+    },
+    {
+      "path": "tests/fixtures/with_local_config/pyproject.toml",
+      "bytes": 1337,
+      "sha256": "a6c7cff9f89210760da21c70ec294cd124269b32322d14e0bac4defe6d2deaa6"
+    },
+    {
+      "path": "tests/fixtures/with_multiple_dist_dir/pyproject.toml",
+      "bytes": 775,
+      "sha256": "dcc1b02fbcefe24e01fcf2ec373f20802788562796fde3f8794e1ad02ae88981"
+    },
+    {
+      "path": "tests/fixtures/with_multiple_readme_files/pyproject.toml",
+      "bytes": 371,
+      "sha256": "5a1cb8b8867934b32729379415228f3a3c85e38b239dd043609bdcc98061a418"
+    },
+    {
+      "path": "tests/fixtures/with_multiple_sources/pyproject.toml",
+      "bytes": 411,
+      "sha256": "feaff5c15103ff218d5ef1665604d41792631ee4c55bf132ec0eb0649752b885"
+    },
+    {
+      "path": "tests/fixtures/with_multiple_sources_pypi/pyproject.toml",
+      "bytes": 518,
+      "sha256": "5d47d14e98f66e42f0efd3337f1e9f232abb1daadcb633faf862165f5aae00ce"
+    },
+    {
+      "path": "tests/fixtures/with_multiple_supplemental_sources/pyproject.toml",
+      "bytes": 437,
+      "sha256": "f15df64835180c997e5a47d258e5045da4448ed7d5e268084cdca7f55db7badf"
+    },
+    {
+      "path": "tests/fixtures/with_path_dependency/bazz/pyproject.toml",
+      "bytes": 364,
+      "sha256": "4342e8a96dda0f18143f2d79f5ecd9180079fb4a3895d1c28ab2faecdb80e750"
+    },
+    {
+      "path": "tests/fixtures/with_path_dependency/poetry.lock",
+      "bytes": 3370,
+      "sha256": "575634440541463d52a710ec5f4cfe2acd2752ff13114dab3f437f40e5804bcc"
+    },
+    {
+      "path": "tests/fixtures/with_path_dependency/pyproject.toml",
+      "bytes": 305,
+      "sha256": "539552f7856116cb72d0661b0b12ad581a46f55ba4b63a42839601a91e1c0851"
+    },
+    {
+      "path": "tests/fixtures/with_primary_source_explicit/pyproject.toml",
+      "bytes": 337,
+      "sha256": "8221bda0c58b9f877456b15c35d7ead0c85068dc6b740eec8f7984bfad676e66"
+    },
+    {
+      "path": "tests/fixtures/with_primary_source_implicit/pyproject.toml",
+      "bytes": 316,
+      "sha256": "0018ee7f12e8a09788d9227e35a7883a669974302f077bc0042f5c26ac9fa1b6"
+    },
+    {
+      "path": "tests/fixtures/with_source/pyproject.toml",
+      "bytes": 1405,
+      "sha256": "43bbb8c43d87a9dcac1eccf36a0bc1c3aa282b07f66d91762a200fe9cac73548"
+    },
+    {
+      "path": "tests/fixtures/with_supplemental_source/pyproject.toml",
+      "bytes": 370,
+      "sha256": "04f0014ec9151e15b26651be92e4086282077a82ab54c6685a9bce2179f701c1"
+    },
+    {
+      "path": "tests/masonry/builders/fixtures/excluded_subpackage/pyproject.toml",
+      "bytes": 335,
+      "sha256": "dba3e3d0b002ba3cd59bb02164be4affefebd0c90c2384923f0ab190f29680df"
+    },
+    {
+      "path": "tests/utils/fixtures/pyproject.toml",
+      "bytes": 610,
+      "sha256": "284c4e43d786275f0c6e98d315b841e873be3eb4fc54c5706d38b2db6a3b82bb"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE",
+      "bytes": 1070,
+      "sha256": "1786f071a510648a24695f295117f02bae0bbf0fb7c6730aafe9c93a3e4bf7ee"
+    }
+  ]
+}

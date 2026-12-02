@@ -1,0 +1,1782 @@
+{
+  "id": "M03",
+  "commit": "c7cb6d5bfd6ea3aed768634ebbcb98cb7a523712",
+  "root": "experiments/syft-final/inputs/scoped/pilot-02/M03",
+  "excluded_directory_names": [
+    ".git",
+    ".pytest_cache",
+    ".venv",
+    "__pycache__",
+    "build",
+    "dist",
+    "docs",
+    "examples",
+    "fixtures",
+    "node_modules",
+    "out",
+    "target",
+    "test",
+    "tests",
+    "vendor",
+    "vendored",
+    "venv"
+  ],
+  "files": [
+    {
+      "path": ".deploystack/deploystack.yaml",
+      "bytes": 518,
+      "sha256": "22c23bcc9dcdd5ba28fd8674066261a23a9e5b4362064e6c967ab9d3e55bc283"
+    },
+    {
+      "path": ".deploystack/messages/description.txt",
+      "bytes": 247,
+      "sha256": "6067712ecbe29c4cff365866220a77b3845b746c2df3dd421eb72dea5e303e60"
+    },
+    {
+      "path": ".deploystack/messages/success.txt",
+      "bytes": 168,
+      "sha256": "be0db6b3f6941f92ed28dc3aeefe27f0170b202510ac0df6cf6e79fd553e4f73"
+    },
+    {
+      "path": ".deploystack/scripts/preinit.sh",
+      "bytes": 664,
+      "sha256": "0a90ae527f4fd1d6564f3b904a2d928a546551662281bcb618453102ab869ee9"
+    },
+    {
+      "path": ".deploystack/test.yaml",
+      "bytes": 1211,
+      "sha256": "e2c61f58ac5d46ca4d868947171aabd18dc106151d7b2f6384cf26569517f5b7"
+    },
+    {
+      "path": ".editorconfig",
+      "bytes": 401,
+      "sha256": "208e1c1ace14cfcefb382314ad874ba53f41f9d4ddd04600bb0391b1fd67a715"
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 201,
+      "sha256": "bc2aaa4c02fc04a73ba0b2eae744656dd00162c9a7127d808d4f092ed926c33b"
+    },
+    {
+      "path": ".github/auto-approve.yml",
+      "bytes": 841,
+      "sha256": "36cba984af98e7b8b791d1e6fbc055bffef55a0245b9c1b560bd56ab640c88a8"
+    },
+    {
+      "path": ".github/CODE_OF_CONDUCT.md",
+      "bytes": 1981,
+      "sha256": "978055388e79262ef236922024de4a152f25102f6c243b444e1d4531c51c6f28"
+    },
+    {
+      "path": ".github/CODEOWNERS",
+      "bytes": 282,
+      "sha256": "62e7705753357dbe6889e16017c8f36535c7473cd04d5ea96a6ff38ca63b0fed"
+    },
+    {
+      "path": ".github/CONTRIBUTING.md",
+      "bytes": 2163,
+      "sha256": "499bf43cfa4bfb17fffb6e33bfa393d93deb5c7b09e990f1fbc088384f34f728"
+    },
+    {
+      "path": ".github/header-checker-lint.yml",
+      "bytes": 1530,
+      "sha256": "6fffe02ae13ff0dc2fe60b5ff5aaa839b6670d4692df3f2deba42f9c151c6c2d"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug-report.md",
+      "bytes": 871,
+      "sha256": "6ffd399252400cdfc356c7288a4d5dbb40d31c5e957dee97a4dd4820ff9317f3"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature-request.md",
+      "bytes": 291,
+      "sha256": "63adfcfc791485a2434a9836ffda48774d1ce248fa159439277822f775f03498"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/other.md",
+      "bytes": 198,
+      "sha256": "bd54084422c7e3416f90e67459ce50739c7230e0351ddeb5ac546ab55b3a0440"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "bytes": 422,
+      "sha256": "f824f1476db71b280e570c173fdf3ad7f3fd488729b102d0cff3b918db1814f6"
+    },
+    {
+      "path": ".github/release-cluster/backend-config.yaml",
+      "bytes": 736,
+      "sha256": "8f6db32de437f61709d045b7c0550a7306ec908facb101e32c4d7aebdd8ab93e"
+    },
+    {
+      "path": ".github/release-cluster/frontend-config.yaml",
+      "bytes": 809,
+      "sha256": "cf769e674521110bc8405d9a3b66217845515c51ba1e56fe8ca95152bad72460"
+    },
+    {
+      "path": ".github/release-cluster/frontend-ingress.yaml",
+      "bytes": 1170,
+      "sha256": "d4027f339fa41b54c75124da05be56f426a9dde4b22dd75763657e486b395a76"
+    },
+    {
+      "path": ".github/release-cluster/frontend-service.yaml",
+      "bytes": 883,
+      "sha256": "39ec955c83f5bc3ca07bca291dd34eff210d206ec1e7a501177e3cce1726365c"
+    },
+    {
+      "path": ".github/release-cluster/managed-cert.yaml",
+      "bytes": 735,
+      "sha256": "cbcc281e060c8d37d625de05f35cc86e388f50c740ffb4db8eaeed3a6e94f5d9"
+    },
+    {
+      "path": ".github/release-cluster/README.md",
+      "bytes": 2472,
+      "sha256": "70b2fa0e92303a5bd5af39096686fdf7114e484e0b8afa928adffafe8ae0d37c"
+    },
+    {
+      "path": ".github/renovate.json5",
+      "bytes": 512,
+      "sha256": "7326be0ea672680b392622c29bb0dab88a6dff508f8a8e30d55389a484095693"
+    },
+    {
+      "path": ".github/SECURITY.md",
+      "bytes": 329,
+      "sha256": "f045875316dad6eeb3056355a05590e65d6d05ba9d000c03d096f4a70bff7fb2"
+    },
+    {
+      "path": ".github/snippet-bot.yml",
+      "bytes": 576,
+      "sha256": "6c98ab744ea5c0dd51cd43cf20b7113578bc65c3c65c352400acc2727f81c8de"
+    },
+    {
+      "path": ".github/terraform/main.tf",
+      "bytes": 4317,
+      "sha256": "4b56bba7414b5f52ddfbe8979e284db027428f1a54167d9fa05dd981e735bfe4"
+    },
+    {
+      "path": ".github/terraform/README.md",
+      "bytes": 997,
+      "sha256": "3864b7ac6f038420535b6c30c0d2da3b9ad37c9ad13f8e1ebc81ff40bfad1cc4"
+    },
+    {
+      "path": ".github/terraform/variables.tf",
+      "bytes": 844,
+      "sha256": "d2e262c41baaf9992de5f9759921da6f6d41771eb78e0042011540e3117fe90e"
+    },
+    {
+      "path": ".github/terraform/versions.tf",
+      "bytes": 750,
+      "sha256": "721992bc93ad8ebd92f84a1bc39a36d4f0f148c915522a82d9e2fa54614037a5"
+    },
+    {
+      "path": ".github/workflows/ci-main.yaml",
+      "bytes": 5781,
+      "sha256": "2447ce2be41eb5baa59ca56b943d391219c507a2a4f5df45e3c65bf0f3d87296"
+    },
+    {
+      "path": ".github/workflows/ci-pr.yaml",
+      "bytes": 2150,
+      "sha256": "fa4529f560ee87b5cf8b0a3c4b074c62afb2574e2c7bad938218595a6ac13436"
+    },
+    {
+      "path": ".github/workflows/cleanup.yaml",
+      "bytes": 2618,
+      "sha256": "7349bbe18c1ea5b3fcfdc37b845c556d02ef86b07fa6444a78abeb68ad035f6b"
+    },
+    {
+      "path": ".github/workflows/deploy-pr.yaml",
+      "bytes": 7925,
+      "sha256": "f809de9a18aa50d0c4e4e203f2218446b62341007bc7666eb14cb2bd3661a914"
+    },
+    {
+      "path": ".github/workflows/helm-chart-ci.yaml",
+      "bytes": 4491,
+      "sha256": "ab6ab5d32ae5709840c4e24d1d3f91d24dc177381835f1ddd862eaa48154f4ba"
+    },
+    {
+      "path": ".github/workflows/kubevious-manifests-ci.yaml",
+      "bytes": 1614,
+      "sha256": "895ab91809619c119b53e361c2327cc7ef1c9f395b235f526ed61fc31cdaae62"
+    },
+    {
+      "path": ".github/workflows/kustomize-build-ci.yaml",
+      "bytes": 1419,
+      "sha256": "d1f262c0b7942e7385228869600f01a013c0a2bd4144582e1687dce12c4612a6"
+    },
+    {
+      "path": ".github/workflows/make-release.yaml",
+      "bytes": 4057,
+      "sha256": "8c54ac5f660c249449df618d42e9928d114ef1d234eb8ee0b70b3f371d6b4c7f"
+    },
+    {
+      "path": ".github/workflows/README.md",
+      "bytes": 2720,
+      "sha256": "4a36fc1d71ae03d32aa169bf326265c0bb725c570928348b703b35a400f11d3b"
+    },
+    {
+      "path": ".github/workflows/terraform-validate-ci.yaml",
+      "bytes": 1130,
+      "sha256": "701b945a987dc2273c003cf6a92fe9da52441b8b6b527a16da37ff92c7fc2689"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 327,
+      "sha256": "ff88d1f0395b89bf3aa2d9e67fa135bdb1e7723df0f46183e599cc8d42d73ec9"
+    },
+    {
+      "path": "cloudbuild.yaml",
+      "bytes": 1490,
+      "sha256": "4665fc0d5b3658672d7f58722e2acc529239dd3f51fa54eb98335241dac4a4b7"
+    },
+    {
+      "path": "helm-chart/Chart.yaml",
+      "bytes": 1747,
+      "sha256": "a63143a1f7b90667ced4163db57e8d81d5d66c5a9437982d4a700573090543e4"
+    },
+    {
+      "path": "helm-chart/README.md",
+      "bytes": 2068,
+      "sha256": "c54c12b41fcc84bf9b0030d036e094ffff3f670b9c18a493f186b63d08cd0a5d"
+    },
+    {
+      "path": "helm-chart/templates/adservice.yaml",
+      "bytes": 4630,
+      "sha256": "03895b5281ebb5980adf47f6a9be9cd95bcf3952837f1a332360fa533324f91d"
+    },
+    {
+      "path": "helm-chart/templates/cartservice.yaml",
+      "bytes": 11557,
+      "sha256": "033763a0964d28b7b9b9a4d0d3bd12ffd1b78c0fe22bcd2771c5b1b426543e1c"
+    },
+    {
+      "path": "helm-chart/templates/checkoutservice.yaml",
+      "bytes": 6204,
+      "sha256": "107331577ffd4a9e5e2818436748a799ff9d75ff635747e0d9115ec80f654933"
+    },
+    {
+      "path": "helm-chart/templates/common.yaml",
+      "bytes": 1009,
+      "sha256": "96ad21e6b2f5078fe58f928e21c26c10e2cfa5264444957a7fb3f9f31795189e"
+    },
+    {
+      "path": "helm-chart/templates/currencyservice.yaml",
+      "bytes": 5413,
+      "sha256": "5b3b6ae0391ac2b263e3dddf9836e456bc8cf2568e02c2524a08d56f027c9e1b"
+    },
+    {
+      "path": "helm-chart/templates/emailservice.yaml",
+      "bytes": 5172,
+      "sha256": "8c9652d00d34dc75414b42b0885a03ffeda02b03ad403883195359f95afc2f25"
+    },
+    {
+      "path": "helm-chart/templates/frontend.yaml",
+      "bytes": 8919,
+      "sha256": "620540b303a4294963e627f80d5945c6a80a824b7a67a342769ce5e0988a5555"
+    },
+    {
+      "path": "helm-chart/templates/loadgenerator.yaml",
+      "bytes": 4775,
+      "sha256": "fa5b588f5e9d3c83fd4c12a6954cb2be10e7da29a52e37431fd5d1e77cb5cdc6"
+    },
+    {
+      "path": "helm-chart/templates/NOTES.txt",
+      "bytes": 960,
+      "sha256": "ff90ea8e468452070172ea64f52fb0315b52443e810cf5bc67b359fb3c293919"
+    },
+    {
+      "path": "helm-chart/templates/opentelemetry-collector.yaml",
+      "bytes": 8513,
+      "sha256": "2c503cf715d87025bb5aa7d84857045a093577e748e76236598acc5ed7a6e126"
+    },
+    {
+      "path": "helm-chart/templates/paymentservice.yaml",
+      "bytes": 5151,
+      "sha256": "c0fb2b9602a27990c41b5fcc31e149ca37d2ea23befc840634a455d024cc67da"
+    },
+    {
+      "path": "helm-chart/templates/productcatalogservice.yaml",
+      "bytes": 5799,
+      "sha256": "be8181a2939a44c3a32571596ce17b9617c58f233fecf2b0e75dcf80c40da001"
+    },
+    {
+      "path": "helm-chart/templates/recommendationservice.yaml",
+      "bytes": 5538,
+      "sha256": "f5b508d4fcabf72d480837e63b696c7fb55d466144a118552bc71758bb2f2851"
+    },
+    {
+      "path": "helm-chart/templates/shippingservice.yaml",
+      "bytes": 4981,
+      "sha256": "1069278d85c5ea30221fced4dd19c3e77455eb3900d692b234f68c163d592d77"
+    },
+    {
+      "path": "helm-chart/values.yaml",
+      "bytes": 5286,
+      "sha256": "4cc974ac64ec7fb513a6081e267d91448bd76a236e0b4cf75e1510597034f745"
+    },
+    {
+      "path": "istio-manifests/allow-egress-googleapis.yaml",
+      "bytes": 1192,
+      "sha256": "4e3489bfc0bfc0551452f6140b497a06e841e6ee1f86f1324c81a1b72a7f0806"
+    },
+    {
+      "path": "istio-manifests/frontend-gateway.yaml",
+      "bytes": 1103,
+      "sha256": "c71cb34d10ce680e1a1eb4dc40b2dd9ec6be15ad73916fbe6e3b8c098c777b38"
+    },
+    {
+      "path": "istio-manifests/frontend.yaml",
+      "bytes": 817,
+      "sha256": "d9015c739bb9bd35f4df1a3ad0980fdf411dab1bf1a40517d5269efaab5811f4"
+    },
+    {
+      "path": "kubernetes-manifests/adservice.yaml",
+      "bytes": 2033,
+      "sha256": "0ade8f5abc5edd0ee25d4e7cc423c9728fd3577b266ebd0ba09f9c725c16fb82"
+    },
+    {
+      "path": "kubernetes-manifests/cartservice.yaml",
+      "bytes": 3391,
+      "sha256": "e4ad956409551a90e7c2fc8065f285b65255e81bc15b7b722debf3a6ec761428"
+    },
+    {
+      "path": "kubernetes-manifests/checkoutservice.yaml",
+      "bytes": 2474,
+      "sha256": "84441514b468118abfcef95d5042e956db3ebce2f41ec8d3a0118d8950be0f9b"
+    },
+    {
+      "path": "kubernetes-manifests/currencyservice.yaml",
+      "bytes": 2043,
+      "sha256": "9719c00aa72236b8a72100f937719df1ef80f3c705894e8d6a2ac01acaec1382"
+    },
+    {
+      "path": "kubernetes-manifests/emailservice.yaml",
+      "bytes": 2046,
+      "sha256": "04a83d1dfe64bf3655a0d712dd0d6cf6d11aa1a67d8474a09b3eeeb2926d0021"
+    },
+    {
+      "path": "kubernetes-manifests/frontend.yaml",
+      "bytes": 4032,
+      "sha256": "3f74f35588c80760a25fda936d5d008fec4bd08b80282f66b4eae8e42f453e26"
+    },
+    {
+      "path": "kubernetes-manifests/kustomization.yaml",
+      "bytes": 1460,
+      "sha256": "56c411ecbc6e567c6c33913b9bc16f2667c9d5374dad0c7070015940a52e1974"
+    },
+    {
+      "path": "kubernetes-manifests/loadgenerator.yaml",
+      "bytes": 2881,
+      "sha256": "367a01bbd6cf160eac30f013269c20e3c978f14fa2b294446ae027cbdc91b875"
+    },
+    {
+      "path": "kubernetes-manifests/paymentservice.yaml",
+      "bytes": 2018,
+      "sha256": "8499a5f215e74ea0fa12cc37ff77b74aca55d14a59a8ae69a55fd7011174205f"
+    },
+    {
+      "path": "kubernetes-manifests/productcatalogservice.yaml",
+      "bytes": 2082,
+      "sha256": "a2d7d1eb5923b54ca37cfbe0a65da8c8ea10aad2d1cab24274b5cd64a96488d9"
+    },
+    {
+      "path": "kubernetes-manifests/README.md",
+      "bytes": 317,
+      "sha256": "2ed98a865924152336d2292e9c438c32195c393de262e51ebf99d26765242cd5"
+    },
+    {
+      "path": "kubernetes-manifests/recommendationservice.yaml",
+      "bytes": 2228,
+      "sha256": "ecdf5496ecd9b4543b6aaced38287be7ab1a019e3cb3e929a982c1dc9aa2179a"
+    },
+    {
+      "path": "kubernetes-manifests/shippingservice.yaml",
+      "bytes": 2016,
+      "sha256": "b10de1eab50accc163cd80b07fad8311aacb5ff6a0c0113c1ef770d3b7a418e2"
+    },
+    {
+      "path": "kustomize/base/adservice.yaml",
+      "bytes": 2106,
+      "sha256": "6dae935d91f372bab352f7d805572e685f049467f9fdc993500220a57e8da19f"
+    },
+    {
+      "path": "kustomize/base/cartservice.yaml",
+      "bytes": 3464,
+      "sha256": "e52d02664c85b4716f6450b0a4b39e8297b7fe0782968b429052c1c103cf0525"
+    },
+    {
+      "path": "kustomize/base/checkoutservice.yaml",
+      "bytes": 2547,
+      "sha256": "ec1a2a7ad2f360aa70370d69e425068430c19f6fba30fd605d6ed9cff18a6c27"
+    },
+    {
+      "path": "kustomize/base/currencyservice.yaml",
+      "bytes": 2116,
+      "sha256": "5f0b8ccd761858030329560d3528afabaadec92bb993c6489bd33c8fb72ff86b"
+    },
+    {
+      "path": "kustomize/base/emailservice.yaml",
+      "bytes": 2119,
+      "sha256": "a40c696283105d3219cd20f76a0b5085ab6da3f8c14959e0a202b80fc433b9ca"
+    },
+    {
+      "path": "kustomize/base/frontend.yaml",
+      "bytes": 4105,
+      "sha256": "89381e6ac7980a9a81d501c728621f3e5005e25ea2122952c133b810ec4667c4"
+    },
+    {
+      "path": "kustomize/base/kustomization.yaml",
+      "bytes": 893,
+      "sha256": "b8d7a9d1b2e5f6dce8025c476f8b27a803d51cad81d24c037270bdb571505fdb"
+    },
+    {
+      "path": "kustomize/base/loadgenerator.yaml",
+      "bytes": 2954,
+      "sha256": "33b27fd395d9bd4f282a3cfb80836a2f8afcb25b036d6e87fb2cdb571a7a5b02"
+    },
+    {
+      "path": "kustomize/base/paymentservice.yaml",
+      "bytes": 2091,
+      "sha256": "5e5b1653b9c1a890589388c69efa396109c43f47e218b4cd190dda6646381ed9"
+    },
+    {
+      "path": "kustomize/base/productcatalogservice.yaml",
+      "bytes": 2155,
+      "sha256": "18803933c1dcc8647ccf7120ab1e4d6906243c6d42a67191410457b23a4c99ad"
+    },
+    {
+      "path": "kustomize/base/recommendationservice.yaml",
+      "bytes": 2301,
+      "sha256": "abd0a35177926fead99563cfb756c5f4cc8b64a5396c0c00a8bcf339742067d9"
+    },
+    {
+      "path": "kustomize/base/shippingservice.yaml",
+      "bytes": 2089,
+      "sha256": "e55d540daccd1e0f35b203040a4be5908e7f8c0fe03e3e9471c92e68d2e30410"
+    },
+    {
+      "path": "kustomize/components/alloydb/kustomization.yaml",
+      "bytes": 3245,
+      "sha256": "46a2fec8ce7a6d8b4d41fca345c40e8d37e36b95707209b816e2831b94478e49"
+    },
+    {
+      "path": "kustomize/components/alloydb/README.md",
+      "bytes": 7496,
+      "sha256": "811b4374a32a10f0610cecf6e7a6fb5690e8b02174f34e09922ff3d4b79c50af"
+    },
+    {
+      "path": "kustomize/components/container-images-registry/kustomization.yaml",
+      "bytes": 2242,
+      "sha256": "5a0dd935f57cfd35effd1f1d71b8a3a3ffd99dbbed8db064a9874ab2eb699644"
+    },
+    {
+      "path": "kustomize/components/container-images-registry/README.md",
+      "bytes": 1477,
+      "sha256": "461ce27a9cc3d528127660c13265c08970de9a9b6636ebe0646613ba8d97a3b0"
+    },
+    {
+      "path": "kustomize/components/container-images-tag/kustomization.yaml",
+      "bytes": 1954,
+      "sha256": "5a061db6cae636a37c859db94c8c841862252ac3a688ba00fb569729ad375f27"
+    },
+    {
+      "path": "kustomize/components/container-images-tag/README.md",
+      "bytes": 1702,
+      "sha256": "e2684e4c0c5585f9fab816e66ab65e667fa41c973b1a2c81c7cecd7ca96522af"
+    },
+    {
+      "path": "kustomize/components/container-images-tag-suffix/kustomization.yaml",
+      "bytes": 2063,
+      "sha256": "dd4960d01ce9ebc584c2377005cc9dd51e9464ab5c0a50c42b2290d6d5f2ecc2"
+    },
+    {
+      "path": "kustomize/components/container-images-tag-suffix/README.md",
+      "bytes": 2245,
+      "sha256": "c87da462c9ba6751f1522d3df0cea745a1113c028cec190b58dcfc2ca4ce22a7"
+    },
+    {
+      "path": "kustomize/components/custom-base-url/kustomization.yaml",
+      "bytes": 1100,
+      "sha256": "041d44dd9826a1f7f39f4082875c9665f3ec289522ab390df9cf3efdf1448e69"
+    },
+    {
+      "path": "kustomize/components/custom-base-url/README.md",
+      "bytes": 1808,
+      "sha256": "b2f46269ab140190c164f7d454419d2a7c23e913037f3aafafd0818041fc5201"
+    },
+    {
+      "path": "kustomize/components/cymbal-branding/kustomization.yaml",
+      "bytes": 906,
+      "sha256": "f236fbef8047c778e75557aa4a26ed18b8296b27aec4b96c2448016297ea6cab"
+    },
+    {
+      "path": "kustomize/components/cymbal-branding/README.md",
+      "bytes": 1402,
+      "sha256": "0a7e566ab9e9eb37e425db7872c5d1f588ff3dd8bbfb01002c8b25cac4deb5fb"
+    },
+    {
+      "path": "kustomize/components/google-cloud-operations/collector-model.png",
+      "bytes": 15368,
+      "sha256": "ca90be23bf7138ecd2fa41fc8f3f32fb6863d1c9d084a955495173cdc6bc828f"
+    },
+    {
+      "path": "kustomize/components/google-cloud-operations/kustomization.yaml",
+      "bytes": 4932,
+      "sha256": "fa7ba2cd068fc6d06946b24dbed9e2f0b4a01311e5d5294159f59068e9192a68"
+    },
+    {
+      "path": "kustomize/components/google-cloud-operations/otel-collector.yaml",
+      "bytes": 4063,
+      "sha256": "0a71fbd75c7e1833de91f582708781ee6517c311de98e652f2b53deee41d72cf"
+    },
+    {
+      "path": "kustomize/components/google-cloud-operations/README.md",
+      "bytes": 5688,
+      "sha256": "192e69975d8a1694bc055d9de4f87233f1857cb3571cd0384176b11ecddc3416"
+    },
+    {
+      "path": "kustomize/components/memorystore/kustomization.yaml",
+      "bytes": 1310,
+      "sha256": "97e875ec8f95c947c49c2d69852e8535d8917f3b347ada1749158815e9f4fab7"
+    },
+    {
+      "path": "kustomize/components/memorystore/README.md",
+      "bytes": 2710,
+      "sha256": "d81e9a81bb62c232f23089a8fc36037d13b8cb7577f717df81ed6700bd2acf95"
+    },
+    {
+      "path": "kustomize/components/network-policies/kustomization.yaml",
+      "bytes": 1114,
+      "sha256": "7b9d46f5a08cf330dfd9d6eda0f848e969b2ab93556a1671528410a2a633969c"
+    },
+    {
+      "path": "kustomize/components/network-policies/network-policy-adservice.yaml",
+      "bytes": 905,
+      "sha256": "17950bae1ef0f49cb434734c37812fd741ad28c0d05a3fb790d79a4d56d23089"
+    },
+    {
+      "path": "kustomize/components/network-policies/network-policy-cartservice.yaml",
+      "bytes": 980,
+      "sha256": "71e5539804cb66b077fa9e056bddcded9d1e42f25981dace499f77aca1e5d1d3"
+    },
+    {
+      "path": "kustomize/components/network-policies/network-policy-checkoutservice.yaml",
+      "bytes": 917,
+      "sha256": "7262307fe4cd20c8714ba503c1b198fc7607fceead9713e3eb11707c3d2affdd"
+    },
+    {
+      "path": "kustomize/components/network-policies/network-policy-currencyservice.yaml",
+      "bytes": 988,
+      "sha256": "d73e6c0ab0d72f9ad4698968a8d2c33d11807f942e871dc4e89370e4b34e3b98"
+    },
+    {
+      "path": "kustomize/components/network-policies/network-policy-deny-all.yaml",
+      "bytes": 718,
+      "sha256": "b652eb906e44e1f1528744dec34cc0548403e7bef2b35ada93b289baedfe4457"
+    },
+    {
+      "path": "kustomize/components/network-policies/network-policy-emailservice.yaml",
+      "bytes": 918,
+      "sha256": "dc4d2e9c1866ecb2c84ff18b167ced8b855b39862aa56f255d746d61e3885aee"
+    },
+    {
+      "path": "kustomize/components/network-policies/network-policy-frontend.yaml",
+      "bytes": 786,
+      "sha256": "c596bc8def5e75a06f92a63a86be84d6d592172a7348d5f9aa184348b9e7e604"
+    },
+    {
+      "path": "kustomize/components/network-policies/network-policy-loadgenerator.yaml",
+      "bytes": 766,
+      "sha256": "19b0b5d5fa047c5e689b6bb464c41fdf1ef4b0f7f8b3473d81408a44fd1c927f"
+    },
+    {
+      "path": "kustomize/components/network-policies/network-policy-paymentservice.yaml",
+      "bytes": 923,
+      "sha256": "17939596207035d2152261552a3bb589921e85a4ca3d55630c552d3284ba85fb"
+    },
+    {
+      "path": "kustomize/components/network-policies/network-policy-productcatalogservice.yaml",
+      "bytes": 1077,
+      "sha256": "198e957a61c568d2688209b4304df3df8101fc117b83f196d26b42dc7b24db91"
+    },
+    {
+      "path": "kustomize/components/network-policies/network-policy-recommendationservice.yaml",
+      "bytes": 929,
+      "sha256": "de3d1237841711a5e39d85ed475e35f60d155f6f0ce076c0f61496a0f198c117"
+    },
+    {
+      "path": "kustomize/components/network-policies/network-policy-redis.yaml",
+      "bytes": 911,
+      "sha256": "2b80b55480bda5e31cd9f39e8e4c741931a904a9ba3f329087352b1de994c069"
+    },
+    {
+      "path": "kustomize/components/network-policies/network-policy-shippingservice.yaml",
+      "bytes": 989,
+      "sha256": "e2cfc2c833955a478fc8072d387b6e2b6a8eb5ec5bfa90c8225db8b8d1b3c876"
+    },
+    {
+      "path": "kustomize/components/network-policies/README.md",
+      "bytes": 3436,
+      "sha256": "d9af7d6ed0d63c7dc357171fff2e2509a3dddcd0db91df302c70d4fcfbedd9d7"
+    },
+    {
+      "path": "kustomize/components/non-public-frontend/kustomization.yaml",
+      "bytes": 804,
+      "sha256": "3d318cd221fb934f6e357dc9d444d77573e7578b12a7372b6bc82aae0b9d3133"
+    },
+    {
+      "path": "kustomize/components/non-public-frontend/README.md",
+      "bytes": 1008,
+      "sha256": "f38c95e5746cd799b059786627c9f1d4159b049f91402f7593e67a0db4194256"
+    },
+    {
+      "path": "kustomize/components/service-mesh-istio/allow-egress-googleapis.yaml",
+      "bytes": 1192,
+      "sha256": "4e3489bfc0bfc0551452f6140b497a06e841e6ee1f86f1324c81a1b72a7f0806"
+    },
+    {
+      "path": "kustomize/components/service-mesh-istio/frontend-gateway.yaml",
+      "bytes": 1063,
+      "sha256": "e68361d8673d5fa69ace53fe5ec8fe06394b8ed556329d00c55474bca75b91df"
+    },
+    {
+      "path": "kustomize/components/service-mesh-istio/frontend.yaml",
+      "bytes": 817,
+      "sha256": "d9015c739bb9bd35f4df1a3ad0980fdf411dab1bf1a40517d5269efaab5811f4"
+    },
+    {
+      "path": "kustomize/components/service-mesh-istio/kustomization.yaml",
+      "bytes": 932,
+      "sha256": "1d735cc45b557fe01e348aa583a19ed3af0f2caabcde09c8cd6ad1b9b2b0261a"
+    },
+    {
+      "path": "kustomize/components/service-mesh-istio/README.md",
+      "bytes": 12787,
+      "sha256": "9844fb076700b9498a4823cbd4a9eb8ad2dd32fbcb0f9faa4d0fea5b582ad231"
+    },
+    {
+      "path": "kustomize/components/shopping-assistant/kustomization.yaml",
+      "bytes": 951,
+      "sha256": "f1ff7e22a599f82f838bfcf81205f8d1cf740df3d8704fa5b1962bb5ffc9d9e2"
+    },
+    {
+      "path": "kustomize/components/shopping-assistant/README.md",
+      "bytes": 5386,
+      "sha256": "017a3886efb62e74158960480ca18b92d4a381feb08a292e968cbdb42745a0c4"
+    },
+    {
+      "path": "kustomize/components/shopping-assistant/scripts/1_deploy_alloydb_infra.sh",
+      "bytes": 7176,
+      "sha256": "ff86748375cf3b21d1f5310833b3516c8b82ee0594eb774cf4da9e7eeafeaed9"
+    },
+    {
+      "path": "kustomize/components/shopping-assistant/scripts/2_create_populate_alloydb_tables.sh",
+      "bytes": 2912,
+      "sha256": "38e0ed1522d65f6dcdd01eff7eb0a5677a68a647e9997ec6c056fbc4ac93efcc"
+    },
+    {
+      "path": "kustomize/components/shopping-assistant/scripts/generate_sql_from_products.py",
+      "bytes": 1666,
+      "sha256": "8c2ff2d57cc52568dbd10439acf1b400f09d63a703d24ab58f0293b07e788ef8"
+    },
+    {
+      "path": "kustomize/components/shopping-assistant/shoppingassistantservice.yaml",
+      "bytes": 2550,
+      "sha256": "181ffc9457727462f5320a48e3810fb1631e22fc46d745821e2ed17f4f7b1ceb"
+    },
+    {
+      "path": "kustomize/components/single-shared-session/kustomization.yaml",
+      "bytes": 969,
+      "sha256": "6d114c4aa13db271f5ac87104b1e88f58f11c646407beba05af92947b780cfde"
+    },
+    {
+      "path": "kustomize/components/single-shared-session/README.md",
+      "bytes": 1071,
+      "sha256": "d8a8f35c0eacaeb22c746ea0bb34d5aa69a749c6892c105467f32e6b737dfab1"
+    },
+    {
+      "path": "kustomize/components/spanner/kustomization.yaml",
+      "bytes": 1698,
+      "sha256": "7106c65b28e022d1c921713f47dfc4ee76179d35c7849cd036800d7fabc70f21"
+    },
+    {
+      "path": "kustomize/components/spanner/README.md",
+      "bytes": 4328,
+      "sha256": "c478c1aac5a83a3229fbe4617c752a803cf5c201a932a5a065653d29ed65fc4c"
+    },
+    {
+      "path": "kustomize/components/without-loadgenerator/delete-loadgenerator.patch.yaml",
+      "bytes": 84,
+      "sha256": "6d9964a977266ee68852bad1e4818363cf12783e384449ab7d90fac5dc45fe22"
+    },
+    {
+      "path": "kustomize/components/without-loadgenerator/kustomization.yaml",
+      "bytes": 686,
+      "sha256": "c90e5514cb72569fd01f29d3725a1871d19d160a7c47745b1b8c6e73081e7ae6"
+    },
+    {
+      "path": "kustomize/components/without-loadgenerator/README.md",
+      "bytes": 1065,
+      "sha256": "24bf3446c673ff12d802a1dd9b6ca9d04c71d9874458c53470b7345ef9fdbde9"
+    },
+    {
+      "path": "kustomize/kustomization.yaml",
+      "bytes": 1183,
+      "sha256": "176a4cdd49bdd2df20af37a73ad009b77973bf1556bbfe85de5012ce01fb6292"
+    },
+    {
+      "path": "kustomize/README.md",
+      "bytes": 7577,
+      "sha256": "3a2fe58ee70b555aa67a337c22de62b730f8fe5edf9512d77bd1daaad4b71c05"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "protos/demo.proto",
+      "bytes": 6155,
+      "sha256": "b1f2fa42c0a9305211bf51fba7d8b5832cd3defd7b8855c327ebd5b1f0f86884"
+    },
+    {
+      "path": "protos/grpc/health/v1/health.proto",
+      "bytes": 1288,
+      "sha256": "e3dcdb0521341163897c6b87b3c92dd559a44a7cb1330f8f3bbcc2b0027fdd67"
+    },
+    {
+      "path": "README.md",
+      "bytes": 12270,
+      "sha256": "bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "path": "release/istio-manifests.yaml",
+      "bytes": 2244,
+      "sha256": "6d32e7b84b4be21c738ed15e7de3a94f9c29e7f804ea5dab43f802d7310f3f66"
+    },
+    {
+      "path": "release/kubernetes-manifests.yaml",
+      "bytes": 22638,
+      "sha256": "ae3c20181c051048e6a5cae51fa530681affa4043ba60ae95d4f39e1262f2744"
+    },
+    {
+      "path": "skaffold.yaml",
+      "bytes": 3412,
+      "sha256": "04ce2acc42fdcdc3378fdeda1e9a5769a307663e8d22306c1eb5d081c6627b08"
+    },
+    {
+      "path": "src/adservice/.gradle/8.14.5/checksums/checksums.lock",
+      "bytes": 17,
+      "sha256": "36dd5d144d942070b08779c51470513d02a8d4d7c929490d9dd2e1197bb0abc3"
+    },
+    {
+      "path": "src/adservice/.gradle/8.14.5/checksums/md5-checksums.bin",
+      "bytes": 18797,
+      "sha256": "20df7ae624ffb1a68e351f4d6d869b80bd2f996c95d6f692831574733864d8a2"
+    },
+    {
+      "path": "src/adservice/.gradle/8.14.5/checksums/sha1-checksums.bin",
+      "bytes": 19307,
+      "sha256": "dce8df25d5bffcb9fcdc84c187b801bd782410c276a7e5eb80d2591a794524d3"
+    },
+    {
+      "path": "src/adservice/.gradle/8.14.5/fileChanges/last-build.bin",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "src/adservice/.gradle/8.14.5/fileHashes/fileHashes.bin",
+      "bytes": 18547,
+      "sha256": "dc15a9d2809e0b8dc8ad340954ba33605a7d15dde3f45819245b658a1d93e982"
+    },
+    {
+      "path": "src/adservice/.gradle/8.14.5/fileHashes/fileHashes.lock",
+      "bytes": 17,
+      "sha256": "72555d48fdeff495d6913abd4f300fbf633196ab3274e866ee6026e4f0e71958"
+    },
+    {
+      "path": "src/adservice/.gradle/8.14.5/gc.properties",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/adservice/.gradle/buildOutputCleanup/buildOutputCleanup.lock",
+      "bytes": 17,
+      "sha256": "9776d592943938460fa6ddf1ab60e3f4e7e004ef8b56162cde641384f99c9ef2"
+    },
+    {
+      "path": "src/adservice/.gradle/buildOutputCleanup/cache.properties",
+      "bytes": 54,
+      "sha256": "cb175780e9a7cefd4f0bab3741a51e8b4f7257562713c42991b862fb0264ef12"
+    },
+    {
+      "path": "src/adservice/.gradle/vcs-1/gc.properties",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/adservice/build.gradle",
+      "bytes": 3629,
+      "sha256": "964cb960856a40aa33f17b44483e783fd57c9a9ec01f9568e33e8fdf1b385fc7"
+    },
+    {
+      "path": "src/adservice/Dockerfile",
+      "bytes": 1582,
+      "sha256": "298774ff7d60cc6d1d6f1e86602211ae7804e796ad430180e841a6c9e71c714d"
+    },
+    {
+      "path": "src/adservice/genproto.sh",
+      "bytes": 796,
+      "sha256": "c59b090f3cd5425b56bbc26e2e73604c63464f4e2750218ed1da5b2837d5ba83"
+    },
+    {
+      "path": "src/adservice/gradle/wrapper/gradle-wrapper.jar",
+      "bytes": 43764,
+      "sha256": "7d3a4ac4de1c32b59bc6a4eb8ecb8e612ccd0cf1ae1e99f66902da64df296172"
+    },
+    {
+      "path": "src/adservice/gradle/wrapper/gradle-wrapper.properties",
+      "bytes": 253,
+      "sha256": "cc9996e1b641176fded450c88cecacbb1c06bb7c4e111d2f11f0164af143cfbe"
+    },
+    {
+      "path": "src/adservice/gradlew",
+      "bytes": 8733,
+      "sha256": "b187b4c52e749f5760afdd6fadc31b2a98ad35fb249bf0dff03b72650f320409"
+    },
+    {
+      "path": "src/adservice/gradlew.bat",
+      "bytes": 2843,
+      "sha256": "94102713eb8fb22d032397924c0f38ab2da783ba60d07054339f1190a0c4e2cd"
+    },
+    {
+      "path": "src/adservice/README.md",
+      "bytes": 634,
+      "sha256": "363d8d5e709a15b0813fa88d6b375435d86646f82f78e0c942b7883523ef91d0"
+    },
+    {
+      "path": "src/adservice/settings.gradle",
+      "bytes": 33,
+      "sha256": "a3ae96ed68d7cc84389e8264e9e13e08c8dff4a7f5747449c1e126c1608b898e"
+    },
+    {
+      "path": "src/adservice/src/main/java/hipstershop/AdService.java",
+      "bytes": 7891,
+      "sha256": "1123688864c953494dd2625abcd8123c0ce7c7c5a233a1676e2d901f80b6be50"
+    },
+    {
+      "path": "src/adservice/src/main/java/hipstershop/AdServiceClient.java",
+      "bytes": 3864,
+      "sha256": "75b8b2fef3350c7831ac0cfb65d3b48f1c14e3b870c6017f44044e19ff48f2f4"
+    },
+    {
+      "path": "src/adservice/src/main/proto/demo.proto",
+      "bytes": 6069,
+      "sha256": "850feb8b21f5e40adc72d86f85f0c978f460e7d6e0735994ea3dff08228ea57a"
+    },
+    {
+      "path": "src/adservice/src/main/resources/log4j2.xml",
+      "bytes": 1850,
+      "sha256": "c7db1c4965adf5fe3e95fb0488cd7e6fdca93e88fca9d3acc85cd0def1757403"
+    },
+    {
+      "path": "src/cartservice/cartservice.sln",
+      "bytes": 2809,
+      "sha256": "5441a4749f82326525f1137a6dfdae7d9a0d68896f1059c6dbcdaa5ffcf8dc69"
+    },
+    {
+      "path": "src/cartservice/src/.dockerignore",
+      "bytes": 52,
+      "sha256": "6fbd265c6e0bbc1649dd1b16589c5b7a95b832043eaefe6db5f0e3520aebf05e"
+    },
+    {
+      "path": "src/cartservice/src/appsettings.json",
+      "bytes": 288,
+      "sha256": "29a497efc52b5c669e04588bb717f0fdf422bf59e7ce34a0a9dbd787075b2ed0"
+    },
+    {
+      "path": "src/cartservice/src/cartservice.csproj",
+      "bytes": 715,
+      "sha256": "256b767fad32bc8e0eeee598b695e820368774c1e7c503d101365404106509b5"
+    },
+    {
+      "path": "src/cartservice/src/cartstore/AlloyDBCartStore.cs",
+      "bytes": 6653,
+      "sha256": "35101d96d55d784904a9647fa57b53cffe7a169b6dbd2f233dfe3eeacc4066f2"
+    },
+    {
+      "path": "src/cartservice/src/cartstore/ICartStore.cs",
+      "bytes": 898,
+      "sha256": "a40beae831f84fc6d5426048f8bbe27805c661bb7ffdcf4249ddabc7c08f1d51"
+    },
+    {
+      "path": "src/cartservice/src/cartstore/RedisCartStore.cs",
+      "bytes": 3930,
+      "sha256": "266b42a97526d1790ddb308453bdf0bfb74cc398676b56a978d685db0e3c6ce6"
+    },
+    {
+      "path": "src/cartservice/src/cartstore/SpannerCartStore.cs",
+      "bytes": 7609,
+      "sha256": "271fa47f361153564f9d68c2f68eddf2c4e9b342418c2c160a7d7c8b16a90187"
+    },
+    {
+      "path": "src/cartservice/src/Dockerfile",
+      "bytes": 1589,
+      "sha256": "2b79faa2ddc46ef1c4f1e480385991f1b1d10a7073119c9757b8dccfab6b9ceb"
+    },
+    {
+      "path": "src/cartservice/src/Dockerfile.debug",
+      "bytes": 1312,
+      "sha256": "1b7ca06454445871ed91d829c0321ae124a2646eb0206a79588f32a9739a8401"
+    },
+    {
+      "path": "src/cartservice/src/Program.cs",
+      "bytes": 928,
+      "sha256": "d3c4754449155f7522bd9f92c7c71836635523a32bb40a9a3fea6e9cb103a453"
+    },
+    {
+      "path": "src/cartservice/src/protos/Cart.proto",
+      "bytes": 1210,
+      "sha256": "4063800d81cf560f9756cc16b66ec38b6b5f6f5898061ac34d714f573f7b9a42"
+    },
+    {
+      "path": "src/cartservice/src/services/CartService.cs",
+      "bytes": 1707,
+      "sha256": "6a65fa637f6c73f3e2224a3619f1853fa7fe4f7e30c9ba0425305090d9bc49bf"
+    },
+    {
+      "path": "src/cartservice/src/services/HealthCheckService.cs",
+      "bytes": 1415,
+      "sha256": "29aed6796c9e9c92e07527845f28a6508a00b2e9368c78566f29dd6de0971c70"
+    },
+    {
+      "path": "src/cartservice/src/Startup.cs",
+      "bytes": 3293,
+      "sha256": "84096b280c9435b2be1c19eb691556930199731a8cace52d517c1a3aeecac4ad"
+    },
+    {
+      "path": "src/checkoutservice/.dockerignore",
+      "bytes": 8,
+      "sha256": "e15b1b0e0f10012abb6f06891455da689a7a4ff323b70ce46144d8611b7d4d8a"
+    },
+    {
+      "path": "src/checkoutservice/Dockerfile",
+      "bytes": 1543,
+      "sha256": "78ae8494baa4b8efe062dd2afa2ed85265d31403c40e35e30c4a4527fd54585c"
+    },
+    {
+      "path": "src/checkoutservice/genproto/demo.pb.go",
+      "bytes": 89615,
+      "sha256": "799971d468d1e66e0d7fce8930ce74f8f1c894bf8425c50cad44c2a9b40cd9af"
+    },
+    {
+      "path": "src/checkoutservice/genproto/demo_grpc.pb.go",
+      "bytes": 47595,
+      "sha256": "70bb93b42e93399bf30d9971b6568244d0fa2eb1cb4757f967354810601dc916"
+    },
+    {
+      "path": "src/checkoutservice/genproto.sh",
+      "bytes": 905,
+      "sha256": "167aeb0ea7f5abffeeed2f202d6065c8689e20a3454285e18ddfc19b6c88c5c7"
+    },
+    {
+      "path": "src/checkoutservice/go.mod",
+      "bytes": 2245,
+      "sha256": "2491e02978e9d70a0bea3306e64ddc03a9dba30e7ab65898ff64a74cf1e1911b"
+    },
+    {
+      "path": "src/checkoutservice/go.sum",
+      "bytes": 25207,
+      "sha256": "6aca98e3d1d9f23d61e5bc9e23ced3d0032ea6b4c59e18d51c8042077c370baa"
+    },
+    {
+      "path": "src/checkoutservice/main.go",
+      "bytes": 12496,
+      "sha256": "332ba3030a15489d6acb6aa4b7b74d37a2f90a6ed313d5b7738b245e56f38645"
+    },
+    {
+      "path": "src/checkoutservice/money/money.go",
+      "bytes": 3990,
+      "sha256": "c7e81c0e8e24cafce6ccf35b9846d76cea114969998355db34d01169687e67f3"
+    },
+    {
+      "path": "src/checkoutservice/money/money_test.go",
+      "bytes": 7927,
+      "sha256": "a975381b0fec7a2a83f8ec83730157f91958de7577f03a1675300d015f027055"
+    },
+    {
+      "path": "src/checkoutservice/README.md",
+      "bytes": 123,
+      "sha256": "6c5e1bebc29e5aba859054e8d698f766a33d6a76aa507989be49682233044a51"
+    },
+    {
+      "path": "src/currencyservice/.dockerignore",
+      "bytes": 24,
+      "sha256": "6654811cb951dbab117129d0bc1c5bcdafc8b136140d43a6b10e4f433155dfb1"
+    },
+    {
+      "path": "src/currencyservice/.gitignore",
+      "bytes": 14,
+      "sha256": "4d56952b0fb13bf8f9b6c13a6d4c34a075bac3af447636a1df4335d7576e2f97"
+    },
+    {
+      "path": "src/currencyservice/client.js",
+      "bytes": 1826,
+      "sha256": "b6f8cf5fec705489ab0d99add0e1a55b8e2b3580e4981e599270258330ae58e2"
+    },
+    {
+      "path": "src/currencyservice/data/currency_conversion.json",
+      "bytes": 635,
+      "sha256": "19a38bb8616729b4562c0319a7d2e4f4d99cc2eddf2e56fab7006c6e46f5c23e"
+    },
+    {
+      "path": "src/currencyservice/Dockerfile",
+      "bytes": 1330,
+      "sha256": "a726f1bc990cbef1539cc8869a0076249733e6f0644e0053e9af58bdcd9b14a1"
+    },
+    {
+      "path": "src/currencyservice/genproto.sh",
+      "bytes": 787,
+      "sha256": "c45020a98b9ce5ba32fcb9aa802056ea00bb8f2a28f03a3267b7aaf919369d55"
+    },
+    {
+      "path": "src/currencyservice/package-lock.json",
+      "bytes": 131657,
+      "sha256": "d50d0a2083c670c8d04b93ab81b536a42f0728ff3490e2ed9d53f92f3f0608aa"
+    },
+    {
+      "path": "src/currencyservice/package.json",
+      "bytes": 896,
+      "sha256": "55ce04d89842901925939b12cfb9ec1a76cf36676fe72524de45f4c7bee62f8b"
+    },
+    {
+      "path": "src/currencyservice/proto/demo.proto",
+      "bytes": 6069,
+      "sha256": "850feb8b21f5e40adc72d86f85f0c978f460e7d6e0735994ea3dff08228ea57a"
+    },
+    {
+      "path": "src/currencyservice/proto/grpc/health/v1/health.proto",
+      "bytes": 1288,
+      "sha256": "e3dcdb0521341163897c6b87b3c92dd559a44a7cb1330f8f3bbcc2b0027fdd67"
+    },
+    {
+      "path": "src/currencyservice/server.js",
+      "bytes": 5429,
+      "sha256": "a454283f8c5f8c22cbb22a0b6ad5d8c2cef416572be3eb02396b8c67e7937c16"
+    },
+    {
+      "path": "src/emailservice/demo_pb2.py",
+      "bytes": 10536,
+      "sha256": "a605a10f0749179a35eb4b7ff50d2a27707f39e673e11783a28c40583c9e61f2"
+    },
+    {
+      "path": "src/emailservice/demo_pb2_grpc.py",
+      "bytes": 30091,
+      "sha256": "f9fcb1122a83a765d4b86bd35b63d76f72546aa2b623732d5c73b86ac1103c92"
+    },
+    {
+      "path": "src/emailservice/Dockerfile",
+      "bytes": 1472,
+      "sha256": "210978a1c6e3bb24468a78a4274fa914d112dd6eda0d7af259277fc481344c98"
+    },
+    {
+      "path": "src/emailservice/email_client.py",
+      "bytes": 1238,
+      "sha256": "1fc33df6a833be0383f3ccf05107526f8747926badcbe59888268459dcb0d040"
+    },
+    {
+      "path": "src/emailservice/email_server.py",
+      "bytes": 6597,
+      "sha256": "942ad730bdc04007c84b7cda038b58b68498f344d8233a0384a40991ccd574f4"
+    },
+    {
+      "path": "src/emailservice/genproto.sh",
+      "bytes": 767,
+      "sha256": "2881514a231b192de728426444d8f8f4f5a2b7f31f007c0702ae822ac8772f5a"
+    },
+    {
+      "path": "src/emailservice/logger.py",
+      "bytes": 1542,
+      "sha256": "658d49bcd5d3eee318bd7fc5085243d3ee37aa14077d97ad6bdfd4d924992a51"
+    },
+    {
+      "path": "src/emailservice/requirements.in",
+      "bytes": 273,
+      "sha256": "efd4f1d93e7b3291c4a29008b6a7e5f93243bd1ac6ceedd16fb109f3d0188404"
+    },
+    {
+      "path": "src/emailservice/requirements.txt",
+      "bytes": 3160,
+      "sha256": "5b8b1c8de44d4b3afdd157e286b149926b2841063f339af0dfe40c25aeb84509"
+    },
+    {
+      "path": "src/emailservice/templates/confirmation.html",
+      "bytes": 1916,
+      "sha256": "67a002f46463ce51332a79c8f4c60c7317ced1e3e591c4096dc27f9b6a7a445c"
+    },
+    {
+      "path": "src/frontend/.dockerignore",
+      "bytes": 8,
+      "sha256": "e15b1b0e0f10012abb6f06891455da689a7a4ff323b70ce46144d8611b7d4d8a"
+    },
+    {
+      "path": "src/frontend/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/frontend/deployment_details.go",
+      "bytes": 1578,
+      "sha256": "7e034f458b92198237f01f29a2129829456b06a009065149a36595dc7f6f0969"
+    },
+    {
+      "path": "src/frontend/Dockerfile",
+      "bytes": 1575,
+      "sha256": "6d689c6e16b6a5e5ee3b7aeda565d8eb606586bddbcbb3dae8696eb0d454b75b"
+    },
+    {
+      "path": "src/frontend/genproto/demo.pb.go",
+      "bytes": 89615,
+      "sha256": "799971d468d1e66e0d7fce8930ce74f8f1c894bf8425c50cad44c2a9b40cd9af"
+    },
+    {
+      "path": "src/frontend/genproto/demo_grpc.pb.go",
+      "bytes": 47595,
+      "sha256": "70bb93b42e93399bf30d9971b6568244d0fa2eb1cb4757f967354810601dc916"
+    },
+    {
+      "path": "src/frontend/genproto.sh",
+      "bytes": 891,
+      "sha256": "854723fde6c8b3674f49134890b30788cad972a3f7ee32f36c631b4bc5cb881f"
+    },
+    {
+      "path": "src/frontend/go.mod",
+      "bytes": 2517,
+      "sha256": "53444bed3858416081d6a206faf26c96793c47dafd27939cf096948b58efc83d"
+    },
+    {
+      "path": "src/frontend/go.sum",
+      "bytes": 27941,
+      "sha256": "0812aafc298fec8bacd131c7123235ea9891cd0d5eabd050abb00a151edf85d3"
+    },
+    {
+      "path": "src/frontend/handlers.go",
+      "bytes": 19992,
+      "sha256": "eb52a7173055e3a838587f706feab54c75fd519a2922c71d6504d1d03158fd51"
+    },
+    {
+      "path": "src/frontend/main.go",
+      "bytes": 7722,
+      "sha256": "b3a1476945d381773b5d3359ec894592af28e7657db2d172b4f86f03e28b4545"
+    },
+    {
+      "path": "src/frontend/middleware.go",
+      "bytes": 2873,
+      "sha256": "f10cefaad03d8538a6b5ffce6089ca47b89a5ad9e1643bfa688a06763e3535be"
+    },
+    {
+      "path": "src/frontend/money/money.go",
+      "bytes": 3983,
+      "sha256": "0fbc88a9b0ed94a94f22e853850b15f693c3a13b2ac1add443e2ccd70db0e83c"
+    },
+    {
+      "path": "src/frontend/money/money_test.go",
+      "bytes": 7920,
+      "sha256": "e28ed8c745887282862aee796d5266007855b28bf67871b1f37a5eb10fe02fdb"
+    },
+    {
+      "path": "src/frontend/packaging_info.go",
+      "bytes": 2074,
+      "sha256": "2dd93746c191c6d85a702cf6a81aa27adbbcbbc65f5231829f448575b5e01508"
+    },
+    {
+      "path": "src/frontend/README.md",
+      "bytes": 116,
+      "sha256": "7eaaadf5badc6d88fc1c39e4eec70ccdc62d2a132bb9f43008526cd4dd45412e"
+    },
+    {
+      "path": "src/frontend/rpc.go",
+      "bytes": 4214,
+      "sha256": "656d019a11d885bdeb02574d5cc9f7c941beab23de976474f6e0e3b2e96ba56d"
+    },
+    {
+      "path": "src/frontend/static/favicon-cymbal.ico",
+      "bytes": 4286,
+      "sha256": "f7ebfa829ea118ed7bf1650eee7f07da8ca72a3eea48ef55a1118e08605c8faf"
+    },
+    {
+      "path": "src/frontend/static/favicon.ico",
+      "bytes": 4286,
+      "sha256": "d1dca2da81434efd34dfd1e1bcb11cd5e126a4626af9e18c444bed72b2956b07"
+    },
+    {
+      "path": "src/frontend/static/icons/Cymbal_NavLogo.svg",
+      "bytes": 9074,
+      "sha256": "641f4a2561aa55a772baba08923ce09ebaa5fcb8d17034797785ad9a7abb6342"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_Advert2.svg",
+      "bytes": 19477,
+      "sha256": "a9a9e31393a612e5cfada31124f29ce4605777ceed772517284c915147565f9b"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_CartIcon.svg",
+      "bytes": 2816,
+      "sha256": "1ec485f472c27bb577df95f51f5629a88fb980aa52196c0954abf14e22dbc823"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_CheckOutIcon.svg",
+      "bytes": 462,
+      "sha256": "9f24b58eef295cbf0d3826c9549252b3f37c24644e4153c73e2034344f37c8e6"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_CurrencyIcon.svg",
+      "bytes": 630,
+      "sha256": "ed8bc7b756cf255166962b142826a4483bad5f109ef90b3041e6c81b40c280fa"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_DownArrow.svg",
+      "bytes": 1920,
+      "sha256": "5fe6a77411991068deda6f3fe05e047dbda51beacbb5ade1b7f610dd02563646"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_FacebookIcon.svg",
+      "bytes": 750,
+      "sha256": "bafc5fe0c4da67cdb7da750ade3d569045ddcb1e1931d20dd555057b394df78e"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_GooglePlayIcon.svg",
+      "bytes": 5547,
+      "sha256": "7da1e5e9cf1517ce7c1b07f3420501706cc4a67937ba6a4a3747c38b9b22de9a"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_HelpIcon.svg",
+      "bytes": 399,
+      "sha256": "0f87249178807420cde01ab446ef17b6223dd71adc57337491005093998edf06"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_HeroLogo.svg",
+      "bytes": 15906,
+      "sha256": "6968fae0683b7278283b65c3c7d2baec9405a6a5d08b205e6938fac2b590ceb7"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_HeroLogoMaroon.svg",
+      "bytes": 31163,
+      "sha256": "d71c20858feca58090fe5604e66425705c6f672e2bf36e31d7043a6d599ea6b0"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_InstagramIcon.svg",
+      "bytes": 1018,
+      "sha256": "9763f6d6fb86536a2850757512829666853307d356771faf71b629f58d015693"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_KitchenwareOffer.svg",
+      "bytes": 20445,
+      "sha256": "56d3599e2bd50a7134b2b5134695999d7368091a0aff53cb13bf9c6bab76305d"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_NavLogo.svg",
+      "bytes": 5730,
+      "sha256": "e3047ee6a4621aff5d2d4284cc263c046de808ad8a953d751c87ffbe94dd32fb"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_PinterestIcon.svg",
+      "bytes": 539,
+      "sha256": "a993f1bc5dff3b663cad864b9c345ec6b2d3a275df10d6ac5bcf2845e001b1eb"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_ProfileIcon.svg",
+      "bytes": 455,
+      "sha256": "58118b4666bd6d5f57e9acd63599f12fdd13a835a7bf81d8f2366e92cd4474bc"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_SearchIcon.svg",
+      "bytes": 322,
+      "sha256": "96a512ae403c56697fbd6fe89cd236aa8518c3209f4364c121117d61f45e547a"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_TwitterIcon.svg",
+      "bytes": 469,
+      "sha256": "a815ca80cef352779d6589b4671cd1316fdd9db6417490883e882f22cb4a5bc2"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_UpDownControl.svg",
+      "bytes": 252,
+      "sha256": "e5c8124c4adeab577df76ff9023419db36961558db345397abc7b934f52338fa"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_WandIcon.svg",
+      "bytes": 749,
+      "sha256": "854b296d0b59f201b6fe1034279826c8002f203d8ccf7452b173fe5b1be258e6"
+    },
+    {
+      "path": "src/frontend/static/icons/Hipster_YoutubeIcon.svg",
+      "bytes": 838,
+      "sha256": "811230006164ae7f20b9dd2bcc6077ac8fd80544c0ac4a5d2fb1bde32616ce95"
+    },
+    {
+      "path": "src/frontend/static/images/Advert2BannerImage.png",
+      "bytes": 668685,
+      "sha256": "f845a43f2caf463e08b63c1633545096193a0f1c2c32cb09e3d0efa82d4de197"
+    },
+    {
+      "path": "src/frontend/static/images/AdvertBannerImage.png",
+      "bytes": 522511,
+      "sha256": "ca5257f89b3a6162413e38fb4ec67f79daf893ab8cc999b358b64c04a6add287"
+    },
+    {
+      "path": "src/frontend/static/images/credits.txt",
+      "bytes": 155,
+      "sha256": "53608520c6adfe52eb38801fef5c7e819b97131b16b97f9a143cd6af14934e45"
+    },
+    {
+      "path": "src/frontend/static/images/folded-clothes-on-white-chair-wide.jpg",
+      "bytes": 158390,
+      "sha256": "efec77c820eed5dbbcab2d3e87b1089f031155b43547bf1693c1a012e91624dc"
+    },
+    {
+      "path": "src/frontend/static/images/folded-clothes-on-white-chair.jpg",
+      "bytes": 538845,
+      "sha256": "3872a9ac8b09335a62bd969863d027e89ceab043e383168f4277409886b97338"
+    },
+    {
+      "path": "src/frontend/static/images/HeroBannerImage.png",
+      "bytes": 669300,
+      "sha256": "ccb63422295c65a609c121d9c1c32701bd59c923abd9b1f8ca37ca47ba0f3b7c"
+    },
+    {
+      "path": "src/frontend/static/images/HeroBannerImage2.png",
+      "bytes": 260426,
+      "sha256": "7aeed19593cc3c24aa780923066609e24582297739ad54873726ebe9f2a497f2"
+    },
+    {
+      "path": "src/frontend/static/images/VRHeadsets.png",
+      "bytes": 365167,
+      "sha256": "00e71021cae1d7c44745b48427e648109900101546b55778de9f3efddc5a75ca"
+    },
+    {
+      "path": "src/frontend/static/img/products/bamboo-glass-jar.jpg",
+      "bytes": 75412,
+      "sha256": "b0420ee90c2499ea4eed9f5181525dc83de4e206a4e736e82088142b7506bcbb"
+    },
+    {
+      "path": "src/frontend/static/img/products/candle-holder.jpg",
+      "bytes": 89602,
+      "sha256": "2897f45d77b1a381957c66ab737b4f65e15ff90aa18cb1ebd23dce20d6650601"
+    },
+    {
+      "path": "src/frontend/static/img/products/hairdryer.jpg",
+      "bytes": 66076,
+      "sha256": "8140cc5377f60a6eb61626210cd7bdf426c867785648aaec87812b1807d26e77"
+    },
+    {
+      "path": "src/frontend/static/img/products/loafers.jpg",
+      "bytes": 131516,
+      "sha256": "80990062d4e2b530d566f80192b425cf10db1803da565caff6685d6d06e40637"
+    },
+    {
+      "path": "src/frontend/static/img/products/mug.jpg",
+      "bytes": 62732,
+      "sha256": "8b02d847a76ac1547caea004aff8f1bfc225c848a5e43498dd1b541804754ced"
+    },
+    {
+      "path": "src/frontend/static/img/products/salt-and-pepper-shakers.jpg",
+      "bytes": 107881,
+      "sha256": "c44d1c543a7bf3305a6741d21a97821128710dc5d2be5f2a25a5bbd711c72001"
+    },
+    {
+      "path": "src/frontend/static/img/products/sunglasses.jpg",
+      "bytes": 65681,
+      "sha256": "8d0dbd98e230e3918f7aaefb79b365d25e0597529c6bde0a1bca4c918c0b8cfb"
+    },
+    {
+      "path": "src/frontend/static/img/products/tank-top.jpg",
+      "bytes": 155767,
+      "sha256": "1c62bff8ba375d7a1f790b9d8ddff7bb97acf83f571d594e382630ce69c14fca"
+    },
+    {
+      "path": "src/frontend/static/img/products/watch.jpg",
+      "bytes": 98510,
+      "sha256": "22362a2c2b009456d4bcd704938675532a65aebe5c5c710707d797f411e480b3"
+    },
+    {
+      "path": "src/frontend/static/styles/bot.css",
+      "bytes": 2763,
+      "sha256": "6c794d254695b70aa2442f3573d4814ebbfe6063fbe298ea1ece22b9205e96f5"
+    },
+    {
+      "path": "src/frontend/static/styles/cart.css",
+      "bytes": 2246,
+      "sha256": "6df04512be8831a42018790a6193a235d79dabdbd4f59aaaa6943a7e08040b30"
+    },
+    {
+      "path": "src/frontend/static/styles/order.css",
+      "bytes": 1254,
+      "sha256": "9141d8a37448d176046fbfba0d8c4a20cbb89c83b7ba28f20a0a736d72fc514f"
+    },
+    {
+      "path": "src/frontend/static/styles/styles.css",
+      "bytes": 11594,
+      "sha256": "c9ee3d8a57ac4a845f18d42a84d90f51fc42067d95cd4580d8071248d6a0c674"
+    },
+    {
+      "path": "src/frontend/templates/ad.html",
+      "bytes": 860,
+      "sha256": "e830540c5215630a50283a2c03507cbb98a1e1b7fa1e24681d4472dfac99cc03"
+    },
+    {
+      "path": "src/frontend/templates/assistant.html",
+      "bytes": 7459,
+      "sha256": "bdfed430c8a4c93ff306c7162e13ab6cb025ecf14c81ec3ae2e52d201cd5f498"
+    },
+    {
+      "path": "src/frontend/templates/cart.html",
+      "bytes": 11056,
+      "sha256": "5a631d110b17f4480b756651fefe6fc37a7b5a3390952bd5ac75093cb8fcfd0a"
+    },
+    {
+      "path": "src/frontend/templates/error.html",
+      "bytes": 1370,
+      "sha256": "2a62cb9e5f9373dd1f6b2143b7d491de5bdf119856148667e87138b493c7e1c7"
+    },
+    {
+      "path": "src/frontend/templates/footer.html",
+      "bytes": 2374,
+      "sha256": "da4a66cfc231ea8250c6dc06fabca43da6ef6b00332c3bd1c33bf913eb587d67"
+    },
+    {
+      "path": "src/frontend/templates/header.html",
+      "bytes": 4930,
+      "sha256": "1c12fd605cb267ca95c8bab47043a936b7e72948a075cfe8c0d4dbfd6c78c2d3"
+    },
+    {
+      "path": "src/frontend/templates/home.html",
+      "bytes": 2373,
+      "sha256": "86fc8605a3611f9aa2ab868055462593a63c0ed4172fb412c17d16b80c3b70ab"
+    },
+    {
+      "path": "src/frontend/templates/order.html",
+      "bytes": 2588,
+      "sha256": "c36b7836bc0f2c2edfd40f0c351866225e1da007dbd014a4f64ef16ab8feee0b"
+    },
+    {
+      "path": "src/frontend/templates/product.html",
+      "bytes": 2898,
+      "sha256": "88eec4d3a7aec6806333f064a2ab4c7e55855c2ef6e93ed306a8344a93a18f4b"
+    },
+    {
+      "path": "src/frontend/templates/recommendations.html",
+      "bytes": 1302,
+      "sha256": "e12620918b362c1a8db3c6d85b31005cf7c34c9b301958042e942dc998d3916b"
+    },
+    {
+      "path": "src/frontend/validator/validator.go",
+      "bytes": 2451,
+      "sha256": "4da50e57896cfce18fd9beb718aa0770c685fb8efae7848c23e6de3b21f7c371"
+    },
+    {
+      "path": "src/frontend/validator/validator_test.go",
+      "bytes": 6301,
+      "sha256": "fcd04ea0f21cd70947dc9139b5799b9a28ced1d45b3052f2359641e777e1a0a0"
+    },
+    {
+      "path": "src/loadgenerator/Dockerfile",
+      "bytes": 1490,
+      "sha256": "6dc8d039394a6f9e48c9ffe6c06e4531de085e48f1b29673f1ae4b084efd8e9c"
+    },
+    {
+      "path": "src/loadgenerator/locustfile.py",
+      "bytes": 2462,
+      "sha256": "476beb8b4e8ab5fe46d511515cd915b27ef3c7e1d818d482c2301ac2813dd9f3"
+    },
+    {
+      "path": "src/loadgenerator/requirements.in",
+      "bytes": 29,
+      "sha256": "b4c2b3c0a5f7fb486dee029516301d2b8cdf46db72cc7d4196c149af8b2ae33c"
+    },
+    {
+      "path": "src/loadgenerator/requirements.txt",
+      "bytes": 1838,
+      "sha256": "fd656832b559a637618012fcd4678e5eae2862d76add97f0a47a2c03368381e1"
+    },
+    {
+      "path": "src/paymentservice/.dockerignore",
+      "bytes": 13,
+      "sha256": "16d30e4462189fb14dd611bdb708c510630c576a1f35b9383e89a4352da36c97"
+    },
+    {
+      "path": "src/paymentservice/charge.js",
+      "bytes": 2821,
+      "sha256": "c6b075b07c784844d7c95a7f29a2055aeb6266eac05643ebe8432a4387258bf4"
+    },
+    {
+      "path": "src/paymentservice/Dockerfile",
+      "bytes": 1330,
+      "sha256": "d44569cf2ba19a7bd98873e0999b60f7b848e8c21bc700895385682493699a44"
+    },
+    {
+      "path": "src/paymentservice/genproto.sh",
+      "bytes": 785,
+      "sha256": "71c507f05a51e72bac5aa25515602e39c45cb679d27eef93e68982fbf69c9d7f"
+    },
+    {
+      "path": "src/paymentservice/index.js",
+      "bytes": 2159,
+      "sha256": "d80c28bb507bead5518bcbba8189aec35b0a515a0a31ac20430ee6b80cef30c7"
+    },
+    {
+      "path": "src/paymentservice/logger.js",
+      "bytes": 848,
+      "sha256": "a12e27db3f1704a130493217bd0d3d13f4a5a59289aeb9eaf9f2417b3b37b760"
+    },
+    {
+      "path": "src/paymentservice/package-lock.json",
+      "bytes": 212172,
+      "sha256": "5a3e83badcf96680698f16d279469d38119912952f8277aa7a6319034ec821cd"
+    },
+    {
+      "path": "src/paymentservice/package.json",
+      "bytes": 861,
+      "sha256": "78eefae0e7f1d442b3c5696c402bed7884312ac24651378c23355f6e16e5a88e"
+    },
+    {
+      "path": "src/paymentservice/proto/demo.proto",
+      "bytes": 6069,
+      "sha256": "850feb8b21f5e40adc72d86f85f0c978f460e7d6e0735994ea3dff08228ea57a"
+    },
+    {
+      "path": "src/paymentservice/proto/grpc/health/v1/health.proto",
+      "bytes": 1288,
+      "sha256": "e3dcdb0521341163897c6b87b3c92dd559a44a7cb1330f8f3bbcc2b0027fdd67"
+    },
+    {
+      "path": "src/paymentservice/server.js",
+      "bytes": 2838,
+      "sha256": "5a343b700277f070977293f9dc5ff359405b8a8979478abaa957c60ca95a204d"
+    },
+    {
+      "path": "src/productcatalogservice/.dockerignore",
+      "bytes": 8,
+      "sha256": "e15b1b0e0f10012abb6f06891455da689a7a4ff323b70ce46144d8611b7d4d8a"
+    },
+    {
+      "path": "src/productcatalogservice/catalog_loader.go",
+      "bytes": 4770,
+      "sha256": "c37a169b74faf6be29f1ae9999ea2a22daf8f2d7dd676b4706459b36cf95a4a4"
+    },
+    {
+      "path": "src/productcatalogservice/Dockerfile",
+      "bytes": 1554,
+      "sha256": "4546b6e3cf0212efbd2f76b7de0346ff8d35565aa377dceee10760f6ac3793bb"
+    },
+    {
+      "path": "src/productcatalogservice/genproto/demo.pb.go",
+      "bytes": 89615,
+      "sha256": "799971d468d1e66e0d7fce8930ce74f8f1c894bf8425c50cad44c2a9b40cd9af"
+    },
+    {
+      "path": "src/productcatalogservice/genproto/demo_grpc.pb.go",
+      "bytes": 47595,
+      "sha256": "70bb93b42e93399bf30d9971b6568244d0fa2eb1cb4757f967354810601dc916"
+    },
+    {
+      "path": "src/productcatalogservice/genproto.sh",
+      "bytes": 917,
+      "sha256": "1552c2f80e11339e78b0b63bb9fafc8d7c0c05d810b85df3b57fce2a007b5e1c"
+    },
+    {
+      "path": "src/productcatalogservice/go.mod",
+      "bytes": 3160,
+      "sha256": "b891e7545c990ad13307d416678a9719e5f667f45e1b11bcf3e367b2713a6e8d"
+    },
+    {
+      "path": "src/productcatalogservice/go.sum",
+      "bytes": 33346,
+      "sha256": "68f514d3a43c025b8c6abd1979bcb3ef6794d7b66cb866a317f35dded082c8c2"
+    },
+    {
+      "path": "src/productcatalogservice/product_catalog.go",
+      "bytes": 2624,
+      "sha256": "045a50900ba49382d920c644a6bee04c6372073761b2867ecf202428ce0c6545"
+    },
+    {
+      "path": "src/productcatalogservice/product_catalog_test.go",
+      "bytes": 2721,
+      "sha256": "8e0cce569f67874eea9e739b9c12e36d0295208a4e32aa22b4a6644beb82ed37"
+    },
+    {
+      "path": "src/productcatalogservice/products.json",
+      "bytes": 3847,
+      "sha256": "766cd816fb1721ec0ce8d9261214fb5e10f6b89ce70600e2d20f149c7b5afffa"
+    },
+    {
+      "path": "src/productcatalogservice/README.md",
+      "bytes": 1408,
+      "sha256": "40c67975726aedce74e39bd07743377c3fddc41db4c15e91c13a08c8a1f2351c"
+    },
+    {
+      "path": "src/productcatalogservice/server.go",
+      "bytes": 5495,
+      "sha256": "2d52d47db2a00c743470b94b1f7b970b190e9d45f9e4b76d0a345f5d00272b5a"
+    },
+    {
+      "path": "src/recommendationservice/client.py",
+      "bytes": 1222,
+      "sha256": "945db6a7ba6f96025c01079040b7a7d2d56c85dc968041415d1e2ecb5e57cdb6"
+    },
+    {
+      "path": "src/recommendationservice/demo_pb2.py",
+      "bytes": 10536,
+      "sha256": "a605a10f0749179a35eb4b7ff50d2a27707f39e673e11783a28c40583c9e61f2"
+    },
+    {
+      "path": "src/recommendationservice/demo_pb2_grpc.py",
+      "bytes": 30091,
+      "sha256": "f9fcb1122a83a765d4b86bd35b63d76f72546aa2b623732d5c73b86ac1103c92"
+    },
+    {
+      "path": "src/recommendationservice/Dockerfile",
+      "bytes": 1497,
+      "sha256": "792d11800044f9f9121719a80353b434f464e6165aecf06f2032d47f33af94ec"
+    },
+    {
+      "path": "src/recommendationservice/genproto.sh",
+      "bytes": 881,
+      "sha256": "98a2218b1dcef5738e2f7555d59b3bcb8971cc371d23c40d0aa187f1985b5628"
+    },
+    {
+      "path": "src/recommendationservice/logger.py",
+      "bytes": 1542,
+      "sha256": "658d49bcd5d3eee318bd7fc5085243d3ee37aa14077d97ad6bdfd4d924992a51"
+    },
+    {
+      "path": "src/recommendationservice/recommendation_server.py",
+      "bytes": 5881,
+      "sha256": "15c411c2430cc975f6baa55da197821c61eaa39769e07fdbc23e56f202a3448a"
+    },
+    {
+      "path": "src/recommendationservice/requirements.in",
+      "bytes": 228,
+      "sha256": "e2a786fa5ec3952040403349b1f142fe3ec1866b0362e160425339220e78cba5"
+    },
+    {
+      "path": "src/recommendationservice/requirements.txt",
+      "bytes": 2733,
+      "sha256": "779af6a62daf6659db2128fdabeaad9aa63052f3b600361a13a72b2ff96d2540"
+    },
+    {
+      "path": "src/shippingservice/.dockerignore",
+      "bytes": 8,
+      "sha256": "e15b1b0e0f10012abb6f06891455da689a7a4ff323b70ce46144d8611b7d4d8a"
+    },
+    {
+      "path": "src/shippingservice/Dockerfile",
+      "bytes": 1576,
+      "sha256": "1836b58267af43129b56f3efd32ab03cb2fd126a4805dc53d8d5a3a1109c5e4f"
+    },
+    {
+      "path": "src/shippingservice/genproto/demo.pb.go",
+      "bytes": 89615,
+      "sha256": "799971d468d1e66e0d7fce8930ce74f8f1c894bf8425c50cad44c2a9b40cd9af"
+    },
+    {
+      "path": "src/shippingservice/genproto/demo_grpc.pb.go",
+      "bytes": 47595,
+      "sha256": "70bb93b42e93399bf30d9971b6568244d0fa2eb1cb4757f967354810601dc916"
+    },
+    {
+      "path": "src/shippingservice/genproto.sh",
+      "bytes": 905,
+      "sha256": "58792dfd448deaf95a81401276556bcd7b17d695a35aebd3bfaf8cd13e66ddc8"
+    },
+    {
+      "path": "src/shippingservice/go.mod",
+      "bytes": 1848,
+      "sha256": "e5a0ecc334a62ef571d6e15cc493d8e4b54ad93c6b0ef96689916fe9e604fb0d"
+    },
+    {
+      "path": "src/shippingservice/go.sum",
+      "bytes": 11494,
+      "sha256": "76b9a7bd55b31d96507818ab52f189fa0e9a23bf8872de90600df2c3c167f757"
+    },
+    {
+      "path": "src/shippingservice/main.go",
+      "bytes": 5294,
+      "sha256": "397fdae43e9734e5392ea491b13357a67144beb4821c9d022c8b02eefc1cbccc"
+    },
+    {
+      "path": "src/shippingservice/quote.go",
+      "bytes": 1311,
+      "sha256": "83cbbd8e32e3f572381e67858553a66ad2adcfdd336f2c74512d4b4b9306f467"
+    },
+    {
+      "path": "src/shippingservice/README.md",
+      "bytes": 351,
+      "sha256": "0924e707f06f7e983ea78ce9cedb8dea22b94c42729cc4a786a263d0f3fec6b6"
+    },
+    {
+      "path": "src/shippingservice/shippingservice_test.go",
+      "bytes": 5771,
+      "sha256": "b4ffb60a9c24a4898d549aad1e66d868c3831f0b4cc36b23a712acadbcb58608"
+    },
+    {
+      "path": "src/shippingservice/tracker.go",
+      "bytes": 1290,
+      "sha256": "b77ef10bda79f27c2a4d0011cf51ba7a50a511db9084368009128142131a48af"
+    },
+    {
+      "path": "src/shoppingassistantservice/Dockerfile",
+      "bytes": 1380,
+      "sha256": "a98d38990ea8622ccf726c512c0cf3ffb3a70bd8202f8634b03515ce806e817c"
+    },
+    {
+      "path": "src/shoppingassistantservice/requirements.in",
+      "bytes": 147,
+      "sha256": "2edde88d86e11791a782310568fc87db18bffb0e4b24923ec5e559fec3229d8a"
+    },
+    {
+      "path": "src/shoppingassistantservice/requirements.txt",
+      "bytes": 5610,
+      "sha256": "fdb75dd4104b0a60bb67c86217e635003a130ae06ab89ade76c88da667340694"
+    },
+    {
+      "path": "src/shoppingassistantservice/shoppingassistantservice.py",
+      "bytes": 5447,
+      "sha256": "22d96c7c43c3f3dd51cb97a973eaa3d28bee7ff60345b5882bcf76d55c55fd4a"
+    },
+    {
+      "path": "terraform/main.tf",
+      "bytes": 3059,
+      "sha256": "ee6c0ee3c4172ab72815ae376a5349a8ce497cc93c8224ca4693fbd72fdc588e"
+    },
+    {
+      "path": "terraform/memorystore.tf",
+      "bytes": 1680,
+      "sha256": "decec1f348223846717bc6c105217cab51027bb06f7119eb114d2933075eca20"
+    },
+    {
+      "path": "terraform/output.tf",
+      "bytes": 849,
+      "sha256": "bb4b75cc04784b28684f3206d2ad33c48498ed02d9e0d8ebfa5532b150592337"
+    },
+    {
+      "path": "terraform/providers.tf",
+      "bytes": 775,
+      "sha256": "5defdf3e202f51d2a749b137d23f7bfb808ce271ef53de4e689412b1e733b872"
+    },
+    {
+      "path": "terraform/README.md",
+      "bytes": 3538,
+      "sha256": "15484db4aecbbfc0beeb87040dc6b093de6a6f124d3768726f941f07942315e4"
+    },
+    {
+      "path": "terraform/terraform.tfvars",
+      "bytes": 634,
+      "sha256": "9af9639619ed1394c1e71845873c9c4f6a6588e27a623457967a80fde34b4c29"
+    },
+    {
+      "path": "terraform/variables.tf",
+      "bytes": 1473,
+      "sha256": "5faade4c7e7840c7d33e2d532f6533cfcf14e294ee33a0218cda9e07cce2a946"
+    }
+  ],
+  "policy": "source observation; declared test/dev/optional dependencies inside retained manifests included; activation unknown unless parser explicitly reports it"
+}

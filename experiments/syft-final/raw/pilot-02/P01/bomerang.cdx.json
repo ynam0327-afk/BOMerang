@@ -1,0 +1,869 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:33e0d150-f0f8-43f6-ac85-ddbf48777124",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-02T05:36:30Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "BOMerang",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "P01",
+      "bom-ref": "urn:bomerang:project"
+    },
+    "properties": [
+      {
+        "name": "bomerang:source_file",
+        "value": "pyproject.toml"
+      },
+      {
+        "name": "bomerang:source_file",
+        "value": "uv.lock"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "blinker",
+      "bom-ref": "pkg:pypi/blinker@1.9.0",
+      "version": "1.9.0",
+      "purl": "pkg:pypi/blinker@1.9.0",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "pypi"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\P01\\uv.lock"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:parse_status",
+          "value": "success"
+        },
+        {
+          "name": "bomerang:is_circular",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "runtime"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"runtime\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "confirmed"
+        },
+        {
+          "name": "bomerang:version_evidence",
+          "value": "{\"environment_applicable\": true, \"kind\": \"lock_file\", \"record\": 5, \"source_file\": \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\uv.lock\"}"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[{\"active_in_graph\": true, \"declaration_id\": \"478eb8dcd36e9c44de5c9bc9f7df5b6ab93af3aa042c3b708cabf257236a4c82\", \"declaration_kind\": \"runtime\", \"declared_version\": \">=1.9.0\", \"dependency_group\": null, \"ecosystem\": \"pypi\", \"extras\": [], \"graph_enabled\": true, \"include_path\": [], \"marker\": null, \"marker_active\": true, \"marker_error\": null, \"marker_raw\": null, \"marker_status\": \"active\", \"name\": \"blinker\", \"optional\": false, \"origin_group\": null, \"original_name\": \"blinker\", \"parse_status\": \"success\", \"purl\": \"pkg:pypi/blinker@1.9.0\", \"raw_declaration\": \"blinker>=1.9.0\", \"requirement\": \"blinker>=1.9.0\", \"resolved_version\": \"1.9.0\", \"scope\": \"runtime\", \"source_file\": \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\pyproject.toml\", \"source_locator\": \"project.dependencies[0]\", \"usage_status\": \"declared_not_installation_verified\", \"version_status\": \"confirmed\"}]"
+        },
+        {
+          "name": "bomerang:requirement_contexts",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\pyproject.toml\", \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\uv.lock\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\">=1.9.0\"]"
+        },
+        {
+          "name": "bomerang:extras",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:markers",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:metadata_errors",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "lock_environment_selected"
+        },
+        {
+          "name": "bomerang:dependency_conflicts",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:lock_source",
+          "value": "{\"registry\": \"https://pypi.org/simple\"}"
+        },
+        {
+          "name": "bomerang:lock_validation_status",
+          "value": "compatible"
+        },
+        {
+          "name": "bomerang:active_in_graph",
+          "value": "true"
+        },
+        {
+          "name": "bomerang:activation_status",
+          "value": "active"
+        },
+        {
+          "name": "bomerang:edge_evidence",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:dependency_kind",
+          "value": "direct"
+        },
+        {
+          "name": "bomerang:lock_record",
+          "value": "{}"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "click",
+      "bom-ref": "pkg:pypi/click@8.2.1",
+      "version": "8.2.1",
+      "purl": "pkg:pypi/click@8.2.1",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "pypi"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\P01\\uv.lock"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:parse_status",
+          "value": "success"
+        },
+        {
+          "name": "bomerang:is_circular",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "runtime"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"runtime\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "confirmed"
+        },
+        {
+          "name": "bomerang:version_evidence",
+          "value": "{\"environment_applicable\": true, \"kind\": \"lock_file\", \"record\": 13, \"source_file\": \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\uv.lock\"}"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[{\"active_in_graph\": true, \"declaration_id\": \"3a4ed0867eacc64b499b596ee47ec07ce07ec5108328287c87cd60136b5715fd\", \"declaration_kind\": \"runtime\", \"declared_version\": \">=8.1.3\", \"dependency_group\": null, \"ecosystem\": \"pypi\", \"extras\": [], \"graph_enabled\": true, \"include_path\": [], \"marker\": null, \"marker_active\": true, \"marker_error\": null, \"marker_raw\": null, \"marker_status\": \"active\", \"name\": \"click\", \"optional\": false, \"origin_group\": null, \"original_name\": \"click\", \"parse_status\": \"success\", \"purl\": \"pkg:pypi/click@8.2.1\", \"raw_declaration\": \"click>=8.1.3\", \"requirement\": \"click>=8.1.3\", \"resolved_version\": \"8.2.1\", \"scope\": \"runtime\", \"source_file\": \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\pyproject.toml\", \"source_locator\": \"project.dependencies[1]\", \"usage_status\": \"declared_not_installation_verified\", \"version_status\": \"confirmed\"}]"
+        },
+        {
+          "name": "bomerang:requirement_contexts",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\pyproject.toml\", \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\uv.lock\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\">=8.1.3\"]"
+        },
+        {
+          "name": "bomerang:extras",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:markers",
+          "value": "[\"python_full_version >= '3.12'\", \"python_full_version == '3.11.*'\", \"python_full_version == '3.10.*'\"]"
+        },
+        {
+          "name": "bomerang:metadata_errors",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "lock_environment_selected"
+        },
+        {
+          "name": "bomerang:dependency_conflicts",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:lock_source",
+          "value": "{\"registry\": \"https://pypi.org/simple\"}"
+        },
+        {
+          "name": "bomerang:lock_validation_status",
+          "value": "compatible"
+        },
+        {
+          "name": "bomerang:active_in_graph",
+          "value": "true"
+        },
+        {
+          "name": "bomerang:activation_status",
+          "value": "active"
+        },
+        {
+          "name": "bomerang:edge_evidence",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:dependency_kind",
+          "value": "direct"
+        },
+        {
+          "name": "bomerang:lock_record",
+          "value": "{\"dependencies\": [{\"marker\": \"python_full_version >= '3.10' and sys_platform == 'win32'\", \"name\": \"colorama\"}], \"resolution-markers\": [\"python_full_version >= '3.12'\", \"python_full_version == '3.11.*'\", \"python_full_version == '3.10.*'\"]}"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "colorama",
+      "bom-ref": "pkg:pypi/colorama@0.4.6",
+      "version": "0.4.6",
+      "purl": "pkg:pypi/colorama@0.4.6",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "pypi"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\P01\\uv.lock"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "2"
+        },
+        {
+          "name": "bomerang:parse_status",
+          "value": "success"
+        },
+        {
+          "name": "bomerang:is_circular",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "runtime"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"runtime\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "confirmed"
+        },
+        {
+          "name": "bomerang:version_evidence",
+          "value": "{\"environment_applicable\": true, \"kind\": \"lock_file\", \"record\": 14, \"source_file\": \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\uv.lock\"}"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:requirement_contexts",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\uv.lock\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:extras",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:markers",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:metadata_errors",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "lock_environment_selected"
+        },
+        {
+          "name": "bomerang:dependency_conflicts",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:lock_source",
+          "value": "{\"registry\": \"https://pypi.org/simple\"}"
+        },
+        {
+          "name": "bomerang:lock_validation_status",
+          "value": "compatible"
+        },
+        {
+          "name": "bomerang:active_in_graph",
+          "value": "true"
+        },
+        {
+          "name": "bomerang:activation_status",
+          "value": "active"
+        },
+        {
+          "name": "bomerang:edge_evidence",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:dependency_kind",
+          "value": "transitive"
+        },
+        {
+          "name": "bomerang:lock_record",
+          "value": "{}"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "itsdangerous",
+      "bom-ref": "pkg:pypi/itsdangerous@2.2.0",
+      "version": "2.2.0",
+      "purl": "pkg:pypi/itsdangerous@2.2.0",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "pypi"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\P01\\uv.lock"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:parse_status",
+          "value": "success"
+        },
+        {
+          "name": "bomerang:is_circular",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "runtime"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"runtime\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "confirmed"
+        },
+        {
+          "name": "bomerang:version_evidence",
+          "value": "{\"environment_applicable\": true, \"kind\": \"lock_file\", \"record\": 31, \"source_file\": \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\uv.lock\"}"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[{\"active_in_graph\": true, \"declaration_id\": \"181a4bf5225fe7a69ef3e74ca93930017e36458862c30c1c8771ce007ab10424\", \"declaration_kind\": \"runtime\", \"declared_version\": \">=2.2.0\", \"dependency_group\": null, \"ecosystem\": \"pypi\", \"extras\": [], \"graph_enabled\": true, \"include_path\": [], \"marker\": null, \"marker_active\": true, \"marker_error\": null, \"marker_raw\": null, \"marker_status\": \"active\", \"name\": \"itsdangerous\", \"optional\": false, \"origin_group\": null, \"original_name\": \"itsdangerous\", \"parse_status\": \"success\", \"purl\": \"pkg:pypi/itsdangerous@2.2.0\", \"raw_declaration\": \"itsdangerous>=2.2.0\", \"requirement\": \"itsdangerous>=2.2.0\", \"resolved_version\": \"2.2.0\", \"scope\": \"runtime\", \"source_file\": \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\pyproject.toml\", \"source_locator\": \"project.dependencies[3]\", \"usage_status\": \"declared_not_installation_verified\", \"version_status\": \"confirmed\"}]"
+        },
+        {
+          "name": "bomerang:requirement_contexts",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\pyproject.toml\", \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\uv.lock\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\">=2.2.0\"]"
+        },
+        {
+          "name": "bomerang:extras",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:markers",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:metadata_errors",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "lock_environment_selected"
+        },
+        {
+          "name": "bomerang:dependency_conflicts",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:lock_source",
+          "value": "{\"registry\": \"https://pypi.org/simple\"}"
+        },
+        {
+          "name": "bomerang:lock_validation_status",
+          "value": "compatible"
+        },
+        {
+          "name": "bomerang:active_in_graph",
+          "value": "true"
+        },
+        {
+          "name": "bomerang:activation_status",
+          "value": "active"
+        },
+        {
+          "name": "bomerang:edge_evidence",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:dependency_kind",
+          "value": "direct"
+        },
+        {
+          "name": "bomerang:lock_record",
+          "value": "{}"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jinja2",
+      "bom-ref": "pkg:pypi/jinja2@3.1.6",
+      "version": "3.1.6",
+      "purl": "pkg:pypi/jinja2@3.1.6",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "pypi"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\P01\\uv.lock"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:parse_status",
+          "value": "success"
+        },
+        {
+          "name": "bomerang:is_circular",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "runtime"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"runtime\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "confirmed"
+        },
+        {
+          "name": "bomerang:version_evidence",
+          "value": "{\"environment_applicable\": true, \"kind\": \"lock_file\", \"record\": 32, \"source_file\": \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\uv.lock\"}"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[{\"active_in_graph\": true, \"declaration_id\": \"0a5c76fa004512087bc89f37a5d56526a254fc1ac3c5194d2e9a86dc25dfe1be\", \"declaration_kind\": \"runtime\", \"declared_version\": \">=3.1.2\", \"dependency_group\": null, \"ecosystem\": \"pypi\", \"extras\": [], \"graph_enabled\": true, \"include_path\": [], \"marker\": null, \"marker_active\": true, \"marker_error\": null, \"marker_raw\": null, \"marker_status\": \"active\", \"name\": \"jinja2\", \"optional\": false, \"origin_group\": null, \"original_name\": \"jinja2\", \"parse_status\": \"success\", \"purl\": \"pkg:pypi/jinja2@3.1.6\", \"raw_declaration\": \"jinja2>=3.1.2\", \"requirement\": \"jinja2>=3.1.2\", \"resolved_version\": \"3.1.6\", \"scope\": \"runtime\", \"source_file\": \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\pyproject.toml\", \"source_locator\": \"project.dependencies[4]\", \"usage_status\": \"declared_not_installation_verified\", \"version_status\": \"confirmed\"}]"
+        },
+        {
+          "name": "bomerang:requirement_contexts",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\pyproject.toml\", \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\uv.lock\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\">=3.1.2\"]"
+        },
+        {
+          "name": "bomerang:extras",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:markers",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:metadata_errors",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "lock_environment_selected"
+        },
+        {
+          "name": "bomerang:dependency_conflicts",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:lock_source",
+          "value": "{\"registry\": \"https://pypi.org/simple\"}"
+        },
+        {
+          "name": "bomerang:lock_validation_status",
+          "value": "compatible"
+        },
+        {
+          "name": "bomerang:active_in_graph",
+          "value": "true"
+        },
+        {
+          "name": "bomerang:activation_status",
+          "value": "active"
+        },
+        {
+          "name": "bomerang:edge_evidence",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:dependency_kind",
+          "value": "direct"
+        },
+        {
+          "name": "bomerang:lock_record",
+          "value": "{\"dependencies\": [{\"name\": \"markupsafe\"}]}"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "markupsafe",
+      "bom-ref": "pkg:pypi/markupsafe@3.0.2",
+      "version": "3.0.2",
+      "purl": "pkg:pypi/markupsafe@3.0.2",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "pypi"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\P01\\uv.lock"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:parse_status",
+          "value": "success"
+        },
+        {
+          "name": "bomerang:is_circular",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "runtime"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"runtime\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "confirmed"
+        },
+        {
+          "name": "bomerang:version_evidence",
+          "value": "{\"environment_applicable\": true, \"kind\": \"lock_file\", \"record\": 33, \"source_file\": \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\uv.lock\"}"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[{\"active_in_graph\": true, \"declaration_id\": \"971c950e7b7daab7fdf3ea12b7957b2d994cca03fd8f23ff056c2e2f34e79fbd\", \"declaration_kind\": \"runtime\", \"declared_version\": \">=2.1.1\", \"dependency_group\": null, \"ecosystem\": \"pypi\", \"extras\": [], \"graph_enabled\": true, \"include_path\": [], \"marker\": null, \"marker_active\": true, \"marker_error\": null, \"marker_raw\": null, \"marker_status\": \"active\", \"name\": \"markupsafe\", \"optional\": false, \"origin_group\": null, \"original_name\": \"markupsafe\", \"parse_status\": \"success\", \"purl\": \"pkg:pypi/markupsafe@3.0.2\", \"raw_declaration\": \"markupsafe>=2.1.1\", \"requirement\": \"markupsafe>=2.1.1\", \"resolved_version\": \"3.0.2\", \"scope\": \"runtime\", \"source_file\": \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\pyproject.toml\", \"source_locator\": \"project.dependencies[5]\", \"usage_status\": \"declared_not_installation_verified\", \"version_status\": \"confirmed\"}]"
+        },
+        {
+          "name": "bomerang:requirement_contexts",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\pyproject.toml\", \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\uv.lock\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\">=2.1.1\"]"
+        },
+        {
+          "name": "bomerang:extras",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:markers",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:metadata_errors",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "lock_environment_selected"
+        },
+        {
+          "name": "bomerang:dependency_conflicts",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:lock_source",
+          "value": "{\"registry\": \"https://pypi.org/simple\"}"
+        },
+        {
+          "name": "bomerang:lock_validation_status",
+          "value": "compatible"
+        },
+        {
+          "name": "bomerang:active_in_graph",
+          "value": "true"
+        },
+        {
+          "name": "bomerang:activation_status",
+          "value": "active"
+        },
+        {
+          "name": "bomerang:edge_evidence",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:dependency_kind",
+          "value": "direct"
+        },
+        {
+          "name": "bomerang:lock_record",
+          "value": "{}"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "werkzeug",
+      "bom-ref": "pkg:pypi/werkzeug@3.1.3",
+      "version": "3.1.3",
+      "purl": "pkg:pypi/werkzeug@3.1.3",
+      "scope": "required",
+      "properties": [
+        {
+          "name": "bomerang:ecosystem",
+          "value": "pypi"
+        },
+        {
+          "name": "bomerang:source_file",
+          "value": "${REPO_ROOT}\\experiments\\syft-final\\inputs\\scoped\\pilot-02\\P01\\uv.lock"
+        },
+        {
+          "name": "bomerang:depth",
+          "value": "1"
+        },
+        {
+          "name": "bomerang:parse_status",
+          "value": "success"
+        },
+        {
+          "name": "bomerang:is_circular",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:scope",
+          "value": "runtime"
+        },
+        {
+          "name": "bomerang:scopes",
+          "value": "[\"runtime\"]"
+        },
+        {
+          "name": "bomerang:optional",
+          "value": "false"
+        },
+        {
+          "name": "bomerang:version_status",
+          "value": "confirmed"
+        },
+        {
+          "name": "bomerang:version_evidence",
+          "value": "{\"environment_applicable\": true, \"kind\": \"lock_file\", \"record\": 82, \"source_file\": \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\uv.lock\"}"
+        },
+        {
+          "name": "bomerang:declarations",
+          "value": "[{\"active_in_graph\": true, \"declaration_id\": \"3f68d60c61782cf393aa528373f10b60f9fc5ff64107778e9517743f851a0686\", \"declaration_kind\": \"runtime\", \"declared_version\": \">=3.1.0\", \"dependency_group\": null, \"ecosystem\": \"pypi\", \"extras\": [], \"graph_enabled\": true, \"include_path\": [], \"marker\": null, \"marker_active\": true, \"marker_error\": null, \"marker_raw\": null, \"marker_status\": \"active\", \"name\": \"werkzeug\", \"optional\": false, \"origin_group\": null, \"original_name\": \"werkzeug\", \"parse_status\": \"success\", \"purl\": \"pkg:pypi/werkzeug@3.1.3\", \"raw_declaration\": \"werkzeug>=3.1.0\", \"requirement\": \"werkzeug>=3.1.0\", \"resolved_version\": \"3.1.3\", \"scope\": \"runtime\", \"source_file\": \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\pyproject.toml\", \"source_locator\": \"project.dependencies[6]\", \"usage_status\": \"declared_not_installation_verified\", \"version_status\": \"confirmed\"}]"
+        },
+        {
+          "name": "bomerang:requirement_contexts",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:source_files",
+          "value": "[\"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\pyproject.toml\", \"${REPO_ROOT}\\\\experiments\\\\syft-final\\\\inputs\\\\scoped\\\\pilot-02\\\\P01\\\\uv.lock\"]"
+        },
+        {
+          "name": "bomerang:declared_versions",
+          "value": "[\">=3.1.0\"]"
+        },
+        {
+          "name": "bomerang:extras",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:markers",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:metadata_errors",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:graph_resolution_status",
+          "value": "lock_environment_selected"
+        },
+        {
+          "name": "bomerang:dependency_conflicts",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:lock_source",
+          "value": "{\"registry\": \"https://pypi.org/simple\"}"
+        },
+        {
+          "name": "bomerang:lock_validation_status",
+          "value": "compatible"
+        },
+        {
+          "name": "bomerang:active_in_graph",
+          "value": "true"
+        },
+        {
+          "name": "bomerang:activation_status",
+          "value": "active"
+        },
+        {
+          "name": "bomerang:edge_evidence",
+          "value": "[]"
+        },
+        {
+          "name": "bomerang:dependency_kind",
+          "value": "direct"
+        },
+        {
+          "name": "bomerang:lock_record",
+          "value": "{\"dependencies\": [{\"name\": \"markupsafe\"}]}"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:pypi/blinker@1.9.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/click@8.2.1",
+      "dependsOn": [
+        "pkg:pypi/colorama@0.4.6"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/colorama@0.4.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/itsdangerous@2.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/jinja2@3.1.6",
+      "dependsOn": [
+        "pkg:pypi/markupsafe@3.0.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/markupsafe@3.0.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/werkzeug@3.1.3",
+      "dependsOn": [
+        "pkg:pypi/markupsafe@3.0.2"
+      ]
+    }
+  ]
+}

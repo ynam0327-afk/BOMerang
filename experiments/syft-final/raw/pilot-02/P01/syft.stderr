@@ -1,0 +1,454 @@
+[0000]  INFO syft version: 1.55.0
+[0000] DEBUG config:
+  log:
+      quiet: false
+      level: debug
+      file: ""
+  dev:
+      profile: ""
+  config: ${REPO_ROOT}\experiments\syft-final\raw\pilot-02\P01\syft.yaml
+  output:
+      - syft-json=${REPO_ROOT}\experiments\syft-final\raw\pilot-02\P01\syft.json
+      - cyclonedx-json=${REPO_ROOT}\experiments\syft-final\raw\pilot-02\P01\syft.cdx.json
+  format:
+      pretty: null
+      template:
+          path: ""
+          legacy: false
+      json:
+          legacy: false
+          pretty: false
+      spdx-json:
+          pretty: false
+      cyclonedx-json:
+          pretty: false
+      cyclonedx-xml:
+          pretty: false
+  check-for-app-update: false
+  default-catalogers: []
+  select-catalogers: []
+  package:
+      search-unindexed-archives: false
+      search-indexed-archives: true
+      exclude-binary-overlap-by-ownership: true
+  license:
+      content: none
+      coverage: 75
+  file:
+      metadata:
+          selection: owned-by-package
+          digests:
+              - sha1
+              - sha256
+      content:
+          skip-files-above-size: 256000
+          globs: []
+      executable:
+          globs: []
+  scope: squashed
+  parallelism: 0
+  relationships:
+      package-file-ownership: true
+      package-file-ownership-overlap: true
+  compliance:
+      missing-name: drop
+      missing-version: stub
+  enrich: []
+  cpp:
+      vcpkg-allow-git-clone: null
+  dotnet:
+      dep-packages-must-have-dll: false
+      dep-packages-must-claim-dll: true
+      propagate-dll-claims-to-parents: true
+      relax-dll-claims-when-bundling-detected: true
+      exclude-project-references: true
+  golang:
+      search-local-mod-cache-licenses: null
+      local-mod-cache-dir: ${USER_HOME}\go\pkg\mod
+      search-local-vendor-licenses: null
+      local-vendor-dir: ""
+      search-remote-licenses: null
+      proxy: https://proxy.golang.org,direct
+      no-proxy: ""
+      main-module-version:
+          from-ld-flags: true
+          from-contents: false
+          from-build-settings: true
+      use-packages-lib: null
+      capture-symbols: none
+      capture-symbols-modules: []
+  java:
+      use-network: null
+      use-maven-local-repository: null
+      maven-local-repository-dir: ${USER_HOME}\.m2\repository
+      maven-url: https://repo1.maven.org/maven2
+      max-parent-recursive-depth: 0
+      resolve-transitive-dependencies: false
+  javascript:
+      search-remote-licenses: null
+      npm-base-url: https://registry.npmjs.org
+      include-dev-dependencies: null
+  linux-kernel:
+      catalog-modules: true
+  nix:
+      capture-owned-files: false
+  python:
+      search-remote-licenses: null
+      pypi-base-url: ""
+      guess-unpinned-requirements: false
+  registry:
+      insecure-skip-tls-verify: false
+      insecure-use-http: false
+      auth: []
+      ca-cert: ""
+  from: []
+  platform: ""
+  source:
+      name: ""
+      version: ""
+      supplier: ""
+      source: ""
+      base-path: ""
+      file:
+          digests:
+              - SHA-256
+      image:
+          default-pull-source: ""
+          max-layer-size: ""
+  exclude: []
+  unknowns:
+      remove-when-packages-defined: true
+      executables-without-packages: true
+      unexpanded-archives: true
+  cache:
+      dir: ${USER_HOME}\AppData\Local\cache\syft
+      ttl: 7d
+[0000]  WARN no explicit name and version provided for directory source, deriving artifact ID from the given path (which is not ideal)
+[0000] DEBUG selected 57 package cataloger tasks
+[0000] DEBUG selected 4 file cataloger tasks
+[0001]  INFO task completed elapsed=1.0024ms task=environment-cataloger
+[0001] DEBUG discovered 0 packages cataloger=dart-pubspec-cataloger
+[0001]  INFO task completed elapsed=0s task=dart-pubspec-cataloger
+[0001] DEBUG discovered 0 packages cataloger=homebrew-cataloger
+[0001] DEBUG discovered 0 packages cataloger=elixir-mix-lock-cataloger
+[0001]  INFO task completed elapsed=0s task=elixir-mix-lock-cataloger
+[0001] DEBUG discovered 0 packages cataloger=php-pear-serialized-cataloger
+[0001] DEBUG discovered 0 packages cataloger=alpm-db-cataloger
+[0001] DEBUG discovered 0 packages cataloger=dart-pubspec-lock-cataloger
+[0001]  INFO task completed elapsed=1ms task=dart-pubspec-lock-cataloger
+[0001] DEBUG discovered 0 packages cataloger=java-jvm-cataloger
+[0001] DEBUG discovered 0 packages cataloger=java-gradle-lockfile-cataloger
+[0001] DEBUG discovered 0 packages cataloger=cocoapods-cataloger
+[0001] DEBUG discovered 0 packages cataloger=gguf-cataloger
+[0001]  INFO task completed elapsed=2.4585ms task=cocoapods-cataloger
+[0001]  INFO task completed elapsed=0s task=php-pear-serialized-cataloger
+[0001]  INFO task completed elapsed=1ms task=java-jvm-cataloger
+[0001]  INFO task completed elapsed=0s task=homebrew-cataloger
+[0001] DEBUG discovered 0 packages cataloger=erlang-rebar-lock-cataloger
+[0001] DEBUG discovered 0 packages cataloger=php-composer-lock-cataloger
+[0001] DEBUG discovered 0 packages cataloger=vcpkg-manifest-cataloger
+[0001] DEBUG discovered 0 packages cataloger=go-module-file-cataloger
+[0001]  INFO task completed elapsed=1ms task=java-gradle-lockfile-cataloger
+[0001] DEBUG discovered 0 packages cataloger=portage-cataloger
+[0001]  INFO task completed elapsed=2.4585ms task=gguf-cataloger
+[0001]  INFO task completed elapsed=1ms task=alpm-db-cataloger
+[0001] DEBUG discovered 0 packages cataloger=binary-classifier-cataloger
+[0001] DEBUG discovered 0 packages cataloger=dpkg-db-cataloger
+[0001]  INFO task completed elapsed=3.4727ms task=dpkg-db-cataloger
+[0001] DEBUG discovered 0 packages cataloger=swipl-pack-cataloger
+[0001]  INFO task completed elapsed=3.4727ms task=swipl-pack-cataloger
+[0001] DEBUG discovered 0 packages cataloger=dotnet-packages-lock-cataloger
+[0001]  INFO task completed elapsed=4.4716ms task=dotnet-packages-lock-cataloger
+[0001] DEBUG discovered 0 packages cataloger=rust-cargo-lock-cataloger
+[0001] DEBUG discovered 0 packages cataloger=snap-cataloger
+[0001]  INFO task completed elapsed=4.4716ms task=snap-cataloger
+[0001]  INFO task completed elapsed=4.4716ms task=rust-cargo-lock-cataloger
+[0001] DEBUG discovered 0 packages cataloger=haskell-cataloger
+[0001]  INFO task completed elapsed=3.4727ms task=php-composer-lock-cataloger
+[0001] DEBUG discovered 0 packages cataloger=erlang-otp-application-cataloger
+[0001] DEBUG discovered 0 packages cataloger=perl-cpan-installed-cataloger
+[0001] DEBUG discovered 0 packages cataloger=linux-kernel-cataloger
+[0001]  INFO task completed elapsed=4.4716ms task=linux-kernel-cataloger
+[0001] DEBUG discovered 0 packages cataloger=python-installed-package-cataloger
+[0001]  INFO task completed elapsed=4.4716ms task=erlang-otp-application-cataloger
+[0001] DEBUG discovered 0 packages cataloger=safetensors-cataloger
+[0001]  INFO task completed elapsed=4.4716ms task=safetensors-cataloger
+[0001] DEBUG discovered 0 packages cataloger=go-module-binary-cataloger
+[0001]  INFO task completed elapsed=3.4727ms task=vcpkg-manifest-cataloger
+[0001]  INFO task completed elapsed=4.9777ms task=go-module-binary-cataloger
+[0001] DEBUG discovered 0 packages cataloger=deb-archive-cataloger
+[0001]  INFO task completed elapsed=4.9777ms task=deb-archive-cataloger
+[0001] DEBUG discovered 0 packages cataloger=apple-app-bundle-cataloger
+[0001] DEBUG discovered 0 packages cataloger=java-archive-cataloger
+[0001]  INFO task completed elapsed=4.9777ms task=java-archive-cataloger
+[0001] DEBUG discovered 0 packages cataloger=r-package-cataloger
+[0001] DEBUG discovered 0 packages cataloger=pe-binary-package-cataloger
+[0001]  INFO task completed elapsed=4.4716ms task=haskell-cataloger
+[0001] DEBUG discovered 0 packages cataloger=rpm-db-cataloger
+[0001]  INFO task completed elapsed=4.9777ms task=rpm-db-cataloger
+[0001]  INFO task completed elapsed=4.4716ms task=perl-cpan-installed-cataloger
+[0001] DEBUG discovered 0 packages cataloger=conda-meta-cataloger
+[0001] DEBUG discovered 0 packages cataloger=terraform-lock-cataloger
+[0001]  INFO task completed elapsed=4.9777ms task=terraform-lock-cataloger
+[0001] DEBUG discovered 0 packages cataloger=swift-package-manager-cataloger
+[0001] DEBUG discovered 0 packages cataloger=ruby-gemfile-cataloger
+[0001]  INFO task completed elapsed=5.9879ms task=ruby-gemfile-cataloger
+[0001] DEBUG discovered 0 packages cataloger=php-interpreter-cataloger
+[0001]  INFO task completed elapsed=4.9777ms task=apple-app-bundle-cataloger
+[0001] DEBUG discovered 0 packages cataloger=rpm-archive-cataloger
+[0001]  INFO task completed elapsed=4.4716ms task=python-installed-package-cataloger
+[0001] DEBUG discovered 0 packages cataloger=cargo-auditable-binary-cataloger
+[0001] DEBUG discovered 0 packages cataloger=wordpress-plugins-cataloger
+[0001] DEBUG discovered 0 packages cataloger=opam-cataloger
+[0001] DEBUG discovered 0 packages cataloger=java-pom-cataloger
+[0001] DEBUG discovered 0 packages cataloger=perl-cpan-meta-cataloger
+[0001] DEBUG discovered 0 packages cataloger=lua-rock-cataloger
+[0001]  INFO task completed elapsed=5.9879ms task=wordpress-plugins-cataloger
+[0001]  INFO task completed elapsed=3.4727ms task=portage-cataloger
+[0001] DEBUG discovered 0 packages cataloger=javascript-lock-cataloger
+[0001]  INFO task completed elapsed=5.9879ms task=javascript-lock-cataloger
+[0001]  INFO task completed elapsed=3.4727ms task=go-module-file-cataloger
+[0001] DEBUG discovered 0 packages cataloger=conan-cataloger
+[0001]  INFO task completed elapsed=5.9879ms task=conan-cataloger
+[0001] DEBUG discovered 0 packages cataloger=github-action-workflow-usage-cataloger
+[0001]  INFO task completed elapsed=5.9879ms task=github-action-workflow-usage-cataloger
+[0001]  INFO task completed elapsed=3.4727ms task=erlang-rebar-lock-cataloger
+[0001] DEBUG discovered 0 packages cataloger=nix-cataloger
+[0001]  INFO task completed elapsed=5.9879ms task=nix-cataloger
+[0001] DEBUG discovered 0 packages cataloger=elf-binary-package-cataloger
+[0001]  INFO task completed elapsed=5.9879ms task=elf-binary-package-cataloger
+[0001] DEBUG discovered 16 packages cataloger=github-actions-usage-cataloger
+[0001]  INFO task completed elapsed=5.9879ms task=opam-cataloger
+[0001]  INFO task completed elapsed=4.9777ms task=pe-binary-package-cataloger
+[0001]  INFO task completed elapsed=4.9777ms task=swift-package-manager-cataloger
+[0001]  INFO task completed elapsed=4.9777ms task=conda-meta-cataloger
+[0001] DEBUG discovered 0 packages cataloger=ruby-gemspec-cataloger
+[0001]  INFO task completed elapsed=5.9879ms task=ruby-gemspec-cataloger
+[0001] DEBUG discovered 0 packages cataloger=graalvm-native-image-cataloger
+[0001]  INFO task completed elapsed=3.4727ms task=binary-classifier-cataloger
+[0001]  INFO task completed elapsed=6.9872ms task=graalvm-native-image-cataloger
+[0001]  INFO task completed elapsed=5.9879ms task=lua-rock-cataloger
+[0001]  INFO task completed elapsed=4.9777ms task=r-package-cataloger
+[0001] DEBUG discovered 0 packages cataloger=apk-db-cataloger
+[0001]  INFO task completed elapsed=5.9879ms task=php-interpreter-cataloger
+[0001]  INFO task completed elapsed=5.9879ms task=cargo-auditable-binary-cataloger
+[0001]  INFO task completed elapsed=5.9879ms task=java-pom-cataloger
+[0001]  INFO task completed elapsed=5.9879ms task=rpm-archive-cataloger
+[0001]  INFO task completed elapsed=5.9879ms task=perl-cpan-meta-cataloger
+[0001] DEBUG discovered 0 packages cataloger=dotnet-deps-binary-cataloger
+[0001]  INFO task completed elapsed=6.9872ms task=apk-db-cataloger
+[0001]  INFO task completed elapsed=6.9872ms task=dotnet-deps-binary-cataloger
+[0001] DEBUG discovered 84 packages cataloger=python-package-cataloger
+[0001]  INFO task completed elapsed=32.1572ms task=github-actions-usage-cataloger
+[0001]  INFO task completed elapsed=56.2694ms task=python-package-cataloger
+[0001]  INFO task completed elapsed=0s task=file-content-cataloger
+[0001] DEBUG executable cataloger processed 0 files
+[0001]  INFO task completed elapsed=2.5139ms task=file-executable-cataloger
+[0001] DEBUG file metadata cataloger processed 5 files
+[0001]  INFO task completed elapsed=2.5139ms task=file-metadata-cataloger
+[0001] DEBUG file digests cataloger processed 5 files
+[0001]  INFO task completed elapsed=3.5215ms task=file-digest-cataloger
+[0001]  INFO task completed elapsed=10.8908ms task=relationships-cataloger
+[0001]  INFO task completed elapsed=3.6175ms task=unknowns-labeler
+[0001]  INFO task completed elapsed=0s task=os-feature-detection
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"alabaster\" version=\"0.7.16\" type=\"python\" id=\"fe3c76b3f7b14eca\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"alabaster\" version=\"1.0.0\" type=\"python\" id=\"8aa927a836556f9a\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"anyio\" version=\"4.10.0\" type=\"python\" id=\"50f7221cd93e99a6\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"asgiref\" version=\"3.9.1\" type=\"python\" id=\"bb3fd66527422af4\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"babel\" version=\"2.17.0\" type=\"python\" id=\"9683a82018436307\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"blinker\" version=\"1.9.0\" type=\"python\" id=\"59d13113f377f60c\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"cachetools\" version=\"6.1.0\" type=\"python\" id=\"afc59747db011c33\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"certifi\" version=\"2025.8.3\" type=\"python\" id=\"5f382231b089600c\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"cffi\" version=\"1.17.1\" type=\"python\" id=\"b27134d3c6ed62b0\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"cfgv\" version=\"3.4.0\" type=\"python\" id=\"79c5698afc184dcf\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"chardet\" version=\"5.2.0\" type=\"python\" id=\"e0feccb55f16982f\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"charset-normalizer\" version=\"3.4.3\" type=\"python\" id=\"08e9cabbfa0ea8a5\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"click\" version=\"8.1.8\" type=\"python\" id=\"bd8d1f3e93c75479\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"click\" version=\"8.2.1\" type=\"python\" id=\"67cef1e50f9c09c3\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"colorama\" version=\"0.4.6\" type=\"python\" id=\"998a6b2b64fbdb5b\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"cryptography\" version=\"45.0.6\" type=\"python\" id=\"12eefa38f7d97a47\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"distlib\" version=\"0.4.0\" type=\"python\" id=\"296944b14a91ab8d\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"docutils\" version=\"0.21.2\" type=\"python\" id=\"674ee3d0d01b894e\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"exceptiongroup\" version=\"1.3.0\" type=\"python\" id=\"8509267431829ec4\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"filelock\" version=\"3.19.1\" type=\"python\" id=\"77fe647fd3d4044b\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"flask\" version=\"3.1.2\" type=\"python\" id=\"fa2deb88592825da\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"gha-update\" version=\"0.2.0\" type=\"python\" id=\"a24f785ce886fe4f\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"greenlet\" version=\"3.2.4\" type=\"python\" id=\"7a62ec081b95a306\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"h11\" version=\"0.16.0\" type=\"python\" id=\"648440d8bad0175e\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"httpcore\" version=\"1.0.9\" type=\"python\" id=\"61f524990824ef8b\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"httpx\" version=\"0.28.1\" type=\"python\" id=\"7cd638cbd1a33c8a\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"identify\" version=\"2.6.13\" type=\"python\" id=\"4432d261a1dcf0d7\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"idna\" version=\"3.10\" type=\"python\" id=\"a420c3db79481aa3\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"imagesize\" version=\"1.4.1\" type=\"python\" id=\"a9b9444d6ec3a835\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"importlib-metadata\" version=\"8.7.0\" type=\"python\" id=\"cd9a65f134e641ed\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"iniconfig\" version=\"2.1.0\" type=\"python\" id=\"58973eb3286e00d5\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"itsdangerous\" version=\"2.2.0\" type=\"python\" id=\"82677e7e30d735a6\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"jinja2\" version=\"3.1.6\" type=\"python\" id=\"9e9946c989679927\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"markupsafe\" version=\"3.0.2\" type=\"python\" id=\"f2c3e086966fca7a\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"mypy\" version=\"1.17.1\" type=\"python\" id=\"2f0bc08b3d4edc81\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"mypy-extensions\" version=\"1.1.0\" type=\"python\" id=\"66f6e679dd0b4090\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"nodeenv\" version=\"1.9.1\" type=\"python\" id=\"7f82cdebca4b1a64\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"packaging\" version=\"25.0\" type=\"python\" id=\"af350be327aa719a\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"pallets-sphinx-themes\" version=\"2.3.0\" type=\"python\" id=\"a938525751acb803\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"pathspec\" version=\"0.12.1\" type=\"python\" id=\"b50586953846fe9b\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"platformdirs\" version=\"4.3.8\" type=\"python\" id=\"42b3bce47f6c466a\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"pluggy\" version=\"1.6.0\" type=\"python\" id=\"e3a7a64264a8e9c4\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"pre-commit\" version=\"4.3.0\" type=\"python\" id=\"89a28d6385fec24e\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"pre-commit-uv\" version=\"4.1.4\" type=\"python\" id=\"6da4d5ff47f538f3\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"pycparser\" version=\"2.22\" type=\"python\" id=\"129f7964fa1f0734\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"pygments\" version=\"2.19.2\" type=\"python\" id=\"83572b4c71b89656\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"pyproject-api\" version=\"1.9.1\" type=\"python\" id=\"8747816dabdc5e10\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"pyright\" version=\"1.1.403\" type=\"python\" id=\"8b7c8f29820dc149\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"pytest\" version=\"8.4.1\" type=\"python\" id=\"6d609e616cdb536e\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"python-dotenv\" version=\"1.1.1\" type=\"python\" id=\"b21407c23adbcfff\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"pyyaml\" version=\"6.0.2\" type=\"python\" id=\"eb33194db298418b\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"requests\" version=\"2.32.5\" type=\"python\" id=\"bc349a5a60ac1ada\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"roman-numerals-py\" version=\"3.1.0\" type=\"python\" id=\"1d2713d1b264c9ea\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"ruff\" version=\"0.12.9\" type=\"python\" id=\"c02b27e35bd8e5fc\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"sniffio\" version=\"1.3.1\" type=\"python\" id=\"f98d6da987348d57\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"snowballstemmer\" version=\"3.0.1\" type=\"python\" id=\"ca012fd47b6d12f6\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"sphinx\" version=\"7.4.7\" type=\"python\" id=\"877425f89d868cf2\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"sphinx\" version=\"8.1.3\" type=\"python\" id=\"fd350d3991c737af\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"sphinx\" version=\"8.2.3\" type=\"python\" id=\"21380e688b6ccd8a\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"sphinx-autobuild\" version=\"2024.10.3\" type=\"python\" id=\"6360513d1a348507\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"sphinx-notfound-page\" version=\"1.1.0\" type=\"python\" id=\"57cae8f27c055848\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"sphinx-tabs\" version=\"3.4.7\" type=\"python\" id=\"8c56d518ab299632\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"sphinxcontrib-applehelp\" version=\"2.0.0\" type=\"python\" id=\"e504d75776b837b1\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"sphinxcontrib-devhelp\" version=\"2.0.0\" type=\"python\" id=\"c2d282eaf598e305\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"sphinxcontrib-htmlhelp\" version=\"2.1.0\" type=\"python\" id=\"2167b001292653f6\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"sphinxcontrib-jsmath\" version=\"1.0.1\" type=\"python\" id=\"d804e1f5ffa9a3f8\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"sphinxcontrib-log-cabinet\" version=\"1.0.1\" type=\"python\" id=\"4caf473624b3e8d1\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"sphinxcontrib-qthelp\" version=\"2.0.0\" type=\"python\" id=\"447a8635e0580162\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"sphinxcontrib-serializinghtml\" version=\"2.0.0\" type=\"python\" id=\"8659fc626f8826cc\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"starlette\" version=\"0.47.2\" type=\"python\" id=\"94bfcea08a3a6fd6\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"tomli\" version=\"2.2.1\" type=\"python\" id=\"3e9a62e85289b250\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"tox\" version=\"4.28.4\" type=\"python\" id=\"63df326e922f812b\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"tox-uv\" version=\"1.28.0\" type=\"python\" id=\"5a73e7d87943d002\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"types-contextvars\" version=\"2.4.7.3\" type=\"python\" id=\"49859cd9b1cf08ef\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"types-dataclasses\" version=\"0.6.6\" type=\"python\" id=\"aa6b28ce1b540a58\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"typing-extensions\" version=\"4.14.1\" type=\"python\" id=\"b12a3e8cd6e5114b\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"urllib3\" version=\"2.5.0\" type=\"python\" id=\"6b8a77421cc06b67\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"uv\" version=\"0.8.12\" type=\"python\" id=\"b15fd365ff47f813\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"uvicorn\" version=\"0.35.0\" type=\"python\" id=\"3b0ed91015f645cd\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"virtualenv\" version=\"20.34.0\" type=\"python\" id=\"9e04150ddb972129\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"watchfiles\" version=\"1.1.0\" type=\"python\" id=\"fa8f60dc7c6980b8\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"websockets\" version=\"15.0.1\" type=\"python\" id=\"0d59cc46c22bc440\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"werkzeug\" version=\"3.1.3\" type=\"python\" id=\"105f0422a22f082f\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"zipp\" version=\"3.23.0\" type=\"python\" id=\"25d10a724417eebb\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"dessant/lock-threads\" version=\"v5.0.1\" type=\"github-action\" id=\"8f39403366a1986e\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"actions/cache\" version=\"v4.2.4\" type=\"github-action\" id=\"e34d7d1c4f88d5ae\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"actions/checkout\" version=\"v5.0.0\" type=\"github-action\" id=\"ff42fe4b02cd21a7\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"actions/setup-python\" version=\"v5.6.0\" type=\"github-action\" id=\"988d0957b133c48b\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"astral-sh/setup-uv\" version=\"v6.5.0\" type=\"github-action\" id=\"e0385b36c6589925\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"pre-commit-ci/lite-action\" version=\"v1.1.0\" type=\"github-action\" id=\"2efea20748d3709e\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"actions/checkout\" version=\"v5.0.0\" type=\"github-action\" id=\"43bf604d1cdd68c7\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"actions/download-artifact\" version=\"v5.0.0\" type=\"github-action\" id=\"7b507c2e810310c1\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"actions/setup-python\" version=\"v5.6.0\" type=\"github-action\" id=\"38e646b43835d402\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"actions/upload-artifact\" version=\"v4.6.2\" type=\"github-action\" id=\"f29a8c9b010fa5b0\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"astral-sh/setup-uv\" version=\"v6.5.0\" type=\"github-action\" id=\"8b8a1181c95650de\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"pypa/gh-action-pypi-publish\" version=\"v1.12.4\" type=\"github-action\" id=\"28877e3a8a5c8414\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"actions/cache\" version=\"v4.2.4\" type=\"github-action\" id=\"592e95b31c8987d8\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"actions/checkout\" version=\"v5.0.0\" type=\"github-action\" id=\"af82e3d3bf12dca1\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"actions/setup-python\" version=\"v5.6.0\" type=\"github-action\" id=\"e411bfad6c2ca93e\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:0x2802cb96ce10 To:Pkg(name=\"astral-sh/setup-uv\" version=\"v6.5.0\" type=\"github-action\" id=\"61437d80280a1be5\") Type:contains Data:<nil>}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"actions/cache\" version=\"v4.2.4\" type=\"github-action\" id=\"e34d7d1c4f88d5ae\") To:Location<RealPath=\"/.github/workflows/pre-commit.yaml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"actions/cache\" version=\"v4.2.4\" type=\"github-action\" id=\"592e95b31c8987d8\") To:Location<RealPath=\"/.github/workflows/tests.yaml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"actions/checkout\" version=\"v5.0.0\" type=\"github-action\" id=\"ff42fe4b02cd21a7\") To:Location<RealPath=\"/.github/workflows/pre-commit.yaml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"actions/checkout\" version=\"v5.0.0\" type=\"github-action\" id=\"43bf604d1cdd68c7\") To:Location<RealPath=\"/.github/workflows/publish.yaml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"actions/checkout\" version=\"v5.0.0\" type=\"github-action\" id=\"af82e3d3bf12dca1\") To:Location<RealPath=\"/.github/workflows/tests.yaml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"actions/download-artifact\" version=\"v5.0.0\" type=\"github-action\" id=\"7b507c2e810310c1\") To:Location<RealPath=\"/.github/workflows/publish.yaml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"actions/setup-python\" version=\"v5.6.0\" type=\"github-action\" id=\"988d0957b133c48b\") To:Location<RealPath=\"/.github/workflows/pre-commit.yaml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"actions/setup-python\" version=\"v5.6.0\" type=\"github-action\" id=\"38e646b43835d402\") To:Location<RealPath=\"/.github/workflows/publish.yaml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"actions/setup-python\" version=\"v5.6.0\" type=\"github-action\" id=\"e411bfad6c2ca93e\") To:Location<RealPath=\"/.github/workflows/tests.yaml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"actions/upload-artifact\" version=\"v4.6.2\" type=\"github-action\" id=\"f29a8c9b010fa5b0\") To:Location<RealPath=\"/.github/workflows/publish.yaml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"alabaster\" version=\"0.7.16\" type=\"python\" id=\"fe3c76b3f7b14eca\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"alabaster\" version=\"1.0.0\" type=\"python\" id=\"8aa927a836556f9a\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"anyio\" version=\"4.10.0\" type=\"python\" id=\"50f7221cd93e99a6\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"asgiref\" version=\"3.9.1\" type=\"python\" id=\"bb3fd66527422af4\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"astral-sh/setup-uv\" version=\"v6.5.0\" type=\"github-action\" id=\"e0385b36c6589925\") To:Location<RealPath=\"/.github/workflows/pre-commit.yaml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"astral-sh/setup-uv\" version=\"v6.5.0\" type=\"github-action\" id=\"8b8a1181c95650de\") To:Location<RealPath=\"/.github/workflows/publish.yaml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"astral-sh/setup-uv\" version=\"v6.5.0\" type=\"github-action\" id=\"61437d80280a1be5\") To:Location<RealPath=\"/.github/workflows/tests.yaml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"babel\" version=\"2.17.0\" type=\"python\" id=\"9683a82018436307\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"blinker\" version=\"1.9.0\" type=\"python\" id=\"59d13113f377f60c\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"cachetools\" version=\"6.1.0\" type=\"python\" id=\"afc59747db011c33\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"certifi\" version=\"2025.8.3\" type=\"python\" id=\"5f382231b089600c\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"cffi\" version=\"1.17.1\" type=\"python\" id=\"b27134d3c6ed62b0\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"cfgv\" version=\"3.4.0\" type=\"python\" id=\"79c5698afc184dcf\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"chardet\" version=\"5.2.0\" type=\"python\" id=\"e0feccb55f16982f\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"charset-normalizer\" version=\"3.4.3\" type=\"python\" id=\"08e9cabbfa0ea8a5\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"click\" version=\"8.1.8\" type=\"python\" id=\"bd8d1f3e93c75479\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"click\" version=\"8.2.1\" type=\"python\" id=\"67cef1e50f9c09c3\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"colorama\" version=\"0.4.6\" type=\"python\" id=\"998a6b2b64fbdb5b\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"cryptography\" version=\"45.0.6\" type=\"python\" id=\"12eefa38f7d97a47\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"dessant/lock-threads\" version=\"v5.0.1\" type=\"github-action\" id=\"8f39403366a1986e\") To:Location<RealPath=\"/.github/workflows/lock.yaml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"distlib\" version=\"0.4.0\" type=\"python\" id=\"296944b14a91ab8d\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"docutils\" version=\"0.21.2\" type=\"python\" id=\"674ee3d0d01b894e\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"exceptiongroup\" version=\"1.3.0\" type=\"python\" id=\"8509267431829ec4\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"filelock\" version=\"3.19.1\" type=\"python\" id=\"77fe647fd3d4044b\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"flask\" version=\"3.1.2\" type=\"python\" id=\"fa2deb88592825da\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"gha-update\" version=\"0.2.0\" type=\"python\" id=\"a24f785ce886fe4f\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"greenlet\" version=\"3.2.4\" type=\"python\" id=\"7a62ec081b95a306\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"h11\" version=\"0.16.0\" type=\"python\" id=\"648440d8bad0175e\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"httpcore\" version=\"1.0.9\" type=\"python\" id=\"61f524990824ef8b\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"httpx\" version=\"0.28.1\" type=\"python\" id=\"7cd638cbd1a33c8a\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"identify\" version=\"2.6.13\" type=\"python\" id=\"4432d261a1dcf0d7\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"idna\" version=\"3.10\" type=\"python\" id=\"a420c3db79481aa3\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"imagesize\" version=\"1.4.1\" type=\"python\" id=\"a9b9444d6ec3a835\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"importlib-metadata\" version=\"8.7.0\" type=\"python\" id=\"cd9a65f134e641ed\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"iniconfig\" version=\"2.1.0\" type=\"python\" id=\"58973eb3286e00d5\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"itsdangerous\" version=\"2.2.0\" type=\"python\" id=\"82677e7e30d735a6\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"jinja2\" version=\"3.1.6\" type=\"python\" id=\"9e9946c989679927\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"markupsafe\" version=\"3.0.2\" type=\"python\" id=\"f2c3e086966fca7a\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"mypy\" version=\"1.17.1\" type=\"python\" id=\"2f0bc08b3d4edc81\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"mypy-extensions\" version=\"1.1.0\" type=\"python\" id=\"66f6e679dd0b4090\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"nodeenv\" version=\"1.9.1\" type=\"python\" id=\"7f82cdebca4b1a64\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"packaging\" version=\"25.0\" type=\"python\" id=\"af350be327aa719a\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"pallets-sphinx-themes\" version=\"2.3.0\" type=\"python\" id=\"a938525751acb803\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"pathspec\" version=\"0.12.1\" type=\"python\" id=\"b50586953846fe9b\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"platformdirs\" version=\"4.3.8\" type=\"python\" id=\"42b3bce47f6c466a\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"pluggy\" version=\"1.6.0\" type=\"python\" id=\"e3a7a64264a8e9c4\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"pre-commit\" version=\"4.3.0\" type=\"python\" id=\"89a28d6385fec24e\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"pre-commit-ci/lite-action\" version=\"v1.1.0\" type=\"github-action\" id=\"2efea20748d3709e\") To:Location<RealPath=\"/.github/workflows/pre-commit.yaml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"pre-commit-uv\" version=\"4.1.4\" type=\"python\" id=\"6da4d5ff47f538f3\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"pycparser\" version=\"2.22\" type=\"python\" id=\"129f7964fa1f0734\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"pygments\" version=\"2.19.2\" type=\"python\" id=\"83572b4c71b89656\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"pypa/gh-action-pypi-publish\" version=\"v1.12.4\" type=\"github-action\" id=\"28877e3a8a5c8414\") To:Location<RealPath=\"/.github/workflows/publish.yaml\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"pyproject-api\" version=\"1.9.1\" type=\"python\" id=\"8747816dabdc5e10\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"pyright\" version=\"1.1.403\" type=\"python\" id=\"8b7c8f29820dc149\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"pytest\" version=\"8.4.1\" type=\"python\" id=\"6d609e616cdb536e\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"python-dotenv\" version=\"1.1.1\" type=\"python\" id=\"b21407c23adbcfff\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"pyyaml\" version=\"6.0.2\" type=\"python\" id=\"eb33194db298418b\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"requests\" version=\"2.32.5\" type=\"python\" id=\"bc349a5a60ac1ada\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"roman-numerals-py\" version=\"3.1.0\" type=\"python\" id=\"1d2713d1b264c9ea\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"ruff\" version=\"0.12.9\" type=\"python\" id=\"c02b27e35bd8e5fc\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"sniffio\" version=\"1.3.1\" type=\"python\" id=\"f98d6da987348d57\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"snowballstemmer\" version=\"3.0.1\" type=\"python\" id=\"ca012fd47b6d12f6\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"sphinx\" version=\"7.4.7\" type=\"python\" id=\"877425f89d868cf2\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"sphinx\" version=\"8.1.3\" type=\"python\" id=\"fd350d3991c737af\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"sphinx\" version=\"8.2.3\" type=\"python\" id=\"21380e688b6ccd8a\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"sphinx-autobuild\" version=\"2024.10.3\" type=\"python\" id=\"6360513d1a348507\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"sphinx-notfound-page\" version=\"1.1.0\" type=\"python\" id=\"57cae8f27c055848\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"sphinx-tabs\" version=\"3.4.7\" type=\"python\" id=\"8c56d518ab299632\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"sphinxcontrib-applehelp\" version=\"2.0.0\" type=\"python\" id=\"e504d75776b837b1\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"sphinxcontrib-devhelp\" version=\"2.0.0\" type=\"python\" id=\"c2d282eaf598e305\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"sphinxcontrib-htmlhelp\" version=\"2.1.0\" type=\"python\" id=\"2167b001292653f6\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"sphinxcontrib-jsmath\" version=\"1.0.1\" type=\"python\" id=\"d804e1f5ffa9a3f8\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"sphinxcontrib-log-cabinet\" version=\"1.0.1\" type=\"python\" id=\"4caf473624b3e8d1\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"sphinxcontrib-qthelp\" version=\"2.0.0\" type=\"python\" id=\"447a8635e0580162\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"sphinxcontrib-serializinghtml\" version=\"2.0.0\" type=\"python\" id=\"8659fc626f8826cc\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"starlette\" version=\"0.47.2\" type=\"python\" id=\"94bfcea08a3a6fd6\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"tomli\" version=\"2.2.1\" type=\"python\" id=\"3e9a62e85289b250\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"tox\" version=\"4.28.4\" type=\"python\" id=\"63df326e922f812b\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"tox-uv\" version=\"1.28.0\" type=\"python\" id=\"5a73e7d87943d002\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"types-contextvars\" version=\"2.4.7.3\" type=\"python\" id=\"49859cd9b1cf08ef\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"types-dataclasses\" version=\"0.6.6\" type=\"python\" id=\"aa6b28ce1b540a58\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"typing-extensions\" version=\"4.14.1\" type=\"python\" id=\"b12a3e8cd6e5114b\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"urllib3\" version=\"2.5.0\" type=\"python\" id=\"6b8a77421cc06b67\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"uv\" version=\"0.8.12\" type=\"python\" id=\"b15fd365ff47f813\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"uvicorn\" version=\"0.35.0\" type=\"python\" id=\"3b0ed91015f645cd\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"virtualenv\" version=\"20.34.0\" type=\"python\" id=\"9e04150ddb972129\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"watchfiles\" version=\"1.1.0\" type=\"python\" id=\"fa8f60dc7c6980b8\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"websockets\" version=\"15.0.1\" type=\"python\" id=\"0d59cc46c22bc440\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"werkzeug\" version=\"3.1.3\" type=\"python\" id=\"105f0422a22f082f\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001] DEBUG unable to convert relationship type to CycloneDX JSON, dropping: "{From:Pkg(name=\"zipp\" version=\"3.23.0\" type=\"python\" id=\"25d10a724417eebb\") To:Location<RealPath=\"/uv.lock\"> Type:evident-by Data:map[kind:primary]}"
+[0001]  INFO scan completed in 1.401s
