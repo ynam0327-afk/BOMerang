@@ -3,6 +3,14 @@
 Python 및 Java 프로젝트의 선언 파일을 분석해 의존성 그래프를 만들고,
 CycloneDX SBOM과 선택적 취약점 분석 파이프라인으로 전달합니다.
 
+
+## Java 파서 지원
+
+`pom.xml`, `build.gradle`, `build.gradle.kts`의 의존성 선언을 분석합니다.
+Maven의 원격 POM·관리 버전·하위 의존성 해석과 Gradle의 정적 선언·일부 BOM 관리 버전 해석을 지원합니다.
+Gradle 전체 solver 또는 모든 전이 의존성 해결을 의미하지 않습니다.
+입력 형식, 실행 옵션과 버전 상태는 [Java 파서 안내](docs/java-parser-guide.md)를 참고하세요.
+
 ## Python Lock 파일 지원
 
 프로젝트 폴더에서 Lock 파일과 인접 선언 파일을 자동 탐색하고 프로젝트 단위로 연결합니다.
