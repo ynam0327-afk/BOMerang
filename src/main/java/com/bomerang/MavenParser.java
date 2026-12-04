@@ -23,18 +23,61 @@ public class MavenParser implements DependencyParser {
     }
 
     /*
-     * 부모 속성과 부모 dependencyManagement가 없는
-     * 일반적인 POM 파싱 방식
+     * 로컬 parent 체인의 속성 및 관리 버전을 해석한다.
+     * 원격 POM, BOM import, 활성 profile/실행 환경 선택은 수행하지 않는다.
      */
     @Override
     public List<DependencyNode> parse(
             File file
     ) throws Exception {
-        return parse(
-                file,
-                Map.of(),
-                Map.of()
-        );
+        List<File> chain = new ArrayList<>();
+        collectLocalParents(file.getCanonicalFile(), chain, new java.util.HashSet<>());
+        Map<String, String> properties = new HashMap<>();
+        for (File pom : chain) properties.putAll(parseProperties(pom));
+        Map<String, String> versions = new HashMap<>();
+        Map<String, String> scopes = new HashMap<>();
+        for (File pom : chain) {
+            versions.putAll(parseManagedVersions(pom, properties));
+            scopes.putAll(parseManagedScopes(pom, properties));
+        }
+        List<DependencyNode> nodes = parse(file, properties, versions, scopes);
+        if (chain.size() > 1) for (DependencyNode node : nodes)
+            node.setLocalVersionEvidence("maven_local_parent_model", chain.stream().map(File::toString).toList());
+        return nodes;
+    }
+
+    /** Local parent lookup only: never invoke Maven or fetch remote artifacts. */
+    private void collectLocalParents(File pom, List<File> chain, java.util.Set<File> visiting)
+            throws Exception {
+        if (visiting.size() >= 64 || !visiting.add(pom))
+            throw new IllegalArgumentException("Cyclic or excessive local POM parent chain: " + pom);
+        try {
+            Document doc = parseDocument(pom);
+            Element parent = getDirectChildElement(doc.getDocumentElement(), "parent");
+            if (parent != null) {
+                Element relative = getDirectChildElement(parent, "relativePath");
+                String path = relative == null ? "../pom.xml" : relative.getTextContent().trim();
+                if (!path.isEmpty()) { // <relativePath/> explicitly disables local lookup.
+                    File candidate = new File(pom.getParentFile(), path).getCanonicalFile();
+                    if (candidate.isDirectory()) candidate = new File(candidate, "pom.xml").getCanonicalFile();
+                    String boundary = System.getProperty("bomerang.projectRoot");
+                    boolean inside = boundary == null || candidate.toPath().startsWith(
+                            new File(boundary).getCanonicalFile().toPath());
+                    if (inside && candidate.isFile()) {
+                        Map<String, String> expectedProperties = readProperties(doc);
+                        Map<String, String> actualProperties = readProperties(parseDocument(candidate));
+                        boolean matches = true;
+                        for (String key : new String[]{"groupId", "artifactId", "version"}) {
+                            String expected = resolveProperty(getTagValue(key, parent), expectedProperties);
+                            String actual = resolveProperty(actualProperties.get("project." + key), actualProperties);
+                            matches &= expected != null && expected.equals(actual) && !expected.contains("${");
+                        }
+                        if (matches) collectLocalParents(candidate, chain, visiting);
+                    }
+                }
+            }
+            chain.add(pom);
+        } finally { visiting.remove(pom); }
     }
 
     /*
@@ -249,6 +292,12 @@ public class MavenParser implements DependencyParser {
                 DocumentBuilderFactory
                         .newInstance();
 
+        factory.setFeature("http://apache.org/xml/features/disallow-doctype-decl", true);
+        factory.setFeature("http://xml.org/sax/features/external-general-entities", false);
+        factory.setFeature("http://xml.org/sax/features/external-parameter-entities", false);
+        factory.setXIncludeAware(false);
+        factory.setExpandEntityReferences(false);
+
         DocumentBuilder builder =
                 factory.newDocumentBuilder();
 
@@ -269,30 +318,8 @@ public class MavenParser implements DependencyParser {
             String tagName,
             Element element
     ) {
-        NodeList nodeList =
-                element.getElementsByTagName(
-                        tagName
-                );
-
-        if (nodeList.getLength() == 0) {
-            return null;
-        }
-
-        Node node =
-                nodeList.item(0);
-
-        if (node == null) {
-            return null;
-        }
-
-        String value =
-                node.getTextContent();
-
-        if (value == null) {
-            return null;
-        }
-
-        return value.trim();
+        Element child = getDirectChildElement(element, tagName);
+        return child == null ? null : child.getTextContent().trim();
     }
 
     /*
@@ -408,37 +435,20 @@ public class MavenParser implements DependencyParser {
             return null;
         }
 
-        String resolvedValue =
-                value.trim();
-
-        for (int i = 0; i < 10; i++) {
-            if (!resolvedValue.startsWith("${")
-                    || !resolvedValue.endsWith("}")) {
-                break;
+        String resolvedValue = value.trim();
+        java.util.Set<String> seen = new java.util.HashSet<>();
+        java.util.regex.Pattern expression = java.util.regex.Pattern.compile("\\$\\{([^}]+)}");
+        for (int i = 0; i < 32 && seen.add(resolvedValue); i++) {
+            java.util.regex.Matcher matcher = expression.matcher(resolvedValue);
+            StringBuffer next = new StringBuffer();
+            while (matcher.find()) {
+                String replacement = properties.getOrDefault(matcher.group(1), matcher.group());
+                matcher.appendReplacement(next, java.util.regex.Matcher.quoteReplacement(replacement));
             }
-
-            String propertyName =
-                    resolvedValue.substring(
-                            2,
-                            resolvedValue.length() - 1
-                    );
-
-            String propertyValue =
-                    properties.get(
-                            propertyName
-                    );
-
-            if (propertyValue == null
-                    || propertyValue.equals(
-                            resolvedValue
-                    )) {
-                break;
-            }
-
-            resolvedValue =
-                    propertyValue.trim();
+            matcher.appendTail(next);
+            if (next.toString().equals(resolvedValue)) break;
+            resolvedValue = next.toString();
         }
-
         return resolvedValue;
     }
 
@@ -473,10 +483,10 @@ public class MavenParser implements DependencyParser {
             Element element =
                     (Element) node;
 
-            if (!isInsideTag(
-                    element,
-                    "dependencyManagement"
-            )) {
+            Node container = element.getParentNode();
+            Node management = container == null ? null : container.getParentNode();
+            if (management == null || !"dependencyManagement".equals(management.getNodeName())
+                    || management.getParentNode() != document.getDocumentElement()) {
                 continue;
             }
 
@@ -772,10 +782,10 @@ public class MavenParser implements DependencyParser {
             Element element =
                     (Element) node;
 
-            if (!isInsideTag(
-                    element,
-                    "dependencyManagement"
-            )) {
+            Node container = element.getParentNode();
+            Node management = container == null ? null : container.getParentNode();
+            if (management == null || !"dependencyManagement".equals(management.getNodeName())
+                    || management.getParentNode() != document.getDocumentElement()) {
                 continue;
             }
 
