@@ -50,8 +50,7 @@ public class JsonDependencyExporter {
             }
         } else {
             roots = new ParserFactory().getParser(file).parse(file);
-            if (remote && (file.getName().equalsIgnoreCase("build.gradle")
-                    || file.getName().equalsIgnoreCase("build.gradle.kts"))) {
+            if (remote && new GradleParser().supports(file.getName())) {
                 java.io.PrintStream original = System.out;
                 try {
                     System.setOut(System.err);
@@ -59,7 +58,7 @@ public class JsonDependencyExporter {
                 } finally { System.setOut(original); }
             }
         }
-        System.out.println(export(roots, file.getName()));
+        System.out.println(export(roots, file.getName(), remote));
     }
 
     private static void usage() {
@@ -70,6 +69,10 @@ public class JsonDependencyExporter {
 
     /** Merge output by purl while still traversing every distinct node object. */
     static String export(List<DependencyNode> roots, String source) {
+        return export(roots, source, false);
+    }
+
+    static String export(List<DependencyNode> roots, String source, boolean remote) {
         Map<String, Entry> packages = new LinkedHashMap<>();
         Set<DependencyNode> seen = java.util.Collections.newSetFromMap(new IdentityHashMap<>());
         Deque<Visit> queue = new ArrayDeque<>();
@@ -92,7 +95,7 @@ public class JsonDependencyExporter {
             }
         }
         List<String> entries = new ArrayList<>();
-        for (Entry entry : packages.values()) entries.add(entry.json(source));
+        for (Entry entry : packages.values()) entries.add(entry.json(source, remote));
         return "[" + String.join(",", entries) + "]";
     }
 
@@ -125,7 +128,7 @@ public class JsonDependencyExporter {
             return scopes.iterator().next();
         }
 
-        String json(String source) {
+        String json(String source, boolean remote) {
             StringBuilder json = new StringBuilder("{");
             json.append("\"ecosystem\":\"maven\",");
             json.append("\"group\":").append(quote(node.getGroupId())).append(',');
@@ -134,7 +137,7 @@ public class JsonDependencyExporter {
             List<String> declaredItems = new ArrayList<>();
             for (String declared : declaredVersions) declaredItems.add(quote(declared));
             json.append("\"declared_versions\":[").append(String.join(",", declaredItems)).append("],");
-            json.append("\"graph_resolution_status\":\"attempted_check_resolver_log\",");
+            json.append("\"graph_resolution_status\":").append(quote(remote ? "attempted_check_resolver_log" : "local_declaration_only")).append(',');
             json.append("\"resolved_version\":").append("unresolved".equals(node.getVersionStatus()) ? "null" : quote(node.getVersion())).append(',');
             json.append("\"version_status\":").append(quote(node.getVersionStatus())).append(',');
             json.append("\"resolution_error\":").append(quote(node.getResolutionError())).append(',');
@@ -148,6 +151,12 @@ public class JsonDependencyExporter {
                 json.append("{\"kind\":\"gradle_bom_management\",\"bom\":")
                     .append(quote(node.getGradleManagedSource())).append(",\"source_file\":")
                     .append(quote(source)).append("},");
+            } else if (node.getLocalVersionEvidenceKind() != null) {
+                List<String> files = new ArrayList<>();
+                for (String file : node.getLocalVersionSources()) files.add(quote(file));
+                json.append("{\"kind\":").append(quote(node.getLocalVersionEvidenceKind()))
+                    .append(",\"source_files\":[").append(String.join(",", files))
+                    .append("],\"version_semantics\":\"declared_requested\",\"build_selected_version_verified\":false},");
             } else if ("confirmed".equals(node.getVersionStatus())) {
                 json.append("{\"kind\":\"declared_exact_after_pom_management\",\"source_file\":").append(quote(source)).append("},");
             } else json.append("null,");

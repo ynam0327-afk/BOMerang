@@ -26,13 +26,14 @@ MAIN = [
     "test_python_declarations.py", "test_mixed_integration.py", "test_security_step5.py",
     "test_python_dependency_conflicts.py", "test_security_feedback.py",
     "test_gradle_inline.py", "test_gradle_missing_version.py", "test_gradle_managed.py", "test_maven_managed_scope.py",
+    "test_java_local_inputs.py",
 ]
 SUITES = [
     ("pylock", ["test_python_pylock.py"], ["python-parser", "python-security-integration"], 67),
     ("lock-review", ["test_lock_review.py"], ["python-parser", "python-security-integration"], 25),
     ("lock-support", ["test_python_locks.py", "test_httpx_dependency_regressions.py", "test_normalized_priority_sbom.py"],
      ["python-parser", "python-security-integration"], 61),
-    ("main", MAIN, ["python-parser", "python-security-integration"], 420),
+    ("main", MAIN, ["python-parser", "python-security-integration"], 437),
     ("security-review", ["src/main/java/com/bomerang/test_" + name + ".py" for name in
         ["week7", "normalize_week7", "osv_version_matcher", "maven_versions", "maven_qualifiers",
          "evaluation_metrics", "rebuild_selected_graph", "review_priorities", "risk_model"]],

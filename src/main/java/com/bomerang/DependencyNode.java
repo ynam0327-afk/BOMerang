@@ -37,6 +37,15 @@ public class DependencyNode {
         gradleManagedSource = bom;
     }
 
+    private String localVersionEvidenceKind;
+    private List<String> localVersionSources = List.of();
+    public void setLocalVersionEvidence(String kind, List<String> sources) {
+        localVersionEvidenceKind = kind;
+        localVersionSources = List.copyOf(sources);
+    }
+    public String getLocalVersionEvidenceKind() { return localVersionEvidenceKind; }
+    public List<String> getLocalVersionSources() { return localVersionSources; }
+
     private String scope;
     private boolean optional;
     private int depth;
