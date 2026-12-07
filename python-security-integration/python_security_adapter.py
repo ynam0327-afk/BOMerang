@@ -22,7 +22,7 @@ def _resolution_reason(row):
     return 'missing_version_specifier'
 
 
-def parse_python_file(path,client=None,*,metadata=None,project_files=None,environment=None,extras=(),groups=None):
+def parse_python_file(path,client=None,*,metadata=None,project_files=None,environment=None,extras=(),groups=None,lock_files=None):
     from python_parser import PythonParser
     from pypi_client import PyPIClient
     class RecordingClient:
@@ -69,7 +69,12 @@ def parse_python_file(path,client=None,*,metadata=None,project_files=None,enviro
     parser=RecordingParser()
     # Parser debug output must not corrupt the common JSON file.
     with contextlib.redirect_stdout(io.StringIO()):
-        nodes=parser.parse(str(path), project_files=project_files) if project_files is not None else parser.parse(str(path))
+        options = {}
+        if project_files is not None:
+            options['project_files'] = project_files
+        if lock_files is not None:
+            options['lock_files'] = lock_files
+        nodes=parser.parse(str(path), **options)
     if parser.lock_metadata is not None:
         if metadata is not None:
             metadata.update({k: v for k, v in parser.lock_metadata.items() if k != 'nodes'})

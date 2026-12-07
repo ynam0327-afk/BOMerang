@@ -51,22 +51,19 @@ def analyze(project_dir:Path,java_classes:Path,pypi_client=None,resolve_maven=Fa
         entry = directory / 'pyproject.toml' if (directory / 'pyproject.toml') in inputs else locks[0]
         metadata={}
         locked_rows = parse_python_file(entry,pypi_client,metadata=metadata,project_files=inputs,
-                    environment=python_environment,extras=python_extras,groups=python_groups)
-        if len(locks) > 1:
-            metadata['declaration_errors'].append({'source_file':str(directory),'category':'multiple_lock_files',
-                'message':'Multiple lock formats require explicit selection', 'lock_files':[str(p) for p in locks]})
-            for document in metadata.get('lock_documents',[]):
-                document.update(validation_status='conflict',active_package_count=0)
-            for node in metadata.get('lock_packages',[]):
-                node.update(active_in_graph=False,activation_status='unknown',lock_validation_status='conflict')
-        else:
-            rows.extend(locked_rows)
+                    environment=python_environment,extras=python_extras,groups=python_groups,lock_files=locks)
+        rows.extend(locked_rows)
         for key, dest in [('declarations',declarations),('declaration_packages',declaration_packages),
                           ('declaration_errors',declaration_errors),('dependency_conflicts',conflicts),
                           ('lock_packages',lock_packages),('lock_documents',lock_documents)]:
             dest.extend(metadata.get(key,[]))
         consumed.update(inputs)
         files.extend(str(p.relative_to(project_dir)) for p in inputs)
+    # This is a preflight check before any unlocked registry or Java work. The
+    # legacy non-lock parser and PyPI client are host-based, not a cross-target
+    # resolver. Reject unsupported selection instead of mislabelling the graph.
+    if any(path not in consumed for path in python_files) or not lock_documents:
+        _python_parser.validate_unlocked_options(python_environment, python_extras, python_groups)
     for path in selected_files:
         if path in consumed:
             continue
@@ -74,7 +71,8 @@ def analyze(project_dir:Path,java_classes:Path,pypi_client=None,resolve_maven=Fa
         if path.name in {'requirements.txt','pyproject.toml'}:
             files.append(source)
             metadata={}
-            rows.extend(parse_python_file(path,pypi_client,metadata=metadata,project_files=[p for p in python_files if p not in consumed]))
+            rows.extend(parse_python_file(path,pypi_client,metadata=metadata,project_files=[p for p in python_files if p not in consumed],
+                        environment=python_environment,extras=python_extras,groups=python_groups))
             declarations.extend(metadata['declarations'])
             declaration_packages.extend(metadata['declaration_packages'])
             declaration_errors.extend(metadata['declaration_errors'])
@@ -119,7 +117,9 @@ def analyze(project_dir:Path,java_classes:Path,pypi_client=None,resolve_maven=Fa
             'declaration_errors':list({json.dumps(e,sort_keys=True):e for e in declaration_errors}.values()),
             'lock_packages':lock_packages,'lock_documents':lock_documents,
             'python_marker_environment':default_environment() if python_environment is None else python_environment,
-            'analysis_notes':['Current-environment Python markers; not a whole-project version solver.',
+            'python_environment_policy':{'non_lock':'host_only; explicit environment/extras/groups are rejected',
+                'lock':'static marker selection only; not cross-platform installation or resolver validation'},
+            'analysis_notes':['Python marker context is recorded in python_marker_environment; non-lock inputs use host defaults. Not a whole-project version solver.',
                               'Java BOM/scope/exclusion behavior follows existing exporter.',
                               'Direct Python pins are shared across files selected for this analysis; independent environments require separate analyses.']}
 
@@ -131,8 +131,8 @@ def main():
     p.add_argument('--resolve-maven',action='store_true',help='Fetch Maven POMs using the existing Java resolver')
     p.add_argument('--exclude-dir',action='append',default=[],help='Exclude a directory name at any depth')
     p.add_argument('--python-marker-environment', type=Path, help='JSON target marker environment for lock analysis')
-    p.add_argument('--python-extra', action='append', default=[])
-    p.add_argument('--python-group', action='append', default=None)
+    p.add_argument('--python-extra', action='append', default=[], help='Extra selection for lock-backed Python inputs only')
+    p.add_argument('--python-group', action='append', default=None, help='Group selection for lock-backed Python inputs only')
     p.add_argument('--security-output',type=Path,help='Write graph, OSV, normalization, matching and priority results here')
     p.add_argument('--nvd',action='store_true',help='Enrich OSV CVE IDs with NVD metadata; requires --security-output')
     p.add_argument('--cyclonedx',action='store_true',help='Generate CycloneDX SBOM; requires --security-output')
@@ -140,8 +140,11 @@ def main():
     if args.nvd and args.security_output is None:p.error('--nvd requires --security-output')
     if args.cyclonedx and args.security_output is None:p.error('--cyclonedx requires --security-output')
     environment = json.loads(args.python_marker_environment.read_text(encoding='utf-8')) if args.python_marker_environment else None
-    graph=analyze(args.project_dir,args.java_classes,resolve_maven=args.resolve_maven,exclude_dirs=args.exclude_dir,
-                  python_environment=environment,python_extras=args.python_extra,python_groups=args.python_group)
+    try:
+        graph=analyze(args.project_dir,args.java_classes,resolve_maven=args.resolve_maven,exclude_dirs=args.exclude_dir,
+                      python_environment=environment,python_extras=args.python_extra,python_groups=args.python_group)
+    except _python_parser.UnsupportedPythonOptionsError as exc:
+        p.error(str(exc))
     if args.security_output is not None:
         from integrated_security import pipeline
         from week7_scan import Client
