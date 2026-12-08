@@ -15,6 +15,25 @@ from pypi_client import PyPIClient
 _UNSET = object()
 
 
+class UnsupportedPythonOptionsError(ValueError):
+    """Explicit selection options cannot be silently ignored by a legacy graph."""
+
+
+def validate_unlocked_options(environment=None, extras=(), groups=None):
+    requested = []
+    if environment is not None:
+        requested.append('environment')
+    if extras:
+        requested.append('extras')
+    if groups is not None:
+        requested.append('groups')
+    if requested:
+        raise UnsupportedPythonOptionsError(
+            'unsupported_non_lock_options: ' + ', '.join(requested) +
+            ' require a lock-backed Python project; non-lock analysis uses the host environment '
+            'and its existing default extras/groups policy. No requested options were applied.')
+
+
 def _satisfies(specifiers, version):
     # Explicit prerelease bounds opt in; an unspecified policy keeps releases only.
     return specifiers.contains(version, prereleases=bool(specifiers.prereleases))
@@ -123,34 +142,30 @@ class PythonParser:
                         self._declared_exact_versions.setdefault(name, set()).add(version)
                         self._declared_version_sources.setdefault(name, {}).setdefault(version, set()).add(str(file_path))
 
-    def parse(self, file_path: str, *, project_files=None) -> list[DependencyNode]:
-        from lock_parser import LOCK_NAMES, is_lock_file, parse_lock_project
+    def parse(self, file_path: str, *, project_files=None, lock_files=None) -> list[DependencyNode]:
+        from lock_parser import LOCK_NAMES, is_lock_file, parse_lock_projects
         source = Path(file_path).resolve()
         locks = [source] if is_lock_file(source.name) else sorted({
             *(source.parent / name for name in LOCK_NAMES if (source.parent / name).is_file()),
             *(p for p in source.parent.glob('pylock.*.toml') if p.is_file() and is_lock_file(p.name))})
+        if lock_files is not None:
+            # The integrated directory scanner supplies the complete discovered
+            # set. An explicit parse(lock_path) without this argument still
+            # selects exactly that file, preserving the existing lower API.
+            locks = list(lock_files)
         self.lock_metadata = None
         if locks:
             declarations = [p for p in (source.parent / 'pyproject.toml', source.parent / 'requirements.txt',
                                         source.parent / 'Pipfile') if p.is_file()]
             declarations.extend(Path(p).resolve() for p in (project_files or [])
                                 if not is_lock_file(Path(p).name))
-            result = parse_lock_project(locks[0], declarations, environment=self.environment,
+            result = parse_lock_projects(locks, declarations, environment=self.environment,
                                         extras=self.selected_extras, groups=self.selected_groups)
-            if len(locks) > 1:
-                result['declaration_errors'].append({'source_file': str(source.parent),
-                    'category': 'multiple_lock_files', 'message': 'Multiple lock formats require an explicit lock-file selection'})
-                result['lock_documents'][0]['validation_status'] = 'conflict'
-                result['lock_documents'][0]['active_package_count'] = 0
-                for node in result['lock_packages']:
-                    node.active_in_graph = False
-                    node.activation_status = 'unknown'
-                    node.lock_validation_status = 'conflict'
-                result['nodes'] = []
             self.lock_metadata = result
             for key in ('declarations', 'declaration_packages', 'declaration_errors', 'dependency_conflicts'):
                 setattr(self, key, result[key])
             return result['nodes']
+        validate_unlocked_options(self.environment, self.selected_extras, self.selected_groups)
         # Version lists belong to this analysis, including referenced files.
         self._available_versions_cache = {}
         self._declared_exact_versions = {}

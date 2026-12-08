@@ -108,6 +108,64 @@ def _identity(name, version, source):
     return purl
 
 
+def parse_lock_projects(lock_paths, declaration_files=(), *, environment=None, extras=(), groups=None):
+    """Preserve each lock's evidence; multiple locks never form one active graph.
+
+    Inventory identity is local to a document. In particular, equal PURLs from
+    different locks must remain separate observations with their own conditions.
+    A caller selecting one lock should continue to use parse_lock_project.
+    """
+    paths = sorted(set(Path(p).resolve() for p in lock_paths))
+    if not paths:
+        raise ValueError('At least one lock file is required')
+    if any(not is_lock_file(p.name) for p in paths) or len({p.parent for p in paths}) != 1:
+        raise ValueError('Lock inventory must contain supported files from one project directory')
+    if len(paths) == 1:
+        return parse_lock_project(paths[0], declaration_files, environment=environment, extras=extras, groups=groups)
+    declarations = tuple(declaration_files)
+    extras = tuple(extras)
+    groups = None if groups is None else tuple(groups)
+    results = [parse_lock_project(p, declarations, environment=environment, extras=extras, groups=groups) for p in paths]
+    diagnostic = {'source_file': str(paths[0].parent), 'category': 'multiple_lock_files',
+                  'message': 'Multiple lock formats require an explicit lock-file selection',
+                  'lock_files': list(map(str, paths))}
+    keys = ('lock_packages', 'lock_documents', 'declarations', 'declaration_packages',
+            'declaration_errors', 'dependency_conflicts')
+    combined = {key: [] for key in keys}
+    for path, result in zip(paths, results):
+        for document in result['lock_documents']:
+            document.update(pre_conflict_validation_status=document['validation_status'],
+                            validation_status='conflict', active_package_count=0,
+                            environment_status='unknown_conditions')
+        for node in result['lock_packages']:
+            node.active_in_graph = False
+            node.activation_status = 'unknown'
+            node.lock_validation_status = 'conflict'
+            node.graph_resolution_status = 'multiple_lock_files'
+        for declaration in result['declarations']:
+            # Keep per-lock validation context instead of letting declaration
+            # deduplication select whichever lock happened to be read first.
+            original = declaration['declaration_id']
+            declaration['original_declaration_id'] = original
+            declaration['declaration_id'] = hashlib.sha256((original + '\0' + str(path)).encode()).hexdigest()
+            declaration.update(lock_context_file=str(path), active_in_graph=False,
+                               activation_status='unknown', lock_validation_status='conflict')
+            if declaration.get('resolved_version') is not None:
+                declaration.update(lock_candidate_version=declaration['resolved_version'],
+                                   lock_candidate_purl=declaration.get('purl'),
+                                   resolved_version=None, version_status='unresolved',
+                                   purl=_identity(declaration['name'], None, {}))
+        for package in result['declaration_packages']:
+            package.update(resolved_version=None, version_status='unresolved',
+                           purl=_identity(package['name'], None, {}), active_in_graph=False,
+                           activation_status='unknown', lock_validation_status='conflict')
+        for key in keys:
+            combined[key].extend(result[key])
+    combined['declaration_errors'].append(diagnostic)
+    combined.update(nodes=[], python_marker_environment=results[0]['python_marker_environment'])
+    return combined
+
+
 def parse_lock_project(lock_path, declaration_files=(), *, environment=None, extras=(), groups=None):
     path = Path(lock_path).resolve()
     env = default_environment() if environment is None else dict(environment)
