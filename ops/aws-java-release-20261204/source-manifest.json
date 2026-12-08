@@ -1,0 +1,35 @@
+{
+  "base_commit": "64f84ab6bda01c5c3cbdc4d659941af66b9491ea",
+  "branch": "fix/java-local-model-and-catalog",
+  "normalized_hash_policy": "UTF-8 bytes with CRLF normalized to LF; no source content substitutions",
+  "files": {
+    "integrated_parser.py": {
+      "before_normalized_sha256": "9306875979e2495824704baaafde8736bcece9f9a85eb2b09fd3d063f918a180",
+      "after_normalized_sha256": "2eea6ce2afd711a2b625f2964d9f059e5c65d5e1b4a402848d6072cb2cc3a1cd"
+    },
+    "src/main/java/com/bomerang/MavenParser.java": {
+      "before_normalized_sha256": "b188634f2d97f8335c3cc7c750fedb41a6de6a48ce5c76a00305683d64a43ee4",
+      "after_normalized_sha256": "d2ee87fb8761f7c90fc4f468ffc9b09dc49398ed4473a62882748426f4f225b4"
+    },
+    "src/main/java/com/bomerang/GradleParser.java": {
+      "before_normalized_sha256": "98b54bb02ed3b96a1bd4363fe038b7f498e84f997e71b0e79716f9c927654fef",
+      "after_normalized_sha256": "e4c096680212deb3d16d42f51e661d83e24ba2fa5cfb958133dbda8bbc41b820"
+    },
+    "src/main/java/com/bomerang/GradleVersionCatalog.java": {
+      "before_normalized_sha256": null,
+      "after_normalized_sha256": "43f258f5a632208530e28923ac768c0e123dfbbc9d178327809dbe3b55f59346"
+    },
+    "src/main/java/com/bomerang/DependencyNode.java": {
+      "before_normalized_sha256": "88d93993e1d4fdc7e456c74b58768330f0aabaa76882f72bee1daf9347a308c3",
+      "after_normalized_sha256": "bf8c70710fb2a5462075706d43e6e0e3cb149b5d56105aaaf5a199de2829c814"
+    },
+    "src/main/java/com/bomerang/JsonDependencyExporter.java": {
+      "before_normalized_sha256": "ce8566931ace05ba60beb411783ebabee81fd5c228c3a1e9ce8c736484e7c104",
+      "after_normalized_sha256": "1da82a6717dd3c8afa012ae3faae3776808e8cb7e118b51f6afd6b936e363e3e"
+    },
+    "test_java_local_inputs.py": {
+      "before_normalized_sha256": null,
+      "after_normalized_sha256": "50df9cbade457865d7caf5a13da227199b11d2387d3edceb50b65d6eb1b7f552"
+    }
+  }
+}

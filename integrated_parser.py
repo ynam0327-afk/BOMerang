@@ -77,10 +77,12 @@ def analyze(project_dir:Path,java_classes:Path,pypi_client=None,resolve_maven=Fa
             declaration_packages.extend(metadata['declaration_packages'])
             declaration_errors.extend(metadata['declaration_errors'])
             conflicts.extend(metadata['dependency_conflicts'])
-        elif path.name in {'pom.xml','build.gradle','build.gradle.kts'}:
+        elif path.name == 'pom.xml' or (path.name.endswith(('.gradle', '.gradle.kts')) and path.name not in {'settings.gradle', 'settings.gradle.kts'}):
             files.append(source)
-            command=[os.getenv('BOMERANG_JAVA','java'),'-Dfile.encoding=UTF-8','-cp',str(java_classes),'com.bomerang.JsonDependencyExporter',str(path)]
-            if resolve_maven and path.name in {'pom.xml','build.gradle','build.gradle.kts'}:command.append('--resolve-maven')
+            # Native JVM logs may inherit stdout routing from JAVA_TOOL_OPTIONS.
+            # Reset that routing: stdout is exclusively the exporter JSON protocol.
+            command=[os.getenv('BOMERANG_JAVA','java'),'-Xlog:disable','-Xlog:all=warning:stderr','-Dfile.encoding=UTF-8','-Dbomerang.projectRoot='+str(project_dir.resolve()),'-cp',str(java_classes),'com.bomerang.JsonDependencyExporter',str(path)]
+            if resolve_maven:command.append('--resolve-maven')
             completed=subprocess.run(command,capture_output=True,text=True,encoding='utf-8',errors='replace',check=True,timeout=300)
             if resolve_maven and ('[X]' in completed.stderr or any(line.startswith('[!] POM ') for line in completed.stderr.splitlines())):
                 raise RuntimeError(f'Maven remote resolution incomplete for {path}:\n{completed.stderr}')
